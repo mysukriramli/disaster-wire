@@ -1,10 +1,626 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T22:21:13.124304+00:00",
+    "generated_at": "2026-11-30T05:01:37.500469+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "gdacs_21bc37eacb5477f4",
+      "cluster_id": "cluster_earthquake_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "Green earthquake (Magnitude 5.6M, Depth:10km) in Rat Islands, Aleutian Islands 30/11/2026 03:35 UTC, [unknown].",
+      "summary": "On 11/30/2026 3:35:07 AM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.6M, Depth:10km.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green earthquake (Magnitude 5.6M, Depth:10km) in Rat Islands, Aleutian Islands 30/11/2026 03:35 UTC, [unknown].",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T05:01:36.689491+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580032",
+          "retrieved_at": "2026-11-30T05:01:36.689491+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_62a5b8411c91191d",
+      "cluster_id": "cluster_earthquake_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "Green earthquake (Magnitude 6M, Depth:10km) in Rat Islands, Aleutian Islands 30/11/2026 03:12 UTC, [unknown].",
+      "summary": "On 11/30/2026 3:12:50 AM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 6M, Depth:10km.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green earthquake (Magnitude 6M, Depth:10km) in Rat Islands, Aleutian Islands 30/11/2026 03:12 UTC, [unknown].",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T05:01:36.689491+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580031",
+          "retrieved_at": "2026-11-30T05:01:36.689491+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_f331b53609818470",
+      "cluster_id": "cluster_earthquake_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "Green earthquake (Magnitude 7.4M, Depth:10km) in United States 30/11/2026 03:07 UTC, Few people affected in MMI IV.",
+      "summary": "On 11/30/2026 3:07:41 AM, an earthquake occurred in United States potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 7.4M, Depth:10km.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green earthquake (Magnitude 7.4M, Depth:10km) in United States 30/11/2026 03:07 UTC, Few people affected in MMI IV.",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T05:01:36.689491+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580027",
+          "retrieved_at": "2026-11-30T05:01:36.689491+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_69e9ddbaff8dd5a7",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 29/11/2026, a forest fire started in Australia,  until 29/11/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T05:01:36.689491+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034156",
+          "retrieved_at": "2026-11-30T05:01:36.689491+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_ca69666249dcd36d",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 28/11/2026, a forest fire started in Australia,  until 29/11/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T05:01:36.689491+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034157",
+          "retrieved_at": "2026-11-30T05:01:36.689491+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_d01bd426a6ad9c21",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Brazil",
+      "summary": "On 27/11/2026, a forest fire started in Brazil,  until 30/11/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Brazil",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T05:01:36.689491+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034158",
+          "retrieved_at": "2026-11-30T05:01:36.689491+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ueey",
+      "cluster_id": "cluster_eq_zcn",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.7 - 292 km ESE of Attu Station, Alaska",
+      "summary": "A magnitude 4.7 earthquake occurred at a depth of 15.145 km: 292 km ESE of Attu Station, Alaska.",
+      "metrics": {
+        "magnitude": 4.7,
+        "depth_km": 15.145,
+        "wind_speed_kmh": null,
+        "alert_score": 5.64
+      },
+      "location": {
+        "country": "Alaska",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "292 km ESE of Attu Station, Alaska",
+        "latitude": 51.9398,
+        "longitude": 177.2183,
+        "geohash": "zcnp2"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T04:36:02.768000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueey",
+          "retrieved_at": "2026-11-30T05:01:34.059394+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_aka2026xrjakc",
+      "cluster_id": "cluster_eq_bd4",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 15 km S of Karluk, Alaska",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 28.4 km: 15 km S of Karluk, Alaska.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 28.4,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Alaska",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "15 km S of Karluk, Alaska",
+        "latitude": 57.427,
+        "longitude": -154.488,
+        "geohash": "bd4ns"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T03:51:59.416000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrjakc",
+          "retrieved_at": "2026-11-30T05:01:34.059559+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_aka2026xriwbs",
+      "cluster_id": "cluster_eq_zcn",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.8 - 296 km ESE of Attu Station, Alaska",
+      "summary": "A magnitude 4.8 earthquake occurred at a depth of 5 km: 296 km ESE of Attu Station, Alaska.",
+      "metrics": {
+        "magnitude": 4.8,
+        "depth_km": 5.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.76
+      },
+      "location": {
+        "country": "Alaska",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "296 km ESE of Attu Station, Alaska",
+        "latitude": 51.858,
+        "longitude": 177.223,
+        "geohash": "zcnp0"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T03:47:17.324000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xriwbs",
+          "retrieved_at": "2026-11-30T05:01:34.059594+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ueee",
+      "cluster_id": "cluster_eq_zcj",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.6 - 287 km ESE of Attu Station, Alaska",
+      "summary": "A magnitude 5.6 earthquake occurred at a depth of 10 km: 287 km ESE of Attu Station, Alaska.",
+      "metrics": {
+        "magnitude": 5.6,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.72
+      },
+      "location": {
+        "country": "Alaska",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "287 km ESE of Attu Station, Alaska",
+        "latitude": 51.7667,
+        "longitude": 177.0082,
+        "geohash": "zcjy7"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T03:35:07.213000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee",
+          "retrieved_at": "2026-11-30T05:01:34.059624+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ueej",
+      "cluster_id": "cluster_eq_zcj",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 280 km ESE of Attu Station, Alaska",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 10 km: 280 km ESE of Attu Station, Alaska.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Alaska",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "280 km ESE of Attu Station, Alaska",
+        "latitude": 51.7895,
+        "longitude": 176.9232,
+        "geohash": "zcjy9"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T03:24:42.679000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueej",
+          "retrieved_at": "2026-11-30T05:01:34.059650+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ueea",
+      "cluster_id": "cluster_eq_zcj",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.4 - 284 km ESE of Attu Station, Alaska",
+      "summary": "A magnitude 5.4 earthquake occurred at a depth of 19.348 km: 284 km ESE of Attu Station, Alaska.",
+      "metrics": {
+        "magnitude": 5.4,
+        "depth_km": 19.348,
+        "wind_speed_kmh": null,
+        "alert_score": 6.48
+      },
+      "location": {
+        "country": "Alaska",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "284 km ESE of Attu Station, Alaska",
+        "latitude": 51.5397,
+        "longitude": 176.7658,
+        "geohash": "zcjtn"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T03:18:11.468000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueea",
+          "retrieved_at": "2026-11-30T05:01:34.059675+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000uee7",
+      "cluster_id": "cluster_eq_zcj",
+      "lifecycle_phase": "escalating",
+      "event_type": "earthquake",
+      "severity_level": "severe",
+      "title": "M 6.0 - 287 km ESE of Attu Station, Alaska",
+      "summary": "A magnitude 6.0 earthquake occurred at a depth of 10 km: 287 km ESE of Attu Station, Alaska.",
+      "metrics": {
+        "magnitude": 6.0,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 7.199999999999999
+      },
+      "location": {
+        "country": "Alaska",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "287 km ESE of Attu Station, Alaska",
+        "latitude": 51.9239,
+        "longitude": 177.1265,
+        "geohash": "zcjzq"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T03:12:50.907000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7",
+          "retrieved_at": "2026-11-30T05:01:34.059707+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000uee5",
+      "cluster_id": "cluster_eq_zcj",
+      "lifecycle_phase": "escalating",
+      "event_type": "earthquake",
+      "severity_level": "catastrophic",
+      "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+      "summary": "A magnitude 7.4 earthquake occurred at a depth of 10 km: 295 km ESE of Attu Station, Alaska.",
+      "metrics": {
+        "magnitude": 7.4,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 8.88
+      },
+      "location": {
+        "country": "Alaska",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "295 km ESE of Attu Station, Alaska",
+        "latitude": 51.7693,
+        "longitude": 177.1494,
+        "geohash": "zcjyx"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "inspect_maritime_tsunami_bulletins",
+        "monitor_aftershocks"
+      ],
+      "timestamp_utc": "2026-11-30T03:07:41.480000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+          "retrieved_at": "2026-11-30T05:01:34.059737+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000uee1",
+      "cluster_id": "cluster_eq_twq",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.1 - 71 km NNW of Thang, India",
+      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10 km: 71 km NNW of Thang, India.",
+      "metrics": {
+        "magnitude": 5.1,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.119999999999999
+      },
+      "location": {
+        "country": "India",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "71 km NNW of Thang, India",
+        "latitude": 35.5322,
+        "longitude": 76.5215,
+        "geohash": "twq6j"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T02:48:26.112000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1",
+          "retrieved_at": "2026-11-30T05:01:34.059767+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_1b3deacfcb9844d8",
       "cluster_id": "cluster_severe_weather_000",
@@ -3506,621 +4122,6 @@
           "source_name": "USGS Earthquake Hazards Program",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue0a",
           "retrieved_at": "2026-11-27T23:49:36.255301+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_b7d6cd945d88dfac",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in South Sudan",
-      "summary": "On 24/11/2026, a forest fire started in South Sudan,  until 27/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in South Sudan",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T13:18:52.512211+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034109",
-          "retrieved_at": "2026-11-27T13:18:52.512211+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_70d42ea5c896bef8",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Australia",
-      "summary": "On 24/11/2026, a forest fire started in Australia,  until 27/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Australia",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T13:18:52.512211+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034107",
-          "retrieved_at": "2026-11-27T13:18:52.512211+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_b946b03287fb50f5",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Australia",
-      "summary": "On 23/11/2026, a forest fire started in Australia,  until 27/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Australia",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T13:18:52.512211+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034110",
-          "retrieved_at": "2026-11-27T13:18:52.512211+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_380b43ea2b45ea6d",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Australia",
-      "summary": "On 22/11/2026, a forest fire started in Australia,  until 27/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Australia",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T13:18:52.512211+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034111",
-          "retrieved_at": "2026-11-27T13:18:52.512211+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_5712884512225ac7",
-      "cluster_id": "cluster_flood_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "flood",
-      "severity_level": "moderate",
-      "title": "Green flood alert in Paraguay",
-      "summary": "On 21/11/2026, a flood started in Paraguay, lasting until 23/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green flood alert in Paraguay",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T13:18:52.512211+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104302",
-          "retrieved_at": "2026-11-27T13:18:52.512211+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_4a17c243838369a6",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Australia",
-      "summary": "On 18/11/2026, a forest fire started in Australia,  until 27/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Australia",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T13:18:52.512211+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034112",
-          "retrieved_at": "2026-11-27T13:18:52.512211+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_3e793f83148bb0b8",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Brazil",
-      "summary": "On 18/11/2026, a forest fire started in Brazil,  until 27/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Brazil",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T13:18:52.512211+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034108",
-          "retrieved_at": "2026-11-27T13:18:52.512211+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000udwh",
-      "cluster_id": "cluster_eq_2he",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.5 - 131 km WNW of Neiafu, Tonga",
-      "summary": "A magnitude 4.5 earthquake occurred at a depth of 271.603 km: 131 km WNW of Neiafu, Tonga.",
-      "metrics": {
-        "magnitude": 4.5,
-        "depth_km": 271.603,
-        "wind_speed_kmh": null,
-        "alert_score": 5.3999999999999995
-      },
-      "location": {
-        "country": "Tonga",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "131 km WNW of Neiafu, Tonga",
-        "latitude": -18.3294,
-        "longitude": -175.1805,
-        "geohash": "2hert"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T12:48:16.841000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udwh",
-          "retrieved_at": "2026-11-27T23:49:36.255423+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000udw4",
-      "cluster_id": "cluster_eq_z91",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.8 - 183 km SSE of Vilyuchinsk, Russia",
-      "summary": "A magnitude 4.8 earthquake occurred at a depth of 35.488 km: 183 km SSE of Vilyuchinsk, Russia.",
-      "metrics": {
-        "magnitude": 4.8,
-        "depth_km": 35.488,
-        "wind_speed_kmh": null,
-        "alert_score": 5.76
-      },
-      "location": {
-        "country": "Russia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "183 km SSE of Vilyuchinsk, Russia",
-        "latitude": 51.3928,
-        "longitude": 159.3662,
-        "geohash": "z91k6"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T11:02:25.335000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udw4",
-          "retrieved_at": "2026-11-27T13:18:50.691961+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000udua",
-      "cluster_id": "cluster_eq_60p",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.0 - Off the coast of Aisen, Chile",
-      "summary": "A magnitude 5.0 earthquake occurred at a depth of 10 km: Off the coast of Aisen, Chile.",
-      "metrics": {
-        "magnitude": 5.0,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.0
-      },
-      "location": {
-        "country": "Chile",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Off the coast of Aisen, Chile",
-        "latitude": -44.568,
-        "longitude": -79.7614,
-        "geohash": "60p62"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T04:44:36.196000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udua",
-          "retrieved_at": "2026-11-27T13:18:50.692062+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000udu6",
-      "cluster_id": "cluster_eq_wb6",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.6 - 155 km WNW of Tobelo, Indonesia",
-      "summary": "A magnitude 4.6 earthquake occurred at a depth of 42.538 km: 155 km WNW of Tobelo, Indonesia.",
-      "metrics": {
-        "magnitude": 4.6,
-        "depth_km": 42.538,
-        "wind_speed_kmh": null,
-        "alert_score": 5.52
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "155 km WNW of Tobelo, Indonesia",
-        "latitude": 2.0437,
-        "longitude": 126.6462,
-        "geohash": "wb659"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T04:17:10.107000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udu6",
-          "retrieved_at": "2026-11-27T13:18:50.692099+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_fd6640d7c104b31e",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Sudan, South Sudan",
-      "summary": "On 25/11/2026, a forest fire started in Sudan, South Sudan,  until 26/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Sudan, South Sudan",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T02:32:14.027119+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034095",
-          "retrieved_at": "2026-11-27T02:32:14.027119+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_ae82d67c4b0b5e36",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Mali",
-      "summary": "On 24/11/2026, a forest fire started in Mali,  until 26/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Mali",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T02:32:14.027119+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034096",
-          "retrieved_at": "2026-11-27T02:32:14.027119+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_4d7060a9cbe26c88",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in South Sudan",
-      "summary": "On 24/11/2026, a forest fire started in South Sudan,  until 26/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in South Sudan",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T02:32:14.027119+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034097",
-          "retrieved_at": "2026-11-27T02:32:14.027119+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_158edeec49fc4519",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in South Sudan",
-      "summary": "On 23/11/2026, a forest fire started in South Sudan,  until 26/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in South Sudan",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-27T02:32:14.027119+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034098",
-          "retrieved_at": "2026-11-27T02:32:14.027119+00:00"
         }
       ]
     }
