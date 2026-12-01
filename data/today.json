@@ -1,10 +1,1035 @@
 {
   "metadata": {
-    "generated_at": "2026-11-30T20:37:36.052401+00:00",
+    "generated_at": "2026-12-01T12:57:03.523392+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "gdacs_068d44b5592f2d3d",
+      "cluster_id": "cluster_earthquake_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "Green earthquake (Magnitude 6.8M, Depth:138.61km) in Mexico 30/11/2026 13:36 UTC, 1.5 million in MMI V.",
+      "summary": "On 11/30/2026 1:36:01 PM, an earthquake occurred in Mexico potentially affecting 1.5 million in MMI V. The earthquake had Magnitude 6.8M, Depth:138.61km.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green earthquake (Magnitude 6.8M, Depth:138.61km) in Mexico 30/11/2026 13:36 UTC, 1.5 million in MMI V.",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580128",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_3c2ee19406232feb",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in China",
+      "summary": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in China",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034177",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_86ac43d3611fc60a",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in China",
+      "summary": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in China",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034178",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_977ae5ba298002a7",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 30/11/2026, a forest fire started in Australia,  until 01/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034179",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_efe1d4f1a1625c2d",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 30/11/2026, a forest fire started in Australia,  until 01/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034180",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_5462adfb45fe45e0",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in China",
+      "summary": "On 30/11/2026, a forest fire started in China,  until 01/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in China",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034175",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_dd942690ee138cfe",
+      "cluster_id": "cluster_flood_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "flood",
+      "severity_level": "moderate",
+      "title": "Green flood alert in Lebanon",
+      "summary": "On 29/11/2026, a flood started in Lebanon, lasting until 01/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green flood alert in Lebanon",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104308",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_d39abe242f81582a",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 29/11/2026, a forest fire started in Australia,  until 01/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034181",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_599d08985345ab0b",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 29/11/2026, a forest fire started in Australia,  until 01/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034182",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_eaf7bab64bd2df23",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 29/11/2026, a forest fire started in Australia,  until 30/11/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034171",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_d40110667f842025",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 28/11/2026, a forest fire started in Australia,  until 01/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034183",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_0def5033c335f574",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 28/11/2026, a forest fire started in Australia,  until 01/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034184",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_147b30f63f2ec4e6",
+      "cluster_id": "cluster_flood_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "flood",
+      "severity_level": "moderate",
+      "title": "Green flood alert in Australia",
+      "summary": "On 27/11/2026, a flood started in Australia, lasting until 29/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green flood alert in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104309",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_3292ecec9391981f",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 22/11/2026, a forest fire started in Australia,  until 01/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034176",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_196053fc93603fcd",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 21/11/2026, a forest fire started in Australia,  until 30/11/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034172",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_fbd3fe9b5a1c9a7b",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Brazil",
+      "summary": "On 19/11/2026, a forest fire started in Brazil,  until 30/11/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Brazil",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034173",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_8752d3a30e8cff72",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Brazil",
+      "summary": "On 17/11/2026, a forest fire started in Brazil,  until 30/11/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Brazil",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:57:02.860643+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034174",
+          "retrieved_at": "2026-12-01T12:57:02.860643+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000uetj",
+      "cluster_id": "cluster_eq_w8n",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.8 - 179 km WSW of Gorontalo, Indonesia",
+      "summary": "A magnitude 4.8 earthquake occurred at a depth of 186.324 km: 179 km WSW of Gorontalo, Indonesia.",
+      "metrics": {
+        "magnitude": 4.8,
+        "depth_km": 186.324,
+        "wind_speed_kmh": null,
+        "alert_score": 5.76
+      },
+      "location": {
+        "country": "Indonesia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "179 km WSW of Gorontalo, Indonesia",
+        "latitude": 0.1998,
+        "longitude": 121.4886,
+        "geohash": "w8n3h"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T12:11:37.376000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj",
+          "retrieved_at": "2026-12-01T12:57:01.491428+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000uesx",
+      "cluster_id": "cluster_eq_tjc",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.9 - 45 km ESE of \u012al\u0101m, Iran",
+      "summary": "A magnitude 4.9 earthquake occurred at a depth of 10 km: 45 km ESE of \u012al\u0101m, Iran.",
+      "metrics": {
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.88
+      },
+      "location": {
+        "country": "Iran",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "45 km ESE of \u012al\u0101m, Iran",
+        "latitude": 33.472,
+        "longitude": 46.867,
+        "geohash": "tjcq6"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T09:56:27.454000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx",
+          "retrieved_at": "2026-12-01T12:57:01.491533+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000uesn",
+      "cluster_id": "cluster_eq_rgz",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.0 - south of the Fiji Islands",
+      "summary": "A magnitude 5.0 earthquake occurred at a depth of 576.381 km: south of the Fiji Islands.",
+      "metrics": {
+        "magnitude": 5.0,
+        "depth_km": 576.381,
+        "wind_speed_kmh": null,
+        "alert_score": 6.0
+      },
+      "location": {
+        "country": "south of the Fiji Islands",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "south of the Fiji Islands",
+        "latitude": -23.5039,
+        "longitude": 179.0002,
+        "geohash": "rgz63"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T09:26:47.046000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn",
+          "retrieved_at": "2026-12-01T12:57:01.491570+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ues7",
+      "cluster_id": "cluster_eq_66r",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 27 km NW of Albard\u00f3n, Argentina",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 101.714 km: 27 km NW of Albard\u00f3n, Argentina.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 101.714,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Argentina",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "27 km NW of Albard\u00f3n, Argentina",
+        "latitude": -31.292,
+        "longitude": -68.7568,
+        "geohash": "66rjg"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T08:03:53.420000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7",
+          "retrieved_at": "2026-12-01T12:57:01.491600+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ues2",
+      "cluster_id": "cluster_eq_qy3",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.8 - 21 km NNW of Maliana, Timor Leste",
+      "summary": "A magnitude 4.8 earthquake occurred at a depth of 10 km: 21 km NNW of Maliana, Timor Leste.",
+      "metrics": {
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.76
+      },
+      "location": {
+        "country": "Timor Leste",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "21 km NNW of Maliana, Timor Leste",
+        "latitude": -8.8053,
+        "longitude": 125.1646,
+        "geohash": "qy3jb"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T07:20:46.193000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2",
+          "retrieved_at": "2026-12-01T12:57:01.491627+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000uepy",
+      "cluster_id": "cluster_eq_6kw",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 58 km NE of Cami\u00f1a, Chile",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 128.8 km: 58 km NE of Cami\u00f1a, Chile.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 128.8,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Chile",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "58 km NE of Cami\u00f1a, Chile",
+        "latitude": -18.9213,
+        "longitude": -69.0538,
+        "geohash": "6kwuk"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-01T01:31:58.936000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy",
+          "retrieved_at": "2026-12-01T12:57:01.491654+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ueny",
+      "cluster_id": "cluster_eq_2hk",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.9 - 121 km ESE of Pangai, Tonga",
+      "summary": "A magnitude 4.9 earthquake occurred at a depth of 10 km: 121 km ESE of Pangai, Tonga.",
+      "metrics": {
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.88
+      },
+      "location": {
+        "country": "Tonga",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "121 km ESE of Pangai, Tonga",
+        "latitude": -20.4245,
+        "longitude": -173.3939,
+        "geohash": "2hkey"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T23:29:37.093000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueny",
+          "retrieved_at": "2026-12-01T12:57:01.491682+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000uemg",
+      "cluster_id": "cluster_eq_5mt",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.0 - South Sandwich Islands region",
+      "summary": "A magnitude 5.0 earthquake occurred at a depth of 122.991 km: South Sandwich Islands region.",
+      "metrics": {
+        "magnitude": 5.0,
+        "depth_km": 122.991,
+        "wind_speed_kmh": null,
+        "alert_score": 6.0
+      },
+      "location": {
+        "country": "South Sandwich Islands region",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "South Sandwich Islands region",
+        "latitude": -58.2571,
+        "longitude": -26.2283,
+        "geohash": "5mtke"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T21:52:37.421000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uemg",
+          "retrieved_at": "2026-12-01T12:57:01.491715+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_1e74f267fc916fd4",
       "cluster_id": "cluster_earthquake_000",
@@ -699,6 +1724,47 @@
           "source_name": "USGS Earthquake Hazards Program",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsqcuj",
           "retrieved_at": "2026-11-30T20:37:32.558379+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ueli",
+      "cluster_id": "cluster_eq_zcj",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.2 - 269 km ESE of Attu Station, Alaska",
+      "summary": "A magnitude 5.2 earthquake occurred at a depth of 10 km: 269 km ESE of Attu Station, Alaska.",
+      "metrics": {
+        "magnitude": 5.2,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.24
+      },
+      "location": {
+        "country": "Alaska",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "269 km ESE of Attu Station, Alaska",
+        "latitude": 51.668,
+        "longitude": 176.6398,
+        "geohash": "zcjtg"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-11-30T20:24:18.219000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueli",
+          "retrieved_at": "2026-12-01T12:57:01.491769+00:00"
         }
       ]
     },
@@ -3038,1072 +4104,6 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034144",
           "retrieved_at": "2026-11-29T12:46:38.580122+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_f18e9b0b3ef87f8c",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Australia",
-      "summary": "On 24/11/2026, a forest fire started in Australia,  until 29/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Australia",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T12:46:38.580122+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034145",
-          "retrieved_at": "2026-11-29T12:46:38.580122+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_5ec86fcb417ec32a",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Papua New Guinea",
-      "summary": "On 20/11/2026, a forest fire started in Papua New Guinea,  until 29/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Papua New Guinea",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T12:46:38.580122+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034146",
-          "retrieved_at": "2026-11-29T12:46:38.580122+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ueaf",
-      "cluster_id": "cluster_eq_rqb",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.6 - 59 km NE of Lae, Papua New Guinea",
-      "summary": "A magnitude 4.6 earthquake occurred at a depth of 74.947 km: 59 km NE of Lae, Papua New Guinea.",
-      "metrics": {
-        "magnitude": 4.6,
-        "depth_km": 74.947,
-        "wind_speed_kmh": null,
-        "alert_score": 5.52
-      },
-      "location": {
-        "country": "Papua New Guinea",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "59 km NE of Lae, Papua New Guinea",
-        "latitude": -6.3175,
-        "longitude": 147.3531,
-        "geohash": "rqbu1"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T08:38:17.301000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf",
-          "retrieved_at": "2026-11-29T12:46:35.571558+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000uea9",
-      "cluster_id": "cluster_eq_e17",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.3 - central Mid-Atlantic Ridge",
-      "summary": "A magnitude 5.3 earthquake occurred at a depth of 10 km: central Mid-Atlantic Ridge.",
-      "metrics": {
-        "magnitude": 5.3,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.359999999999999
-      },
-      "location": {
-        "country": "central Mid-Atlantic Ridge",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "central Mid-Atlantic Ridge",
-        "latitude": 8.2395,
-        "longitude": -39.5199,
-        "geohash": "e17yu"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T07:34:59.746000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9",
-          "retrieved_at": "2026-11-29T12:46:35.571715+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue9f",
-      "cluster_id": "cluster_eq_wbd",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.9 - 182 km NW of Tobelo, Indonesia",
-      "summary": "A magnitude 4.9 earthquake occurred at a depth of 35 km: 182 km NW of Tobelo, Indonesia.",
-      "metrics": {
-        "magnitude": 4.9,
-        "depth_km": 35.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.88
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "182 km NW of Tobelo, Indonesia",
-        "latitude": 2.8131,
-        "longitude": 126.7744,
-        "geohash": "wbd0h"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T04:54:24.382000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f",
-          "retrieved_at": "2026-11-29T12:46:35.571782+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue97",
-      "cluster_id": "cluster_eq_wud",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.0 - 36 km WNW of Naha, Japan",
-      "summary": "A magnitude 5.0 earthquake occurred at a depth of 38.294 km: 36 km WNW of Naha, Japan.",
-      "metrics": {
-        "magnitude": 5.0,
-        "depth_km": 38.294,
-        "wind_speed_kmh": null,
-        "alert_score": 6.0
-      },
-      "location": {
-        "country": "Japan",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "36 km WNW of Naha, Japan",
-        "latitude": 26.3381,
-        "longitude": 127.3433,
-        "geohash": "wudtc"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T04:17:11.625000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97",
-          "retrieved_at": "2026-11-29T12:46:35.571851+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue96",
-      "cluster_id": "cluster_eq_rtn",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.1 - 78 km SSW of Lakatoro, Vanuatu",
-      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10 km: 78 km SSW of Lakatoro, Vanuatu.",
-      "metrics": {
-        "magnitude": 5.1,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.119999999999999
-      },
-      "location": {
-        "country": "Vanuatu",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "78 km SSW of Lakatoro, Vanuatu",
-        "latitude": -16.7684,
-        "longitude": 167.1811,
-        "geohash": "rtnbs"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T04:14:10.013000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue96",
-          "retrieved_at": "2026-11-29T12:46:35.571905+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue8s",
-      "cluster_id": "cluster_eq_rcw",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.1 - 182 km N of Hicks Bay, New Zealand",
-      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10 km: 182 km N of Hicks Bay, New Zealand.",
-      "metrics": {
-        "magnitude": 5.1,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.119999999999999
-      },
-      "location": {
-        "country": "New Zealand",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "182 km N of Hicks Bay, New Zealand",
-        "latitude": -35.9585,
-        "longitude": 178.4101,
-        "geohash": "rcwg7"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T02:27:59.301000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s",
-          "retrieved_at": "2026-11-29T12:46:35.571965+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue8i",
-      "cluster_id": "cluster_eq_wb6",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.4 - 170 km NW of Tobelo, Indonesia",
-      "summary": "A magnitude 5.4 earthquake occurred at a depth of 35 km: 170 km NW of Tobelo, Indonesia.",
-      "metrics": {
-        "magnitude": 5.4,
-        "depth_km": 35.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.48
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "170 km NW of Tobelo, Indonesia",
-        "latitude": 2.734,
-        "longitude": 126.851,
-        "geohash": "wb6pw"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T01:30:50.463000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i",
-          "retrieved_at": "2026-11-29T12:46:35.572017+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue8e",
-      "cluster_id": "cluster_eq_wb6",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.5 - 164 km NW of Tobelo, Indonesia",
-      "summary": "A magnitude 4.5 earthquake occurred at a depth of 35 km: 164 km NW of Tobelo, Indonesia.",
-      "metrics": {
-        "magnitude": 4.5,
-        "depth_km": 35.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.3999999999999995
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "164 km NW of Tobelo, Indonesia",
-        "latitude": 2.8097,
-        "longitude": 126.9891,
-        "geohash": "wb6rc"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T01:04:20.606000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8e",
-          "retrieved_at": "2026-11-29T12:46:35.572074+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_f9bb3bc56652898c",
-      "cluster_id": "cluster_earthquake_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Off E. Coast Of N. Island, N.Z. 28/11/2026 17:10 UTC, [unknown].",
-      "summary": "On 11/28/2026 5:10:04 PM, an earthquake occurred in Off E. Coast Of N. Island, N.Z. potentially affecting [unknown]. The earthquake had Magnitude 5.5M, Depth:10km.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green earthquake (Magnitude 5.5M, Depth:10km) in Off E. Coast Of N. Island, N.Z. 28/11/2026 17:10 UTC, [unknown].",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T00:55:25.289274+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579796",
-          "retrieved_at": "2026-11-29T00:55:25.289274+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_e89b6af904dc00d0",
-      "cluster_id": "cluster_earthquake_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "Green earthquake (Magnitude 6.7M, Depth:191km) in Russia 28/11/2026 13:15 UTC, 250 thousand in MMI IV.",
-      "summary": "On 11/28/2026 1:15:07 PM, an earthquake occurred in Russia potentially affecting 250 thousand in MMI IV. The earthquake had Magnitude 6.7M, Depth:191km.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green earthquake (Magnitude 6.7M, Depth:191km) in Russia 28/11/2026 13:15 UTC, 250 thousand in MMI IV.",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T00:55:25.289274+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579763",
-          "retrieved_at": "2026-11-29T00:55:25.289274+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_88962e4864c23e51",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Australia",
-      "summary": "On 26/11/2026, a forest fire started in Australia,  until 28/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Australia",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T00:55:25.289274+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034132",
-          "retrieved_at": "2026-11-29T00:55:25.289274+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_f31a1a49fdaa46d5",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Togo, Benin, Burkina Faso",
-      "summary": "On 26/11/2026, a forest fire started in Togo, Benin, Burkina Faso,  until 28/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Togo, Benin, Burkina Faso",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T00:55:25.289274+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034133",
-          "retrieved_at": "2026-11-29T00:55:25.289274+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_5e0dc773856cbf66",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Ethiopia, South Sudan",
-      "summary": "On 25/11/2026, a forest fire started in Ethiopia, South Sudan,  until 28/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Ethiopia, South Sudan",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T00:55:25.289274+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034134",
-          "retrieved_at": "2026-11-29T00:55:25.289274+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_1017c0ec351f14f4",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Ethiopia, South Sudan",
-      "summary": "On 24/11/2026, a forest fire started in Ethiopia, South Sudan,  until 28/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Ethiopia, South Sudan",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T00:55:25.289274+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034135",
-          "retrieved_at": "2026-11-29T00:55:25.289274+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_7507c0da154844ae",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Cameroon",
-      "summary": "On 22/11/2026, a forest fire started in Cameroon,  until 28/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Cameroon",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T00:55:25.289274+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034138",
-          "retrieved_at": "2026-11-29T00:55:25.289274+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_35b994bd65f03ede",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Cameroon",
-      "summary": "On 22/11/2026, a forest fire started in Cameroon,  until 28/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Cameroon",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T00:55:25.289274+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034136",
-          "retrieved_at": "2026-11-29T00:55:25.289274+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_e988d42c1005b006",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Mozambique",
-      "summary": "On 21/11/2026, a forest fire started in Mozambique,  until 28/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Mozambique",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T00:55:25.289274+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034139",
-          "retrieved_at": "2026-11-29T00:55:25.289274+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_eda61dff76e6f6f2",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Nigeria",
-      "summary": "On 15/11/2026, a forest fire started in Nigeria,  until 28/11/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Nigeria",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-29T00:55:25.289274+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034137",
-          "retrieved_at": "2026-11-29T00:55:25.289274+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue7w",
-      "cluster_id": "cluster_eq_rv8",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.8 - 204 km E of Sola, Vanuatu",
-      "summary": "A magnitude 4.8 earthquake occurred at a depth of 10 km: 204 km E of Sola, Vanuatu.",
-      "metrics": {
-        "magnitude": 4.8,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.76
-      },
-      "location": {
-        "country": "Vanuatu",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "204 km E of Sola, Vanuatu",
-        "latitude": -13.8795,
-        "longitude": 169.4471,
-        "geohash": "rv83p"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-28T23:31:36.279000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7w",
-          "retrieved_at": "2026-11-29T00:55:22.871760+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue77",
-      "cluster_id": "cluster_eq_wb6",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.1 - 191 km NW of Tobelo, Indonesia",
-      "summary": "A magnitude 5.1 earthquake occurred at a depth of 31.172 km: 191 km NW of Tobelo, Indonesia.",
-      "metrics": {
-        "magnitude": 5.1,
-        "depth_km": 31.172,
-        "wind_speed_kmh": null,
-        "alert_score": 6.119999999999999
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "191 km NW of Tobelo, Indonesia",
-        "latitude": 2.7907,
-        "longitude": 126.6526,
-        "geohash": "wb6pf"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-28T21:14:25.196000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue77",
-          "retrieved_at": "2026-11-29T00:55:22.871937+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue76",
-      "cluster_id": "cluster_eq_wbd",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.0 - 174 km NW of Tobelo, Indonesia",
-      "summary": "A magnitude 5.0 earthquake occurred at a depth of 35.716 km: 174 km NW of Tobelo, Indonesia.",
-      "metrics": {
-        "magnitude": 5.0,
-        "depth_km": 35.716,
-        "wind_speed_kmh": null,
-        "alert_score": 6.0
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "174 km NW of Tobelo, Indonesia",
-        "latitude": 2.8818,
-        "longitude": 126.934,
-        "geohash": "wbd22"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-28T21:12:46.768000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue76",
-          "retrieved_at": "2026-11-29T00:55:22.872004+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue72",
-      "cluster_id": "cluster_eq_wbd",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.2 - 171 km NW of Tobelo, Indonesia",
-      "summary": "A magnitude 5.2 earthquake occurred at a depth of 33.526 km: 171 km NW of Tobelo, Indonesia.",
-      "metrics": {
-        "magnitude": 5.2,
-        "depth_km": 33.526,
-        "wind_speed_kmh": null,
-        "alert_score": 6.24
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "171 km NW of Tobelo, Indonesia",
-        "latitude": 2.8645,
-        "longitude": 126.9632,
-        "geohash": "wbd23"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-28T21:03:26.866000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue72",
-          "retrieved_at": "2026-11-29T00:55:22.872060+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue6v",
-      "cluster_id": "cluster_eq_qz7",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.5 - 10 km ENE of Ambon, Indonesia",
-      "summary": "A magnitude 4.5 earthquake occurred at a depth of 90.597 km: 10 km ENE of Ambon, Indonesia.",
-      "metrics": {
-        "magnitude": 4.5,
-        "depth_km": 90.597,
-        "wind_speed_kmh": null,
-        "alert_score": 5.3999999999999995
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "10 km ENE of Ambon, Indonesia",
-        "latitude": -3.6774,
-        "longitude": 128.2728,
-        "geohash": "qz75n"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-28T20:20:34.457000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6v",
-          "retrieved_at": "2026-11-29T00:55:22.872109+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ue6n",
-      "cluster_id": "cluster_eq_c4s",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.1 - 53 km SSW of Watson Lake, Canada",
-      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10 km: 53 km SSW of Watson Lake, Canada.",
-      "metrics": {
-        "magnitude": 5.1,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.119999999999999
-      },
-      "location": {
-        "country": "Canada",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "53 km SSW of Watson Lake, Canada",
-        "latitude": 59.632,
-        "longitude": -129.1415,
-        "geohash": "c4s5j"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-11-28T20:13:33.040000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6n",
-          "retrieved_at": "2026-11-29T00:55:22.872169+00:00"
         }
       ]
     }
