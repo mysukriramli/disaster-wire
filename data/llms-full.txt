@@ -1,7 +1,79 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-04T20:03:48.206062+00:00
+Generated: 2026-12-05T05:07:55.124446+00:00
 
 ## Active Incident Telemetry
+### [EARTHQUAKE] Green earthquake (Magnitude 6.4M, Depth:575.302km) in Fiji Islands Region 04/12/2026 22:15 UTC, No people affected in 100km.
+- **Cluster ID:** `cluster_earthquake_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green earthquake (Magnitude 6.4M, Depth:575.302km) in Fiji Islands Region 04/12/2026 22:15 UTC, No people affected in 100km. (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 12/4/2026 10:15:57 PM, an earthquake occurred in Fiji Islands Region potentially affecting No people affected in 100km. The earthquake had Magnitude 6.4M, Depth:575.302km.
+
+### [SEVERE_WEATHER] Green forest fire notification in Australia
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Australia (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 04/12/2026, a forest fire started in Australia,  until 04/12/2026.
+
+### [SEVERE_WEATHER] Green forest fire notification in Ghana
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Ghana (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 02/12/2026, a forest fire started in Ghana,  until 04/12/2026.
+
+### [SEVERE_WEATHER] Green forest fire notification in Central African Republic
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Central African Republic (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 01/12/2026, a forest fire started in Central African Republic,  until 04/12/2026.
+
+### [SEVERE_WEATHER] Green forest fire notification in Guyana
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Guyana (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 28/11/2026, a forest fire started in Guyana,  until 04/12/2026.
+
+### [EARTHQUAKE] M 4.9 - 77 km ESE of Pangai, Tonga
+- **Cluster ID:** `cluster_eq_2hk` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 77 km ESE of Pangai, Tonga (Tonga) | Geohash: `2hkmq`
+- **Coordinates:** `[-20.1677, -173.7192]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 10 km: 77 km ESE of Pangai, Tonga.
+
+### [EARTHQUAKE] M 4.7 - 232 km E of Lospalos, Timor Leste
+- **Cluster ID:** `cluster_eq_qye` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 232 km E of Lospalos, Timor Leste (Timor Leste) | Geohash: `qyec3`
+- **Coordinates:** `[-8.2088, 129.0866]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.7 earthquake occurred at a depth of 10 km: 232 km E of Lospalos, Timor Leste.
+
+### [EARTHQUAKE] M 4.5 - 77 km SSW of Severo-Kuril’sk, Russia
+- **Cluster ID:** `cluster_eq_z2y` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 77 km SSW of Severo-Kuril’sk, Russia (Russia) | Geohash: `z2yu7`
+- **Coordinates:** `[49.9926, 155.9043]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 80.49 km: 77 km SSW of Severo-Kuril’sk, Russia.
+
+### [EARTHQUAKE] M 6.4 - Fiji region
+- **Cluster ID:** `cluster_eq_2h0` | **Severity:** `severe` | **Phase:** `escalating`
+- **Location:** Fiji region (Fiji region) | Geohash: `2h073`
+- **Coordinates:** `[-21.9251, -179.5892]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 6.4 earthquake occurred at a depth of 575.302 km: Fiji region.
+
 ### [SEVERE_WEATHER] Green forest fire notification in South Sudan
 - **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green forest fire notification in South Sudan (Global) | Geohash: `00000`
@@ -729,76 +801,4 @@ Generated: 2026-12-04T20:03:48.206062+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** On 16/11/2026, a forest fire started in India,  until 01/12/2026.
-
-### [EARTHQUAKE] M 5.2 - 40 km SSE of Severo-Kuril’sk, Russia
-- **Cluster ID:** `cluster_eq_z2z` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 40 km SSE of Severo-Kuril’sk, Russia (Russia) | Geohash: `z2znr`
-- **Coordinates:** `[50.3578, 156.4191]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.2 earthquake occurred at a depth of 72.111 km: 40 km SSE of Severo-Kuril’sk, Russia.
-
-### [EARTHQUAKE] M 4.5 - 82 km NW of Ternate, Indonesia
-- **Cluster ID:** `cluster_eq_wb4` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 82 km NW of Ternate, Indonesia (Indonesia) | Geohash: `wb4pj`
-- **Coordinates:** `[1.2493, 126.7949]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 91.54 km: 82 km NW of Ternate, Indonesia.
-
-### [EARTHQUAKE] M 5.1 - 225 km E of Kuril’sk, Russia
-- **Cluster ID:** `cluster_eq_z25` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 225 km E of Kuril’sk, Russia (Russia) | Geohash: `z251y`
-- **Coordinates:** `[45.3331, 150.7488]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.1 earthquake occurred at a depth of 35 km: 225 km E of Kuril’sk, Russia.
-
-### [EARTHQUAKE] M 4.6 - 51 km NW of Isangel, Vanuatu
-- **Cluster ID:** `cluster_eq_ru8` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 51 km NW of Isangel, Vanuatu (Vanuatu) | Geohash: `ru84u`
-- **Coordinates:** `[-19.1801, 168.9661]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.6 earthquake occurred at a depth of 157.128 km: 51 km NW of Isangel, Vanuatu.
-
-### [EARTHQUAKE] M 4.5 - 264 km WSW of Adak, Alaska
-- **Cluster ID:** `cluster_eq_zcp` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 264 km WSW of Adak, Alaska (Alaska) | Geohash: `zcpfh`
-- **Coordinates:** `[51.002, 179.8287]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 10 km: 264 km WSW of Adak, Alaska.
-
-### [EARTHQUAKE] M 5.1 - 264 km WSW of Adak, Alaska
-- **Cluster ID:** `cluster_eq_zcp` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 264 km WSW of Adak, Alaska (Alaska) | Geohash: `zcpf7`
-- **Coordinates:** `[51.0404, 179.8062]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.1 earthquake occurred at a depth of 10 km: 264 km WSW of Adak, Alaska.
-
-### [EARTHQUAKE] M 5.3 - 71 km N of Isangel, Vanuatu
-- **Cluster ID:** `cluster_eq_ru8` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 71 km N of Isangel, Vanuatu (Vanuatu) | Geohash: `ru8ks`
-- **Coordinates:** `[-18.8952, 169.3106]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.3 earthquake occurred at a depth of 243.217 km: 71 km N of Isangel, Vanuatu.
-
-### [EARTHQUAKE] M 4.8 - 9 km NW of Point MacKenzie, Alaska
-- **Cluster ID:** `cluster_eq_bdv` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 9 km NW of Point MacKenzie, Alaska (Alaska) | Geohash: `bdvjr`
-- **Coordinates:** `[61.414, -150.122]`
-- **Exposed Infrastructure:** Anchorage Ted Stevens (Trans-Pacific Cargo) (27.5km)
-- **Recommended Agent Actions:** check_air_cargo_delay_ANC
-- **Summary:** A magnitude 4.8 earthquake occurred at a depth of 38.1 km: 9 km NW of Point MacKenzie, Alaska.
-
-### [EARTHQUAKE] M 4.8 - 156 km S of Severo-Kuril’sk, Russia
-- **Cluster ID:** `cluster_eq_z2y` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 156 km S of Severo-Kuril’sk, Russia (Russia) | Geohash: `z2ybq`
-- **Coordinates:** `[49.2675, 156.032]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.8 earthquake occurred at a depth of 40.353 km: 156 km S of Severo-Kuril’sk, Russia.
 

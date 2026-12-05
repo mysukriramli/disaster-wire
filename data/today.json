@@ -1,10 +1,379 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T20:03:48.200551+00:00",
+    "generated_at": "2026-12-05T05:07:55.119651+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "gdacs_b1b7fd65a13ba7a1",
+      "cluster_id": "cluster_earthquake_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "Green earthquake (Magnitude 6.4M, Depth:575.302km) in Fiji Islands Region 04/12/2026 22:15 UTC, No people affected in 100km.",
+      "summary": "On 12/4/2026 10:15:57 PM, an earthquake occurred in Fiji Islands Region potentially affecting No people affected in 100km. The earthquake had Magnitude 6.4M, Depth:575.302km.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green earthquake (Magnitude 6.4M, Depth:575.302km) in Fiji Islands Region 04/12/2026 22:15 UTC, No people affected in 100km.",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-05T05:07:54.274446+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581057",
+          "retrieved_at": "2026-12-05T05:07:54.274446+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_5e175bee5f8b260c",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 04/12/2026, a forest fire started in Australia,  until 04/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-05T05:07:54.274446+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034241",
+          "retrieved_at": "2026-12-05T05:07:54.274446+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_3f11b864498e5782",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Ghana",
+      "summary": "On 02/12/2026, a forest fire started in Ghana,  until 04/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Ghana",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-05T05:07:54.274446+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034239",
+          "retrieved_at": "2026-12-05T05:07:54.274446+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_ffb35d65ddb312b2",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Central African Republic",
+      "summary": "On 01/12/2026, a forest fire started in Central African Republic,  until 04/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Central African Republic",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-05T05:07:54.274446+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034240",
+          "retrieved_at": "2026-12-05T05:07:54.274446+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_b4e1fe7d6b798afb",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Guyana",
+      "summary": "On 28/11/2026, a forest fire started in Guyana,  until 04/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Guyana",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-05T05:07:54.274446+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034242",
+          "retrieved_at": "2026-12-05T05:07:54.274446+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ufuz",
+      "cluster_id": "cluster_eq_2hk",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.9 - 77 km ESE of Pangai, Tonga",
+      "summary": "A magnitude 4.9 earthquake occurred at a depth of 10 km: 77 km ESE of Pangai, Tonga.",
+      "metrics": {
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.88
+      },
+      "location": {
+        "country": "Tonga",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "77 km ESE of Pangai, Tonga",
+        "latitude": -20.1677,
+        "longitude": -173.7192,
+        "geohash": "2hkmq"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-05T04:15:42.745000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz",
+          "retrieved_at": "2026-12-05T05:07:50.961130+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ufuw",
+      "cluster_id": "cluster_eq_qye",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.7 - 232 km E of Lospalos, Timor Leste",
+      "summary": "A magnitude 4.7 earthquake occurred at a depth of 10 km: 232 km E of Lospalos, Timor Leste.",
+      "metrics": {
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.64
+      },
+      "location": {
+        "country": "Timor Leste",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "232 km E of Lospalos, Timor Leste",
+        "latitude": -8.2088,
+        "longitude": 129.0866,
+        "geohash": "qyec3"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-05T03:36:38.309000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw",
+          "retrieved_at": "2026-12-05T05:07:50.961232+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ufui",
+      "cluster_id": "cluster_eq_z2y",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 77 km SSW of Severo-Kuril\u2019sk, Russia",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 80.49 km: 77 km SSW of Severo-Kuril\u2019sk, Russia.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 80.49,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Russia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "77 km SSW of Severo-Kuril\u2019sk, Russia",
+        "latitude": 49.9926,
+        "longitude": 155.9043,
+        "geohash": "z2yu7"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-05T02:36:30.262000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui",
+          "retrieved_at": "2026-12-05T05:07:50.961266+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000ufsm",
+      "cluster_id": "cluster_eq_2h0",
+      "lifecycle_phase": "escalating",
+      "event_type": "earthquake",
+      "severity_level": "severe",
+      "title": "M 6.4 - Fiji region",
+      "summary": "A magnitude 6.4 earthquake occurred at a depth of 575.302 km: Fiji region.",
+      "metrics": {
+        "magnitude": 6.4,
+        "depth_km": 575.302,
+        "wind_speed_kmh": null,
+        "alert_score": 7.68
+      },
+      "location": {
+        "country": "Fiji region",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Fiji region",
+        "latitude": -21.9251,
+        "longitude": -179.5892,
+        "geohash": "2h073"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-04T22:15:57.478000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+          "retrieved_at": "2026-12-05T05:07:50.961298+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_813c534a62f916cd",
       "cluster_id": "cluster_severe_weather_000",
@@ -3733,383 +4102,6 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034185",
           "retrieved_at": "2026-12-02T13:22:43.521361+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000uf17",
-      "cluster_id": "cluster_eq_z2z",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.2 - 40 km SSE of Severo-Kuril\u2019sk, Russia",
-      "summary": "A magnitude 5.2 earthquake occurred at a depth of 72.111 km: 40 km SSE of Severo-Kuril\u2019sk, Russia.",
-      "metrics": {
-        "magnitude": 5.2,
-        "depth_km": 72.111,
-        "wind_speed_kmh": null,
-        "alert_score": 6.24
-      },
-      "location": {
-        "country": "Russia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "40 km SSE of Severo-Kuril\u2019sk, Russia",
-        "latitude": 50.3578,
-        "longitude": 156.4191,
-        "geohash": "z2znr"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-02T11:07:30.222000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf17",
-          "retrieved_at": "2026-12-02T13:22:40.917605+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000uf0z",
-      "cluster_id": "cluster_eq_wb4",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.5 - 82 km NW of Ternate, Indonesia",
-      "summary": "A magnitude 4.5 earthquake occurred at a depth of 91.54 km: 82 km NW of Ternate, Indonesia.",
-      "metrics": {
-        "magnitude": 4.5,
-        "depth_km": 91.54,
-        "wind_speed_kmh": null,
-        "alert_score": 5.3999999999999995
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "82 km NW of Ternate, Indonesia",
-        "latitude": 1.2493,
-        "longitude": 126.7949,
-        "geohash": "wb4pj"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-02T10:33:22.970000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0z",
-          "retrieved_at": "2026-12-02T13:22:40.917753+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000uf0v",
-      "cluster_id": "cluster_eq_z25",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.1 - 225 km E of Kuril\u2019sk, Russia",
-      "summary": "A magnitude 5.1 earthquake occurred at a depth of 35 km: 225 km E of Kuril\u2019sk, Russia.",
-      "metrics": {
-        "magnitude": 5.1,
-        "depth_km": 35.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.119999999999999
-      },
-      "location": {
-        "country": "Russia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "225 km E of Kuril\u2019sk, Russia",
-        "latitude": 45.3331,
-        "longitude": 150.7488,
-        "geohash": "z251y"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-02T10:01:41.758000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0v",
-          "retrieved_at": "2026-12-02T13:22:40.917803+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000uf06",
-      "cluster_id": "cluster_eq_ru8",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.6 - 51 km NW of Isangel, Vanuatu",
-      "summary": "A magnitude 4.6 earthquake occurred at a depth of 157.128 km: 51 km NW of Isangel, Vanuatu.",
-      "metrics": {
-        "magnitude": 4.6,
-        "depth_km": 157.128,
-        "wind_speed_kmh": null,
-        "alert_score": 5.52
-      },
-      "location": {
-        "country": "Vanuatu",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "51 km NW of Isangel, Vanuatu",
-        "latitude": -19.1801,
-        "longitude": 168.9661,
-        "geohash": "ru84u"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-02T07:01:52.301000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf06",
-          "retrieved_at": "2026-12-02T13:22:40.917846+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000uf04",
-      "cluster_id": "cluster_eq_zcp",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.5 - 264 km WSW of Adak, Alaska",
-      "summary": "A magnitude 4.5 earthquake occurred at a depth of 10 km: 264 km WSW of Adak, Alaska.",
-      "metrics": {
-        "magnitude": 4.5,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.3999999999999995
-      },
-      "location": {
-        "country": "Alaska",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "264 km WSW of Adak, Alaska",
-        "latitude": 51.002,
-        "longitude": 179.8287,
-        "geohash": "zcpfh"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-02T06:43:58.132000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf04",
-          "retrieved_at": "2026-12-02T13:22:40.917881+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000uf01",
-      "cluster_id": "cluster_eq_zcp",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.1 - 264 km WSW of Adak, Alaska",
-      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10 km: 264 km WSW of Adak, Alaska.",
-      "metrics": {
-        "magnitude": 5.1,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.119999999999999
-      },
-      "location": {
-        "country": "Alaska",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "264 km WSW of Adak, Alaska",
-        "latitude": 51.0404,
-        "longitude": 179.8062,
-        "geohash": "zcpf7"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-02T06:28:36.720000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf01",
-          "retrieved_at": "2026-12-02T13:22:40.917917+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000uezw",
-      "cluster_id": "cluster_eq_ru8",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.3 - 71 km N of Isangel, Vanuatu",
-      "summary": "A magnitude 5.3 earthquake occurred at a depth of 243.217 km: 71 km N of Isangel, Vanuatu.",
-      "metrics": {
-        "magnitude": 5.3,
-        "depth_km": 243.217,
-        "wind_speed_kmh": null,
-        "alert_score": 6.359999999999999
-      },
-      "location": {
-        "country": "Vanuatu",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "71 km N of Isangel, Vanuatu",
-        "latitude": -18.8952,
-        "longitude": 169.3106,
-        "geohash": "ru8ks"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-02T06:02:43.034000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw",
-          "retrieved_at": "2026-12-02T13:22:40.917950+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_aka2026xvdqji",
-      "cluster_id": "cluster_eq_bdv",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.8 - 9 km NW of Point MacKenzie, Alaska",
-      "summary": "A magnitude 4.8 earthquake occurred at a depth of 38.1 km: 9 km NW of Point MacKenzie, Alaska.",
-      "metrics": {
-        "magnitude": 4.8,
-        "depth_km": 38.1,
-        "wind_speed_kmh": null,
-        "alert_score": 5.76
-      },
-      "location": {
-        "country": "Alaska",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "9 km NW of Point MacKenzie, Alaska",
-        "latitude": 61.414,
-        "longitude": -150.122,
-        "geohash": "bdvjr"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [
-        {
-          "name": "Anchorage Ted Stevens (Trans-Pacific Cargo)",
-          "type": "airport",
-          "code": "ANC",
-          "country": "USA",
-          "distance_km": 27.5
-        }
-      ],
-      "recommended_agent_actions": [
-        "check_air_cargo_delay_ANC"
-      ],
-      "timestamp_utc": "2026-12-02T05:09:15.116000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji",
-          "retrieved_at": "2026-12-02T13:22:40.917992+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000uez8",
-      "cluster_id": "cluster_eq_z2y",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.8 - 156 km S of Severo-Kuril\u2019sk, Russia",
-      "summary": "A magnitude 4.8 earthquake occurred at a depth of 40.353 km: 156 km S of Severo-Kuril\u2019sk, Russia.",
-      "metrics": {
-        "magnitude": 4.8,
-        "depth_km": 40.353,
-        "wind_speed_kmh": null,
-        "alert_score": 5.76
-      },
-      "location": {
-        "country": "Russia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "156 km S of Severo-Kuril\u2019sk, Russia",
-        "latitude": 49.2675,
-        "longitude": 156.032,
-        "geohash": "z2ybq"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-02T04:10:47.885000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uez8",
-          "retrieved_at": "2026-12-02T13:22:40.918054+00:00"
         }
       ]
     }
