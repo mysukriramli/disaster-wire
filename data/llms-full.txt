@@ -1,7 +1,31 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-08T22:46:37.696799+00:00
+Generated: 2026-12-09T08:30:06.227513+00:00
 
 ## Active Incident Telemetry
+### [CYCLONE] Green notification for tropical cyclone KAANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).
+- **Cluster ID:** `cluster_cyclone_000` | **Severity:** `catastrophic` | **Phase:** `stabilizing`
+- **Location:** Green notification for tropical cyclone KAANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm). (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** From 08/12/2026 to 09/12/2026, a Tropical Storm (maximum wind speed of 130 km/h) KAANI-26 was active in NorthIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).
+
+### [SEVERE_WEATHER] Green forest fire notification in Central African Republic
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Central African Republic (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 05/12/2026, a forest fire started in Central African Republic,  until 09/12/2026.
+
+### [EARTHQUAKE] M 4.6 - 42 km NNW of Güiria, Venezuela
+- **Cluster ID:** `cluster_eq_d9g` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 42 km NNW of Güiria, Venezuela (Venezuela) | Geohash: `d9gwk`
+- **Coordinates:** `[10.954, -62.3746]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.6 earthquake occurred at a depth of 108.496 km: 42 km NNW of Güiria, Venezuela.
+
 ### [SEVERE_WEATHER] Green forest fire notification in Central African Republic
 - **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green forest fire notification in Central African Republic (Global) | Geohash: `00000`
@@ -777,28 +801,4 @@ Generated: 2026-12-08T22:46:37.696799+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** A magnitude 5.0 earthquake occurred at a depth of 10 km: west of the Galapagos Islands.
-
-### [EARTHQUAKE] M 5.3 - 71 km NW of Baa, Indonesia
-- **Cluster ID:** `cluster_eq_qwp` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 71 km NW of Baa, Indonesia (Indonesia) | Geohash: `qwpjt`
-- **Coordinates:** `[-10.248, 122.6067]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.3 earthquake occurred at a depth of 10 km: 71 km NW of Baa, Indonesia.
-
-### [EARTHQUAKE] M 4.7 - Antarctic Peninsula
-- **Cluster ID:** `cluster_eq_4s7` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** Antarctic Peninsula (Antarctic Peninsula) | Geohash: `4s7zh`
-- **Coordinates:** `[-64.822, -62.0425]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.7 earthquake occurred at a depth of 10 km: Antarctic Peninsula.
-
-### [EARTHQUAKE] M 4.6 - 52 km NNW of Pante Makasar, Timor Leste
-- **Cluster ID:** `cluster_eq_qy2` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 52 km NNW of Pante Makasar, Timor Leste (Timor Leste) | Geohash: `qy2q0`
-- **Coordinates:** `[-8.7882, 124.1377]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.6 earthquake occurred at a depth of 126.504 km: 52 km NNW of Pante Makasar, Timor Leste.
 

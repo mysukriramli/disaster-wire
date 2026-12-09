@@ -3,6 +3,72 @@
   "features": [
     {
       "type": "Feature",
+      "id": "gdacs_7c56f8f108adb304",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "event_type": "cyclone",
+        "severity_level": "catastrophic",
+        "cluster_id": "cluster_cyclone_000",
+        "geohash": "00000",
+        "title": "Green notification for tropical cyclone KAANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
+        "country": "Global",
+        "magnitude": null,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-09T08:30:05.266949+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gdacs_175813626b58d374",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "event_type": "severe_weather",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_severe_weather_000",
+        "geohash": "00000",
+        "title": "Green forest fire notification in Central African Republic",
+        "country": "Global",
+        "magnitude": null,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-09T08:30:05.266949+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us6000uh5u",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.3746,
+          10.954
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_d9g",
+        "geohash": "d9gwk",
+        "title": "M 4.6 - 42 km NNW of G\u00fciria, Venezuela",
+        "country": "Venezuela",
+        "magnitude": 4.6,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-09T04:04:00.801000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "gdacs_2a810b82c597f828",
       "geometry": {
         "type": "Point",
@@ -2133,72 +2199,6 @@
         "magnitude": 5.0,
         "exposed_infrastructure_count": 0,
         "timestamp_utc": "2026-12-06T18:31:24.661000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us6000ug4r",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          122.6067,
-          -10.248
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_eq_qwp",
-        "geohash": "qwpjt",
-        "title": "M 5.3 - 71 km NW of Baa, Indonesia",
-        "country": "Indonesia",
-        "magnitude": 5.3,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-06T17:33:52.141000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us6000ug4m",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -62.0425,
-          -64.822
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_4s7",
-        "geohash": "4s7zh",
-        "title": "M 4.7 - Antarctic Peninsula",
-        "country": "Antarctic Peninsula",
-        "magnitude": 4.7,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-06T16:17:48.233000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us6000ug40",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          124.1377,
-          -8.7882
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_qy2",
-        "geohash": "qy2q0",
-        "title": "M 4.6 - 52 km NNW of Pante Makasar, Timor Leste",
-        "country": "Timor Leste",
-        "magnitude": 4.6,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-06T13:50:44.061000+00:00"
       }
     }
   ]

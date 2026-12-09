@@ -1,10 +1,133 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08T22:46:37.692734+00:00",
+    "generated_at": "2026-12-09T08:30:06.223423+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "gdacs_7c56f8f108adb304",
+      "cluster_id": "cluster_cyclone_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "cyclone",
+      "severity_level": "catastrophic",
+      "title": "Green notification for tropical cyclone KAANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
+      "summary": "From 08/12/2026 to 09/12/2026, a Tropical Storm (maximum wind speed of 130 km/h) KAANI-26 was active in NorthIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green notification for tropical cyclone KAANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-09T08:30:05.266949+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
+          "retrieved_at": "2026-12-09T08:30:05.266949+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_175813626b58d374",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Central African Republic",
+      "summary": "On 05/12/2026, a forest fire started in Central African Republic,  until 09/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Central African Republic",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-09T08:30:05.266949+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034329",
+          "retrieved_at": "2026-12-09T08:30:05.266949+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us6000uh5u",
+      "cluster_id": "cluster_eq_d9g",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 42 km NNW of G\u00fciria, Venezuela",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 108.496 km: 42 km NNW of G\u00fciria, Venezuela.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 108.496,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Venezuela",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "42 km NNW of G\u00fciria, Venezuela",
+        "latitude": 10.954,
+        "longitude": -62.3746,
+        "geohash": "d9gwk"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-09T04:04:00.801000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u",
+          "retrieved_at": "2026-12-09T08:30:03.225915+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_2a810b82c597f828",
       "cluster_id": "cluster_severe_weather_000",
@@ -3979,129 +4102,6 @@
           "source_name": "USGS Earthquake Hazards Program",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w",
           "retrieved_at": "2026-12-06T22:31:26.440964+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ug4r",
-      "cluster_id": "cluster_eq_qwp",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.3 - 71 km NW of Baa, Indonesia",
-      "summary": "A magnitude 5.3 earthquake occurred at a depth of 10 km: 71 km NW of Baa, Indonesia.",
-      "metrics": {
-        "magnitude": 5.3,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.359999999999999
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "71 km NW of Baa, Indonesia",
-        "latitude": -10.248,
-        "longitude": 122.6067,
-        "geohash": "qwpjt"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-06T17:33:52.141000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
-          "retrieved_at": "2026-12-06T22:31:26.441018+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ug4m",
-      "cluster_id": "cluster_eq_4s7",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.7 - Antarctic Peninsula",
-      "summary": "A magnitude 4.7 earthquake occurred at a depth of 10 km: Antarctic Peninsula.",
-      "metrics": {
-        "magnitude": 4.7,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.64
-      },
-      "location": {
-        "country": "Antarctic Peninsula",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Antarctic Peninsula",
-        "latitude": -64.822,
-        "longitude": -62.0425,
-        "geohash": "4s7zh"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-06T16:17:48.233000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4m",
-          "retrieved_at": "2026-12-06T22:31:26.441066+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us6000ug40",
-      "cluster_id": "cluster_eq_qy2",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.6 - 52 km NNW of Pante Makasar, Timor Leste",
-      "summary": "A magnitude 4.6 earthquake occurred at a depth of 126.504 km: 52 km NNW of Pante Makasar, Timor Leste.",
-      "metrics": {
-        "magnitude": 4.6,
-        "depth_km": 126.504,
-        "wind_speed_kmh": null,
-        "alert_score": 5.52
-      },
-      "location": {
-        "country": "Timor Leste",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "52 km NNW of Pante Makasar, Timor Leste",
-        "latitude": -8.7882,
-        "longitude": 124.1377,
-        "geohash": "qy2q0"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-06T13:50:44.061000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40",
-          "retrieved_at": "2026-12-06T22:31:26.441110+00:00"
         }
       ]
     }
