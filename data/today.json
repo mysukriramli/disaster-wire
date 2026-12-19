@@ -1,10 +1,92 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T23:13:52.432643+00:00",
+    "generated_at": "2026-12-19T03:01:27.227761+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "gdacs_488c3f7f0a0cf0d3",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Uganda, South Sudan",
+      "summary": "On 12/12/2026, a forest fire started in Uganda, South Sudan,  until 18/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Uganda, South Sudan",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-19T03:01:26.312032+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034622",
+          "retrieved_at": "2026-12-19T03:01:26.312032+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u77a",
+      "cluster_id": "cluster_eq_tw1",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.9 - 17 km WSW of Charikar, Afghanistan",
+      "summary": "A magnitude 4.9 earthquake occurred at a depth of 10 km: 17 km WSW of Charikar, Afghanistan.",
+      "metrics": {
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.88
+      },
+      "location": {
+        "country": "Afghanistan",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "17 km WSW of Charikar, Afghanistan",
+        "latitude": 34.9484,
+        "longitude": 69.0005,
+        "geohash": "tw1nf"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-18T23:21:32.707000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
+          "retrieved_at": "2026-12-19T03:01:23.292091+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_1123aa68226d617c",
       "cluster_id": "cluster_earthquake_000",
@@ -457,6 +539,47 @@
       ]
     },
     {
+      "event_id": "usgs_us7000u775",
+      "cluster_id": "cluster_eq_e2j",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.0 - central Mid-Atlantic Ridge",
+      "summary": "A magnitude 5.0 earthquake occurred at a depth of 10 km: central Mid-Atlantic Ridge.",
+      "metrics": {
+        "magnitude": 5.0,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.0
+      },
+      "location": {
+        "country": "central Mid-Atlantic Ridge",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "central Mid-Atlantic Ridge",
+        "latitude": 1.0695,
+        "longitude": -26.4298,
+        "geohash": "e2jnn"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-18T23:00:13.875000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
+          "retrieved_at": "2026-12-19T03:01:23.292228+00:00"
+        }
+      ]
+    },
+    {
       "event_id": "usgs_us7000u76t",
       "cluster_id": "cluster_eq_6eb",
       "lifecycle_phase": "emerging",
@@ -576,6 +699,47 @@
           "source_name": "USGS Earthquake Hazards Program",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
           "retrieved_at": "2026-12-18T23:13:48.341428+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u76a",
+      "cluster_id": "cluster_eq_9fm",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 123 km SW of Puerto Madero, Mexico",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 10 km: 123 km SW of Puerto Madero, Mexico.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Mexico",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "123 km SW of Puerto Madero, Mexico",
+        "latitude": 13.9309,
+        "longitude": -93.2239,
+        "geohash": "9fmxq"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-18T22:05:27.314000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
+          "retrieved_at": "2026-12-19T03:01:23.292274+00:00"
         }
       ]
     },
@@ -3939,170 +4103,6 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027491",
           "retrieved_at": "2026-12-17T17:26:07.656808+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_68e89039e5df4ce0",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "emerging",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
-      "summary": "The  Drought notification level is Orange.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-17T17:26:07.656808+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449",
-          "retrieved_at": "2026-12-17T17:26:07.656808+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_0cd35445ee681426",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "emerging",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
-      "summary": "The  Drought notification level is Orange.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-17T17:26:07.656808+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018332",
-          "retrieved_at": "2026-12-17T17:26:07.656808+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_02fd7fe8e2f8106d",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "emerging",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
-      "summary": "The  Drought notification level is Orange.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-17T17:26:07.656808+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1023877",
-          "retrieved_at": "2026-12-17T17:26:07.656808+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u6uf",
-      "cluster_id": "cluster_eq_xhg",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.5 - Bonin Islands, Japan region",
-      "summary": "A magnitude 4.5 earthquake occurred at a depth of 511.107 km: Bonin Islands, Japan region.",
-      "metrics": {
-        "magnitude": 4.5,
-        "depth_km": 511.107,
-        "wind_speed_kmh": null,
-        "alert_score": 5.3999999999999995
-      },
-      "location": {
-        "country": "Japan region",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Bonin Islands, Japan region",
-        "latitude": 27.964,
-        "longitude": 139.6236,
-        "geohash": "xhgr1"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-17T16:53:14.201000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf",
-          "retrieved_at": "2026-12-17T17:26:00.993082+00:00"
         }
       ]
     }

@@ -3,6 +3,50 @@
   "features": [
     {
       "type": "Feature",
+      "id": "gdacs_488c3f7f0a0cf0d3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "event_type": "severe_weather",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_severe_weather_000",
+        "geohash": "00000",
+        "title": "Green forest fire notification in Uganda, South Sudan",
+        "country": "Global",
+        "magnitude": null,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-19T03:01:26.312032+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u77a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.0005,
+          34.9484
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_tw1",
+        "geohash": "tw1nf",
+        "title": "M 4.9 - 17 km WSW of Charikar, Afghanistan",
+        "country": "Afghanistan",
+        "magnitude": 4.9,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-18T23:21:32.707000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "gdacs_1123aa68226d617c",
       "geometry": {
         "type": "Point",
@@ -245,6 +289,28 @@
     },
     {
       "type": "Feature",
+      "id": "usgs_us7000u775",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.4298,
+          1.0695
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_eq_e2j",
+        "geohash": "e2jnn",
+        "title": "M 5.0 - central Mid-Atlantic Ridge",
+        "country": "central Mid-Atlantic Ridge",
+        "magnitude": 5.0,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-18T23:00:13.875000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "usgs_us7000u76t",
       "geometry": {
         "type": "Point",
@@ -307,6 +373,28 @@
         "magnitude": 5.0,
         "exposed_infrastructure_count": 0,
         "timestamp_utc": "2026-12-18T22:11:23.794000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u76a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.2239,
+          13.9309
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_9fm",
+        "geohash": "9fmxq",
+        "title": "M 4.5 - 123 km SW of Puerto Madero, Mexico",
+        "country": "Mexico",
+        "magnitude": 4.5,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-18T22:05:27.314000+00:00"
       }
     },
     {
@@ -2111,94 +2199,6 @@
         "magnitude": null,
         "exposed_infrastructure_count": 0,
         "timestamp_utc": "2026-12-17T17:26:07.656808+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_68e89039e5df4ce0",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-17T17:26:07.656808+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_0cd35445ee681426",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-17T17:26:07.656808+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_02fd7fe8e2f8106d",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-17T17:26:07.656808+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u6uf",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.6236,
-          27.964
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_xhg",
-        "geohash": "xhgr1",
-        "title": "M 4.5 - Bonin Islands, Japan region",
-        "country": "Japan region",
-        "magnitude": 4.5,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-17T16:53:14.201000+00:00"
       }
     }
   ]

@@ -1,7 +1,23 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-18T23:13:52.436801+00:00
+Generated: 2026-12-19T03:01:27.232963+00:00
 
 ## Active Incident Telemetry
+### [SEVERE_WEATHER] Green forest fire notification in Uganda, South Sudan
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Uganda, South Sudan (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 12/12/2026, a forest fire started in Uganda, South Sudan,  until 18/12/2026.
+
+### [EARTHQUAKE] M 4.9 - 17 km WSW of Charikar, Afghanistan
+- **Cluster ID:** `cluster_eq_tw1` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 17 km WSW of Charikar, Afghanistan (Afghanistan) | Geohash: `tw1nf`
+- **Coordinates:** `[34.9484, 69.0005]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 10 km: 17 km WSW of Charikar, Afghanistan.
+
 ### [EARTHQUAKE] Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].
 - **Cluster ID:** `cluster_earthquake_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown]. (Global) | Geohash: `00000`
@@ -90,6 +106,14 @@ Generated: 2026-12-18T23:13:52.436801+00:00
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** On 08/12/2026, a forest fire started in Ghana,  until 18/12/2026.
 
+### [EARTHQUAKE] M 5.0 - central Mid-Atlantic Ridge
+- **Cluster ID:** `cluster_eq_e2j` | **Severity:** `moderate` | **Phase:** `emerging`
+- **Location:** central Mid-Atlantic Ridge (central Mid-Atlantic Ridge) | Geohash: `e2jnn`
+- **Coordinates:** `[1.0695, -26.4298]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 5.0 earthquake occurred at a depth of 10 km: central Mid-Atlantic Ridge.
+
 ### [EARTHQUAKE] M 5.1 - 100 km W of El Aguilar, Argentina
 - **Cluster ID:** `cluster_eq_6eb` | **Severity:** `moderate` | **Phase:** `emerging`
 - **Location:** 100 km W of El Aguilar, Argentina (Argentina) | Geohash: `6ebs4`
@@ -113,6 +137,14 @@ Generated: 2026-12-18T23:13:52.436801+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** A magnitude 5.0 earthquake occurred at a depth of 86.06 km: 57 km WSW of Puerto Madero, Mexico.
+
+### [EARTHQUAKE] M 4.5 - 123 km SW of Puerto Madero, Mexico
+- **Cluster ID:** `cluster_eq_9fm` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 123 km SW of Puerto Madero, Mexico (Mexico) | Geohash: `9fmxq`
+- **Coordinates:** `[13.9309, -93.2239]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 10 km: 123 km SW of Puerto Madero, Mexico.
 
 ### [EARTHQUAKE] M 5.5 - central Mid-Atlantic Ridge
 - **Cluster ID:** `cluster_eq_e2j` | **Severity:** `moderate` | **Phase:** `emerging`
@@ -769,36 +801,4 @@ Generated: 2026-12-18T23:13:52.436801+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** The  Drought notification level is Green.
-
-### [SEVERE_WEATHER] Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** The  Drought notification level is Orange.
-
-### [SEVERE_WEATHER] Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine, (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** The  Drought notification level is Orange.
-
-### [SEVERE_WEATHER] Drought is on going in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** Drought is on going in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** The  Drought notification level is Orange.
-
-### [EARTHQUAKE] M 4.5 - Bonin Islands, Japan region
-- **Cluster ID:** `cluster_eq_xhg` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** Bonin Islands, Japan region (Japan region) | Geohash: `xhgr1`
-- **Coordinates:** `[27.964, 139.6236]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 511.107 km: Bonin Islands, Japan region.
 
