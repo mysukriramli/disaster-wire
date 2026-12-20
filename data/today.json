@@ -1,10 +1,174 @@
 {
   "metadata": {
-    "generated_at": "2026-12-19T22:39:08.642319+00:00",
+    "generated_at": "2026-12-20T02:47:10.712107+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "gdacs_4f551372dfd64260",
+      "cluster_id": "cluster_earthquake_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
+      "summary": "On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-20T02:47:09.954537+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
+          "retrieved_at": "2026-12-20T02:47:09.954537+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_a924432d52f9bff5",
+      "cluster_id": "cluster_earthquake_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 50 thousand in MMI VI.",
+      "summary": "On 12/18/2026 12:54:45 PM, an earthquake occurred in Russia potentially affecting 50 thousand in MMI VI. The earthquake had Magnitude 7.1M, Depth:79.744km.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 50 thousand in MMI VI.",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-20T02:47:09.954537+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
+          "retrieved_at": "2026-12-20T02:47:09.954537+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u7ci",
+      "cluster_id": "cluster_eq_5mp",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.8 - South Sandwich Islands region",
+      "summary": "A magnitude 5.8 earthquake occurred at a depth of 10 km: South Sandwich Islands region.",
+      "metrics": {
+        "magnitude": 5.8,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.96
+      },
+      "location": {
+        "country": "South Sandwich Islands region",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "South Sandwich Islands region",
+        "latitude": -60.9289,
+        "longitude": -23.2279,
+        "geohash": "5mpmr"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-20T01:00:18.662000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci",
+          "retrieved_at": "2026-12-20T02:47:06.090814+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u7cg",
+      "cluster_id": "cluster_eq_d79",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.8 - 43 km S of Guisa, Cuba",
+      "summary": "A magnitude 4.8 earthquake occurred at a depth of 10 km: 43 km S of Guisa, Cuba.",
+      "metrics": {
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.76
+      },
+      "location": {
+        "country": "Cuba",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "43 km S of Guisa, Cuba",
+        "latitude": 19.8674,
+        "longitude": -76.6138,
+        "geohash": "d7990"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-20T00:32:44.682000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg",
+          "retrieved_at": "2026-12-20T02:47:06.091013+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_120d9940d6eb42f6",
       "cluster_id": "cluster_earthquake_000",
@@ -822,6 +986,47 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034664",
           "retrieved_at": "2026-12-19T22:39:07.703682+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u7bx",
+      "cluster_id": "cluster_eq_rsz",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.7 - 57 km SW of Port-Vila, Vanuatu",
+      "summary": "A magnitude 4.7 earthquake occurred at a depth of 35 km: 57 km SW of Port-Vila, Vanuatu.",
+      "metrics": {
+        "magnitude": 4.7,
+        "depth_km": 35.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.64
+      },
+      "location": {
+        "country": "Vanuatu",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "57 km SW of Port-Vila, Vanuatu",
+        "latitude": -18.1242,
+        "longitude": 167.9554,
+        "geohash": "rsz2v"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-19T22:17:53.262000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
+          "retrieved_at": "2026-12-20T02:47:06.091092+00:00"
         }
       ]
     },
@@ -3897,212 +4102,6 @@
           "source_name": "USGS Earthquake Hazards Program",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r",
           "retrieved_at": "2026-12-18T23:13:48.341510+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u72q",
-      "cluster_id": "cluster_eq_tuz",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.5 - 11 km SW of Ha, Bhutan",
-      "summary": "A magnitude 4.5 earthquake occurred at a depth of 10 km: 11 km SW of Ha, Bhutan.",
-      "metrics": {
-        "magnitude": 4.5,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.3999999999999995
-      },
-      "location": {
-        "country": "Bhutan",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "11 km SW of Ha, Bhutan",
-        "latitude": 27.3048,
-        "longitude": 89.2048,
-        "geohash": "tuz7m"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-18T14:20:33.848000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q",
-          "retrieved_at": "2026-12-18T23:13:48.341536+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u72g",
-      "cluster_id": "cluster_eq_rr9",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.9 - 100 km SSE of Lorengau, Papua New Guinea",
-      "summary": "A magnitude 4.9 earthquake occurred at a depth of 10 km: 100 km SSE of Lorengau, Papua New Guinea.",
-      "metrics": {
-        "magnitude": 4.9,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.88
-      },
-      "location": {
-        "country": "Papua New Guinea",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "100 km SSE of Lorengau, Papua New Guinea",
-        "latitude": -2.7961,
-        "longitude": 147.7652,
-        "geohash": "rr904"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-18T13:23:51.558000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
-          "retrieved_at": "2026-12-18T17:04:20.394165+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u727",
-      "cluster_id": "cluster_eq_xrb",
-      "lifecycle_phase": "escalating",
-      "event_type": "earthquake",
-      "severity_level": "catastrophic",
-      "title": "M 7.1 - East of Hokkaido, Japan",
-      "summary": "A magnitude 7.1 earthquake occurred at a depth of 79.744 km: East of Hokkaido, Japan.",
-      "metrics": {
-        "magnitude": 7.1,
-        "depth_km": 79.744,
-        "wind_speed_kmh": null,
-        "alert_score": 8.52
-      },
-      "location": {
-        "country": "Japan",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "East of Hokkaido, Japan",
-        "latitude": 44.0264,
-        "longitude": 147.6085,
-        "geohash": "xrbfq"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "inspect_maritime_tsunami_bulletins",
-        "monitor_aftershocks"
-      ],
-      "timestamp_utc": "2026-12-18T12:54:45.853000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-          "retrieved_at": "2026-12-18T17:04:20.394328+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u71v",
-      "cluster_id": "cluster_eq_67z",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.5 - 48 km SE of San Pedro de Atacama, Chile",
-      "summary": "A magnitude 4.5 earthquake occurred at a depth of 119.581 km: 48 km SE of San Pedro de Atacama, Chile.",
-      "metrics": {
-        "magnitude": 4.5,
-        "depth_km": 119.581,
-        "wind_speed_kmh": null,
-        "alert_score": 5.3999999999999995
-      },
-      "location": {
-        "country": "Chile",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "48 km SE of San Pedro de Atacama, Chile",
-        "latitude": -23.1834,
-        "longitude": -67.831,
-        "geohash": "67zu0"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-18T10:29:22.052000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v",
-          "retrieved_at": "2026-12-18T17:04:20.394394+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u71r",
-      "cluster_id": "cluster_eq_ruq",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.8 - 296 km S of Sigatoka, Fiji",
-      "summary": "A magnitude 4.8 earthquake occurred at a depth of 10 km: 296 km S of Sigatoka, Fiji.",
-      "metrics": {
-        "magnitude": 4.8,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.76
-      },
-      "location": {
-        "country": "Fiji",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "296 km S of Sigatoka, Fiji",
-        "latitude": -20.8146,
-        "longitude": 177.2728,
-        "geohash": "ruq19"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-18T10:13:23.622000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r",
-          "retrieved_at": "2026-12-18T17:04:20.394454+00:00"
         }
       ]
     }

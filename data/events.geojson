@@ -3,6 +3,94 @@
   "features": [
     {
       "type": "Feature",
+      "id": "gdacs_4f551372dfd64260",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_earthquake_000",
+        "geohash": "00000",
+        "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
+        "country": "Global",
+        "magnitude": null,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-20T02:47:09.954537+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gdacs_a924432d52f9bff5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_earthquake_000",
+        "geohash": "00000",
+        "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 50 thousand in MMI VI.",
+        "country": "Global",
+        "magnitude": null,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-20T02:47:09.954537+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u7ci",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.2279,
+          -60.9289
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_eq_5mp",
+        "geohash": "5mpmr",
+        "title": "M 5.8 - South Sandwich Islands region",
+        "country": "South Sandwich Islands region",
+        "magnitude": 5.8,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-20T01:00:18.662000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u7cg",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6138,
+          19.8674
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_d79",
+        "geohash": "d7990",
+        "title": "M 4.8 - 43 km S of Guisa, Cuba",
+        "country": "Cuba",
+        "magnitude": 4.8,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-20T00:32:44.682000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "gdacs_120d9940d6eb42f6",
       "geometry": {
         "type": "Point",
@@ -439,6 +527,28 @@
         "magnitude": null,
         "exposed_infrastructure_count": 0,
         "timestamp_utc": "2026-12-19T22:39:07.703682+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u7bx",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.9554,
+          -18.1242
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_rsz",
+        "geohash": "rsz2v",
+        "title": "M 4.7 - 57 km SW of Port-Vila, Vanuatu",
+        "country": "Vanuatu",
+        "magnitude": 4.7,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-19T22:17:53.262000+00:00"
       }
     },
     {
@@ -2089,116 +2199,6 @@
         "magnitude": 4.5,
         "exposed_infrastructure_count": 0,
         "timestamp_utc": "2026-12-18T14:24:18.411000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u72q",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          89.2048,
-          27.3048
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_tuz",
-        "geohash": "tuz7m",
-        "title": "M 4.5 - 11 km SW of Ha, Bhutan",
-        "country": "Bhutan",
-        "magnitude": 4.5,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-18T14:20:33.848000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u72g",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.7652,
-          -2.7961
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_rr9",
-        "geohash": "rr904",
-        "title": "M 4.9 - 100 km SSE of Lorengau, Papua New Guinea",
-        "country": "Papua New Guinea",
-        "magnitude": 4.9,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-18T13:23:51.558000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u727",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.6085,
-          44.0264
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "catastrophic",
-        "cluster_id": "cluster_eq_xrb",
-        "geohash": "xrbfq",
-        "title": "M 7.1 - East of Hokkaido, Japan",
-        "country": "Japan",
-        "magnitude": 7.1,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-18T12:54:45.853000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u71v",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -67.831,
-          -23.1834
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_67z",
-        "geohash": "67zu0",
-        "title": "M 4.5 - 48 km SE of San Pedro de Atacama, Chile",
-        "country": "Chile",
-        "magnitude": 4.5,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-18T10:29:22.052000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u71r",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          177.2728,
-          -20.8146
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_ruq",
-        "geohash": "ruq19",
-        "title": "M 4.8 - 296 km S of Sigatoka, Fiji",
-        "country": "Fiji",
-        "magnitude": 4.8,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-18T10:13:23.622000+00:00"
       }
     }
   ]

@@ -1,7 +1,39 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-19T22:39:08.648281+00:00
+Generated: 2026-12-20T02:47:10.718591+00:00
 
 ## Active Incident Telemetry
+### [EARTHQUAKE] Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].
+- **Cluster ID:** `cluster_earthquake_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown]. (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.
+
+### [EARTHQUAKE] Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 50 thousand in MMI VI.
+- **Cluster ID:** `cluster_earthquake_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 50 thousand in MMI VI. (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 12/18/2026 12:54:45 PM, an earthquake occurred in Russia potentially affecting 50 thousand in MMI VI. The earthquake had Magnitude 7.1M, Depth:79.744km.
+
+### [EARTHQUAKE] M 5.8 - South Sandwich Islands region
+- **Cluster ID:** `cluster_eq_5mp` | **Severity:** `moderate` | **Phase:** `emerging`
+- **Location:** South Sandwich Islands region (South Sandwich Islands region) | Geohash: `5mpmr`
+- **Coordinates:** `[-60.9289, -23.2279]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 5.8 earthquake occurred at a depth of 10 km: South Sandwich Islands region.
+
+### [EARTHQUAKE] M 4.8 - 43 km S of Guisa, Cuba
+- **Cluster ID:** `cluster_eq_d79` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 43 km S of Guisa, Cuba (Cuba) | Geohash: `d7990`
+- **Coordinates:** `[19.8674, -76.6138]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.8 earthquake occurred at a depth of 10 km: 43 km S of Guisa, Cuba.
+
 ### [EARTHQUAKE] Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).
 - **Cluster ID:** `cluster_earthquake_000` | **Severity:** `severe` | **Phase:** `emerging`
 - **Location:** Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII). (Global) | Geohash: `00000`
@@ -161,6 +193,14 @@ Generated: 2026-12-19T22:39:08.648281+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** On 07/12/2026, a forest fire started in Ghana,  until 19/12/2026.
+
+### [EARTHQUAKE] M 4.7 - 57 km SW of Port-Vila, Vanuatu
+- **Cluster ID:** `cluster_eq_rsz` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 57 km SW of Port-Vila, Vanuatu (Vanuatu) | Geohash: `rsz2v`
+- **Coordinates:** `[-18.1242, 167.9554]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.7 earthquake occurred at a depth of 35 km: 57 km SW of Port-Vila, Vanuatu.
 
 ### [EARTHQUAKE] M 4.5 - 105 km SSE of Lata, Solomon Islands
 - **Cluster ID:** `cluster_eq_rty` | **Severity:** `minor` | **Phase:** `emerging`
@@ -761,44 +801,4 @@ Generated: 2026-12-19T22:39:08.648281+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** A magnitude 4.5 earthquake occurred at a depth of 179.254 km: 90 km WNW of San Antonio de los Cobres, Argentina.
-
-### [EARTHQUAKE] M 4.5 - 11 km SW of Ha, Bhutan
-- **Cluster ID:** `cluster_eq_tuz` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 11 km SW of Ha, Bhutan (Bhutan) | Geohash: `tuz7m`
-- **Coordinates:** `[27.3048, 89.2048]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 10 km: 11 km SW of Ha, Bhutan.
-
-### [EARTHQUAKE] M 4.9 - 100 km SSE of Lorengau, Papua New Guinea
-- **Cluster ID:** `cluster_eq_rr9` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 100 km SSE of Lorengau, Papua New Guinea (Papua New Guinea) | Geohash: `rr904`
-- **Coordinates:** `[-2.7961, 147.7652]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 10 km: 100 km SSE of Lorengau, Papua New Guinea.
-
-### [EARTHQUAKE] M 7.1 - East of Hokkaido, Japan
-- **Cluster ID:** `cluster_eq_xrb` | **Severity:** `catastrophic` | **Phase:** `escalating`
-- **Location:** East of Hokkaido, Japan (Japan) | Geohash: `xrbfq`
-- **Coordinates:** `[44.0264, 147.6085]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** inspect_maritime_tsunami_bulletins, monitor_aftershocks
-- **Summary:** A magnitude 7.1 earthquake occurred at a depth of 79.744 km: East of Hokkaido, Japan.
-
-### [EARTHQUAKE] M 4.5 - 48 km SE of San Pedro de Atacama, Chile
-- **Cluster ID:** `cluster_eq_67z` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 48 km SE of San Pedro de Atacama, Chile (Chile) | Geohash: `67zu0`
-- **Coordinates:** `[-23.1834, -67.831]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 119.581 km: 48 km SE of San Pedro de Atacama, Chile.
-
-### [EARTHQUAKE] M 4.8 - 296 km S of Sigatoka, Fiji
-- **Cluster ID:** `cluster_eq_ruq` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 296 km S of Sigatoka, Fiji (Fiji) | Geohash: `ruq19`
-- **Coordinates:** `[-20.8146, 177.2728]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.8 earthquake occurred at a depth of 10 km: 296 km S of Sigatoka, Fiji.
 
