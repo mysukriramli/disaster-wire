@@ -1,7 +1,23 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-20T22:56:49.075028+00:00
+Generated: 2026-12-21T03:02:59.932082+00:00
 
 ## Active Incident Telemetry
+### [EARTHQUAKE] M 4.9 - 132 km NW of Neiafu, Tonga
+- **Cluster ID:** `cluster_eq_2hg` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 132 km NW of Neiafu, Tonga (Tonga) | Geohash: `2hgd7`
+- **Coordinates:** `[-17.842, -174.9116]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 205.106 km: 132 km NW of Neiafu, Tonga.
+
+### [EARTHQUAKE] M 4.8 - 149 km NW of Puerto Villamil, Ecuador
+- **Cluster ID:** `cluster_eq_3zy` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 149 km NW of Puerto Villamil, Ecuador (Ecuador) | Geohash: `3zyx6`
+- **Coordinates:** `[-0.1152, -92.0143]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.8 earthquake occurred at a depth of 10 km: 149 km NW of Puerto Villamil, Ecuador.
+
 ### [SEVERE_WEATHER] Green forest fire notification in South Sudan
 - **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green forest fire notification in South Sudan (Global) | Geohash: `00000`
@@ -785,20 +801,4 @@ Generated: 2026-12-20T22:56:49.075028+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** A magnitude 5.0 earthquake occurred at a depth of 10 km: central Mid-Atlantic Ridge.
-
-### [EARTHQUAKE] M 5.1 - 100 km W of El Aguilar, Argentina
-- **Cluster ID:** `cluster_eq_6eb` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 100 km W of El Aguilar, Argentina (Argentina) | Geohash: `6ebs4`
-- **Coordinates:** `[-23.1934, -66.6654]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.1 earthquake occurred at a depth of 202.816 km: 100 km W of El Aguilar, Argentina.
-
-### [EARTHQUAKE] M 5.6 - 244 km N of Saipan, Northern Mariana Islands
-- **Cluster ID:** `cluster_eq_x5p` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 244 km N of Saipan, Northern Mariana Islands (Northern Mariana Islands) | Geohash: `x5pg1`
-- **Coordinates:** `[17.4092, 145.9585]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.6 earthquake occurred at a depth of 112.588 km: 244 km N of Saipan, Northern Mariana Islands.
 

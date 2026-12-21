@@ -3,6 +3,50 @@
   "features": [
     {
       "type": "Feature",
+      "id": "usgs_us7000u7ir",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -174.9116,
+          -17.842
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_2hg",
+        "geohash": "2hgd7",
+        "title": "M 4.9 - 132 km NW of Neiafu, Tonga",
+        "country": "Tonga",
+        "magnitude": 4.9,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-21T01:48:45.915000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u7ic",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.0143,
+          -0.1152
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_3zy",
+        "geohash": "3zyx6",
+        "title": "M 4.8 - 149 km NW of Puerto Villamil, Ecuador",
+        "country": "Ecuador",
+        "magnitude": 4.8,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-21T00:06:19.993000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "gdacs_38ba447f27d71e42",
       "geometry": {
         "type": "Point",
@@ -2155,50 +2199,6 @@
         "magnitude": 5.0,
         "exposed_infrastructure_count": 0,
         "timestamp_utc": "2026-12-18T23:00:13.875000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u76t",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -66.6654,
-          -23.1934
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_eq_6eb",
-        "geohash": "6ebs4",
-        "title": "M 5.1 - 100 km W of El Aguilar, Argentina",
-        "country": "Argentina",
-        "magnitude": 5.1,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-18T22:38:17.823000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u76p",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.9585,
-          17.4092
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_eq_x5p",
-        "geohash": "x5pg1",
-        "title": "M 5.6 - 244 km N of Saipan, Northern Mariana Islands",
-        "country": "Northern Mariana Islands",
-        "magnitude": 5.6,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-18T22:28:12.078000+00:00"
       }
     }
   ]
