@@ -1,7 +1,31 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-21T03:02:59.932082+00:00
+Generated: 2026-12-21T11:21:12.842272+00:00
 
 ## Active Incident Telemetry
+### [SEVERE_WEATHER] Green forest fire notification in South Sudan, Ethiopia
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in South Sudan, Ethiopia (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 18/12/2026, a forest fire started in South Sudan, Ethiopia,  until 18/12/2026.
+
+### [EARTHQUAKE] M 5.0 - 8 km NE of La Cocha, Argentina
+- **Cluster ID:** `cluster_eq_6e1` | **Severity:** `moderate` | **Phase:** `emerging`
+- **Location:** 8 km NE of La Cocha, Argentina (Argentina) | Geohash: `6e16k`
+- **Coordinates:** `[-27.7143, -65.5325]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 5.0 earthquake occurred at a depth of 10 km: 8 km NE of La Cocha, Argentina.
+
+### [EARTHQUAKE] M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea
+- **Cluster ID:** `cluster_eq_rq8` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 85 km SSW of Finschhafen, Papua New Guinea (Papua New Guinea) | Geohash: `rq8yw`
+- **Coordinates:** `[-7.2934, 147.6117]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 46.888 km: 85 km SSW of Finschhafen, Papua New Guinea.
+
 ### [EARTHQUAKE] M 4.9 - 132 km NW of Neiafu, Tonga
 - **Cluster ID:** `cluster_eq_2hg` | **Severity:** `minor` | **Phase:** `emerging`
 - **Location:** 132 km NW of Neiafu, Tonga (Tonga) | Geohash: `2hgd7`
@@ -777,28 +801,4 @@ Generated: 2026-12-21T03:02:59.932082+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** On 10/12/2026, a forest fire started in Nigeria,  until 18/12/2026.
-
-### [SEVERE_WEATHER] Green forest fire notification in Nigeria
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in Nigeria (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 09/12/2026, a forest fire started in Nigeria,  until 18/12/2026.
-
-### [SEVERE_WEATHER] Green forest fire notification in Ghana
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in Ghana (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 08/12/2026, a forest fire started in Ghana,  until 18/12/2026.
-
-### [EARTHQUAKE] M 5.0 - central Mid-Atlantic Ridge
-- **Cluster ID:** `cluster_eq_e2j` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** central Mid-Atlantic Ridge (central Mid-Atlantic Ridge) | Geohash: `e2jnn`
-- **Coordinates:** `[1.0695, -26.4298]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.0 earthquake occurred at a depth of 10 km: central Mid-Atlantic Ridge.
 

@@ -1,10 +1,133 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T03:02:59.925421+00:00",
+    "generated_at": "2026-12-21T11:21:12.837458+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "gdacs_55104d3a04a737e5",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in South Sudan, Ethiopia",
+      "summary": "On 18/12/2026, a forest fire started in South Sudan, Ethiopia,  until 18/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in South Sudan, Ethiopia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-21T11:21:12.380615+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609",
+          "retrieved_at": "2026-12-21T11:21:12.380615+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u7kb",
+      "cluster_id": "cluster_eq_6e1",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.0 - 8 km NE of La Cocha, Argentina",
+      "summary": "A magnitude 5.0 earthquake occurred at a depth of 10 km: 8 km NE of La Cocha, Argentina.",
+      "metrics": {
+        "magnitude": 5.0,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.0
+      },
+      "location": {
+        "country": "Argentina",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "8 km NE of La Cocha, Argentina",
+        "latitude": -27.7143,
+        "longitude": -65.5325,
+        "geohash": "6e16k"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-21T07:23:11.957000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
+          "retrieved_at": "2026-12-21T11:21:09.682633+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u7j0",
+      "cluster_id": "cluster_eq_rq8",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 46.888 km: 85 km SSW of Finschhafen, Papua New Guinea.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 46.888,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Papua New Guinea",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "85 km SSW of Finschhafen, Papua New Guinea",
+        "latitude": -7.2934,
+        "longitude": 147.6117,
+        "geohash": "rq8yw"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-21T04:11:00.728000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0",
+          "retrieved_at": "2026-12-21T11:21:09.682733+00:00"
+        }
+      ]
+    },
     {
       "event_id": "usgs_us7000u7ir",
       "cluster_id": "cluster_eq_2hg",
@@ -3979,129 +4102,6 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034632",
           "retrieved_at": "2026-12-18T23:13:51.657965+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_a20456c3aaab901a",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Nigeria",
-      "summary": "On 09/12/2026, a forest fire started in Nigeria,  until 18/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Nigeria",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-18T23:13:51.657965+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034633",
-          "retrieved_at": "2026-12-18T23:13:51.657965+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_0f64137c0aa12384",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Ghana",
-      "summary": "On 08/12/2026, a forest fire started in Ghana,  until 18/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Ghana",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-18T23:13:51.657965+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034634",
-          "retrieved_at": "2026-12-18T23:13:51.657965+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u775",
-      "cluster_id": "cluster_eq_e2j",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.0 - central Mid-Atlantic Ridge",
-      "summary": "A magnitude 5.0 earthquake occurred at a depth of 10 km: central Mid-Atlantic Ridge.",
-      "metrics": {
-        "magnitude": 5.0,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.0
-      },
-      "location": {
-        "country": "central Mid-Atlantic Ridge",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "central Mid-Atlantic Ridge",
-        "latitude": 1.0695,
-        "longitude": -26.4298,
-        "geohash": "e2jnn"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-18T23:00:13.875000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
-          "retrieved_at": "2026-12-19T03:01:23.292228+00:00"
         }
       ]
     }
