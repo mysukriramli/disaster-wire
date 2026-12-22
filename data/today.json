@@ -1,10 +1,256 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T20:34:00.538705+00:00",
+    "generated_at": "2026-12-22T04:48:32.139036+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "gdacs_b0671e38f9a56e91",
+      "cluster_id": "cluster_earthquake_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
+      "summary": "On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-22T04:48:31.445486+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
+          "retrieved_at": "2026-12-22T04:48:31.445486+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_3af99e9ad0f0b69b",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Brazil",
+      "summary": "On 10/12/2026, a forest fire started in Brazil,  until 21/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Brazil",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-22T04:48:31.445486+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034700",
+          "retrieved_at": "2026-12-22T04:48:31.445486+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u7u1",
+      "cluster_id": "cluster_eq_2hs",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.7 - 56 km ESE of Neiafu, Tonga",
+      "summary": "A magnitude 4.7 earthquake occurred at a depth of 10 km: 56 km ESE of Neiafu, Tonga.",
+      "metrics": {
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.64
+      },
+      "location": {
+        "country": "Tonga",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "56 km ESE of Neiafu, Tonga",
+        "latitude": -18.7536,
+        "longitude": -173.463,
+        "geohash": "2hstk"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-22T03:46:50.062000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
+          "retrieved_at": "2026-12-22T04:48:29.317133+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u7tr",
+      "cluster_id": "cluster_eq_635",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 53 km WSW of Carahue, Chile",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 32.091 km: 53 km WSW of Carahue, Chile.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 32.091,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Chile",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "53 km WSW of Carahue, Chile",
+        "latitude": -38.8972,
+        "longitude": -73.7341,
+        "geohash": "635dd"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-22T02:20:41.181000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tr",
+          "retrieved_at": "2026-12-22T04:48:29.317279+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u7tf",
+      "cluster_id": "cluster_eq_z91",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.9 - 176 km SE of Vilyuchinsk, Russia",
+      "summary": "A magnitude 4.9 earthquake occurred at a depth of 23.278 km: 176 km SE of Vilyuchinsk, Russia.",
+      "metrics": {
+        "magnitude": 4.9,
+        "depth_km": 23.278,
+        "wind_speed_kmh": null,
+        "alert_score": 5.88
+      },
+      "location": {
+        "country": "Russia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "176 km SE of Vilyuchinsk, Russia",
+        "latitude": 51.8132,
+        "longitude": 160.2466,
+        "geohash": "z91yy"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-22T01:16:19.029000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
+          "retrieved_at": "2026-12-22T04:48:29.317326+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u7qu",
+      "cluster_id": "cluster_eq_b17",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.5 - 54 km W of Atka, Alaska",
+      "summary": "A magnitude 5.5 earthquake occurred at a depth of 118.503 km: 54 km W of Atka, Alaska.",
+      "metrics": {
+        "magnitude": 5.5,
+        "depth_km": 118.503,
+        "wind_speed_kmh": null,
+        "alert_score": 6.6
+      },
+      "location": {
+        "country": "Alaska",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "54 km W of Atka, Alaska",
+        "latitude": 52.2169,
+        "longitude": -174.9995,
+        "geohash": "b1791"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-21T20:47:04.311000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
+          "retrieved_at": "2026-12-22T04:48:29.317368+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_4d72a2967c185f64",
       "cluster_id": "cluster_severe_weather_000",
@@ -3881,252 +4127,6 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034643",
           "retrieved_at": "2026-12-19T16:14:08.493705+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_e55e2d4cea4330c1",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in South Sudan",
-      "summary": "On 17/12/2026, a forest fire started in South Sudan,  until 19/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in South Sudan",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-19T16:14:08.493705+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034644",
-          "retrieved_at": "2026-12-19T16:14:08.493705+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_3373a26667dfa9f5",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Central African Republic",
-      "summary": "On 17/12/2026, a forest fire started in Central African Republic,  until 19/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Central African Republic",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-19T16:14:08.493705+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034645",
-          "retrieved_at": "2026-12-19T16:14:08.493705+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_d1822887dedc7c34",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Central African Republic, South Sudan",
-      "summary": "On 12/12/2026, a forest fire started in Central African Republic, South Sudan,  until 19/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Central African Republic, South Sudan",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-19T16:14:08.493705+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034466",
-          "retrieved_at": "2026-12-19T16:14:08.493705+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u7af",
-      "cluster_id": "cluster_eq_2hc",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.9 - 294 km E of Levuka, Fiji",
-      "summary": "A magnitude 4.9 earthquake occurred at a depth of 525.171 km: 294 km E of Levuka, Fiji.",
-      "metrics": {
-        "magnitude": 4.9,
-        "depth_km": 525.171,
-        "wind_speed_kmh": null,
-        "alert_score": 5.88
-      },
-      "location": {
-        "country": "Fiji",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "294 km E of Levuka, Fiji",
-        "latitude": -18.1089,
-        "longitude": -177.9005,
-        "geohash": "2hc2z"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-19T14:43:33.467000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af",
-          "retrieved_at": "2026-12-19T16:14:05.418677+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u7ac",
-      "cluster_id": "cluster_eq_tw6",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.5 - 45 km S of Jurm, Afghanistan",
-      "summary": "A magnitude 4.5 earthquake occurred at a depth of 210.61 km: 45 km S of Jurm, Afghanistan.",
-      "metrics": {
-        "magnitude": 4.5,
-        "depth_km": 210.61,
-        "wind_speed_kmh": null,
-        "alert_score": 5.3999999999999995
-      },
-      "location": {
-        "country": "Afghanistan",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "45 km S of Jurm, Afghanistan",
-        "latitude": 36.46,
-        "longitude": 70.8944,
-        "geohash": "tw6rm"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-19T14:13:58.751000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac",
-          "retrieved_at": "2026-12-19T16:14:05.418830+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_6407444040889871",
-      "cluster_id": "cluster_earthquake_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
-      "summary": "On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-19T09:44:38.028640+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
-          "retrieved_at": "2026-12-19T09:44:38.028640+00:00"
         }
       ]
     }

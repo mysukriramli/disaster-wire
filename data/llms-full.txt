@@ -1,7 +1,55 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-21T20:34:00.542722+00:00
+Generated: 2026-12-22T04:48:32.144284+00:00
 
 ## Active Incident Telemetry
+### [EARTHQUAKE] Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.
+- **Cluster ID:** `cluster_earthquake_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III. (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km.
+
+### [SEVERE_WEATHER] Green forest fire notification in Brazil
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Brazil (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 10/12/2026, a forest fire started in Brazil,  until 21/12/2026.
+
+### [EARTHQUAKE] M 4.7 - 56 km ESE of Neiafu, Tonga
+- **Cluster ID:** `cluster_eq_2hs` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 56 km ESE of Neiafu, Tonga (Tonga) | Geohash: `2hstk`
+- **Coordinates:** `[-18.7536, -173.463]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.7 earthquake occurred at a depth of 10 km: 56 km ESE of Neiafu, Tonga.
+
+### [EARTHQUAKE] M 4.5 - 53 km WSW of Carahue, Chile
+- **Cluster ID:** `cluster_eq_635` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 53 km WSW of Carahue, Chile (Chile) | Geohash: `635dd`
+- **Coordinates:** `[-38.8972, -73.7341]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 32.091 km: 53 km WSW of Carahue, Chile.
+
+### [EARTHQUAKE] M 4.9 - 176 km SE of Vilyuchinsk, Russia
+- **Cluster ID:** `cluster_eq_z91` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 176 km SE of Vilyuchinsk, Russia (Russia) | Geohash: `z91yy`
+- **Coordinates:** `[51.8132, 160.2466]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 23.278 km: 176 km SE of Vilyuchinsk, Russia.
+
+### [EARTHQUAKE] M 5.5 - 54 km W of Atka, Alaska
+- **Cluster ID:** `cluster_eq_b17` | **Severity:** `moderate` | **Phase:** `emerging`
+- **Location:** 54 km W of Atka, Alaska (Alaska) | Geohash: `b1791`
+- **Coordinates:** `[52.2169, -174.9995]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 5.5 earthquake occurred at a depth of 118.503 km: 54 km W of Atka, Alaska.
+
 ### [SEVERE_WEATHER] Green forest fire notification in South Sudan
 - **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green forest fire notification in South Sudan (Global) | Geohash: `00000`
@@ -753,52 +801,4 @@ Generated: 2026-12-21T20:34:00.542722+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** On 17/12/2026, a forest fire started in South Sudan, Central African Republic,  until 19/12/2026.
-
-### [SEVERE_WEATHER] Green forest fire notification in South Sudan
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in South Sudan (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 17/12/2026, a forest fire started in South Sudan,  until 19/12/2026.
-
-### [SEVERE_WEATHER] Green forest fire notification in Central African Republic
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in Central African Republic (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 17/12/2026, a forest fire started in Central African Republic,  until 19/12/2026.
-
-### [SEVERE_WEATHER] Green forest fire notification in Central African Republic, South Sudan
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in Central African Republic, South Sudan (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 12/12/2026, a forest fire started in Central African Republic, South Sudan,  until 19/12/2026.
-
-### [EARTHQUAKE] M 4.9 - 294 km E of Levuka, Fiji
-- **Cluster ID:** `cluster_eq_2hc` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 294 km E of Levuka, Fiji (Fiji) | Geohash: `2hc2z`
-- **Coordinates:** `[-18.1089, -177.9005]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 525.171 km: 294 km E of Levuka, Fiji.
-
-### [EARTHQUAKE] M 4.5 - 45 km S of Jurm, Afghanistan
-- **Cluster ID:** `cluster_eq_tw6` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 45 km S of Jurm, Afghanistan (Afghanistan) | Geohash: `tw6rm`
-- **Coordinates:** `[36.46, 70.8944]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 210.61 km: 45 km S of Jurm, Afghanistan.
-
-### [EARTHQUAKE] Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.
-- **Cluster ID:** `cluster_earthquake_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV. (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.
 
