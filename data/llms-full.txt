@@ -1,7 +1,63 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-23T18:23:52.664554+00:00
+Generated: 2026-12-23T23:54:51.319783+00:00
 
 ## Active Incident Telemetry
+### [SEVERE_WEATHER] Green forest fire notification in Ghana
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Ghana (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 18/12/2026, a forest fire started in Ghana,  until 23/12/2026.
+
+### [SEVERE_WEATHER] Green forest fire notification in Central African Republic, Chad
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Central African Republic, Chad (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 18/12/2026, a forest fire started in Central African Republic, Chad,  until 23/12/2026.
+
+### [SEVERE_WEATHER] Green forest fire notification in Central African Republic
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Central African Republic (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 18/12/2026, a forest fire started in Central African Republic,  until 23/12/2026.
+
+### [SEVERE_WEATHER] Green forest fire notification in Nigeria
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Nigeria (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 14/12/2026, a forest fire started in Nigeria,  until 23/12/2026.
+
+### [EARTHQUAKE] M 5.0 - 27 km NNW of Port-Olry, Vanuatu
+- **Cluster ID:** `cluster_eq_rtq` | **Severity:** `moderate` | **Phase:** `emerging`
+- **Location:** 27 km NNW of Port-Olry, Vanuatu (Vanuatu) | Geohash: `rtqez`
+- **Coordinates:** `[-14.8093, 166.9776]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 5.0 earthquake occurred at a depth of 86.662 km: 27 km NNW of Port-Olry, Vanuatu.
+
+### [EARTHQUAKE] M 4.8 - Kermadec Islands, New Zealand
+- **Cluster ID:** `cluster_eq_249` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** Kermadec Islands, New Zealand (New Zealand) | Geohash: `249hs`
+- **Coordinates:** `[-30.1158, -178.4153]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.8 earthquake occurred at a depth of 10 km: Kermadec Islands, New Zealand.
+
+### [EARTHQUAKE] M 5.1 - 124 km S of Kokopo, Papua New Guinea
+- **Cluster ID:** `cluster_eq_rrh` | **Severity:** `moderate` | **Phase:** `emerging`
+- **Location:** 124 km S of Kokopo, Papua New Guinea (Papua New Guinea) | Geohash: `rrh2b`
+- **Coordinates:** `[-5.4651, 152.2608]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 5.1 earthquake occurred at a depth of 10 km: 124 km S of Kokopo, Papua New Guinea.
+
 ### [SEVERE_WEATHER] Green forest fire notification in South Sudan, Central African Republic
 - **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green forest fire notification in South Sudan, Central African Republic (Global) | Geohash: `00000`
@@ -745,60 +801,4 @@ Generated: 2026-12-23T18:23:52.664554+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** On 18/12/2026, a forest fire started in South Sudan, Ethiopia,  until 18/12/2026.
-
-### [EARTHQUAKE] M 5.0 - 8 km NE of La Cocha, Argentina
-- **Cluster ID:** `cluster_eq_6e1` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 8 km NE of La Cocha, Argentina (Argentina) | Geohash: `6e16k`
-- **Coordinates:** `[-27.7143, -65.5325]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.0 earthquake occurred at a depth of 10 km: 8 km NE of La Cocha, Argentina.
-
-### [EARTHQUAKE] M 4.6 - 15 km S of Ōarai, Japan
-- **Cluster ID:** `cluster_eq_xn7` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 15 km S of Ōarai, Japan (Japan) | Geohash: `xn7vy`
-- **Coordinates:** `[36.1702, 140.5808]`
-- **Exposed Infrastructure:** Port of Tokyo / Yokohama (88.1km), Tokyo Narita Cargo Gateway (48.4km), Tokyo Cloud Region (ap-northeast-1) (96.3km)
-- **Recommended Agent Actions:** audit_maritime_berth_JPTYO, check_air_cargo_delay_NRT, initiate_cloud_failover_AP-TYO, reroute_container_freight
-- **Summary:** A magnitude 4.6 earthquake occurred at a depth of 40.166 km: 15 km S of Ōarai, Japan.
-
-### [EARTHQUAKE] M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea
-- **Cluster ID:** `cluster_eq_rq8` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 85 km SSW of Finschhafen, Papua New Guinea (Papua New Guinea) | Geohash: `rq8yw`
-- **Coordinates:** `[-7.2934, 147.6117]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 46.888 km: 85 km SSW of Finschhafen, Papua New Guinea.
-
-### [EARTHQUAKE] M 4.9 - 132 km NW of Neiafu, Tonga
-- **Cluster ID:** `cluster_eq_2hg` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 132 km NW of Neiafu, Tonga (Tonga) | Geohash: `2hgd7`
-- **Coordinates:** `[-17.842, -174.9116]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 205.106 km: 132 km NW of Neiafu, Tonga.
-
-### [EARTHQUAKE] M 4.8 - 149 km NW of Puerto Villamil, Ecuador
-- **Cluster ID:** `cluster_eq_3zy` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 149 km NW of Puerto Villamil, Ecuador (Ecuador) | Geohash: `3zyx6`
-- **Coordinates:** `[-0.1152, -92.0143]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.8 earthquake occurred at a depth of 10 km: 149 km NW of Puerto Villamil, Ecuador.
-
-### [SEVERE_WEATHER] Green forest fire notification in South Sudan
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in South Sudan (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 18/12/2026, a forest fire started in South Sudan,  until 20/12/2026.
-
-### [SEVERE_WEATHER] Green forest fire notification in Chad
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in Chad (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 16/12/2026, a forest fire started in Chad,  until 20/12/2026.
 
