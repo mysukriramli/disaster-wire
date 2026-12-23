@@ -1,7 +1,39 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-23T03:58:17.503166+00:00
+Generated: 2026-12-23T11:09:22.355842+00:00
 
 ## Active Incident Telemetry
+### [SEVERE_WEATHER] Green forest fire notification in South Sudan
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in South Sudan (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 18/12/2026, a forest fire started in South Sudan,  until 23/12/2026.
+
+### [SEVERE_WEATHER] Green forest fire notification in Central African Republic
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Central African Republic (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 16/12/2026, a forest fire started in Central African Republic,  until 23/12/2026.
+
+### [EARTHQUAKE] M 4.6 - 99 km E of La Tirana, Chile
+- **Cluster ID:** `cluster_eq_6kr` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 99 km E of La Tirana, Chile (Chile) | Geohash: `6krhk`
+- **Coordinates:** `[-20.3034, -68.7062]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.6 earthquake occurred at a depth of 122.837 km: 99 km E of La Tirana, Chile.
+
+### [EARTHQUAKE] M 4.9 - south of the Fiji Islands
+- **Cluster ID:** `cluster_eq_rgz` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** south of the Fiji Islands (south of the Fiji Islands) | Geohash: `rgzbt`
+- **Coordinates:** `[-23.7772, 179.9064]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 521.751 km: south of the Fiji Islands.
+
 ### [SEVERE_WEATHER] Green forest fire notification in Argentina
 - **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green forest fire notification in Argentina (Global) | Geohash: `00000`
@@ -9,6 +41,22 @@ Generated: 2026-12-23T03:58:17.503166+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** On 22/12/2026, a forest fire started in Argentina,  until 22/12/2026.
+
+### [EARTHQUAKE] M 4.7 - 7 km SE of El Cacao, Panama
+- **Cluster ID:** `cluster_eq_d1q` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 7 km SE of El Cacao, Panama (Panama) | Geohash: `d1qf5`
+- **Coordinates:** `[7.406, -80.3572]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.7 earthquake occurred at a depth of 10 km: 7 km SE of El Cacao, Panama.
+
+### [EARTHQUAKE] M 4.7 - 62 km NW of Abra Pampa, Argentina
+- **Cluster ID:** `cluster_eq_6s0` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 62 km NW of Abra Pampa, Argentina (Argentina) | Geohash: `6s0by`
+- **Coordinates:** `[-22.3661, -66.1691]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.7 earthquake occurred at a depth of 266.679 km: 62 km NW of Abra Pampa, Argentina.
 
 ### [CYCLONE] Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).
 - **Cluster ID:** `cluster_cyclone_000` | **Severity:** `catastrophic` | **Phase:** `stabilizing`
@@ -753,52 +801,4 @@ Generated: 2026-12-23T03:58:17.503166+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** A magnitude 5.2 earthquake occurred at a depth of 10 km: 185 km NE of Neiafu, Tonga.
-
-### [EARTHQUAKE] M 4.7 - 60 km E of Madang, Papua New Guinea
-- **Cluster ID:** `cluster_eq_rr0` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 60 km E of Madang, Papua New Guinea (Papua New Guinea) | Geohash: `rr041`
-- **Coordinates:** `[-5.2479, 146.3345]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.7 earthquake occurred at a depth of 143.923 km: 60 km E of Madang, Papua New Guinea.
-
-### [SEVERE_WEATHER] Green forest fire notification in South Sudan
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in South Sudan (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 17/12/2026, a forest fire started in South Sudan,  until 20/12/2026.
-
-### [EARTHQUAKE] M 4.7 - southern Mid-Atlantic Ridge
-- **Cluster ID:** `cluster_eq_78h` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** southern Mid-Atlantic Ridge (southern Mid-Atlantic Ridge) | Geohash: `78hmy`
-- **Coordinates:** `[-43.9571, -16.2558]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.7 earthquake occurred at a depth of 10 km: southern Mid-Atlantic Ridge.
-
-### [EARTHQUAKE] M 5.4 - northern Mid-Atlantic Ridge
-- **Cluster ID:** `cluster_eq_g2h` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** northern Mid-Atlantic Ridge (northern Mid-Atlantic Ridge) | Geohash: `g2hm7`
-- **Coordinates:** `[45.951, -27.619]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.4 earthquake occurred at a depth of 10 km: northern Mid-Atlantic Ridge.
-
-### [EARTHQUAKE] M 4.9 - 146 km WSW of Ternate, Indonesia
-- **Cluster ID:** `cluster_eq_wb1` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 146 km WSW of Ternate, Indonesia (Indonesia) | Geohash: `wb1dv`
-- **Coordinates:** `[0.5122, 126.098]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 35 km: 146 km WSW of Ternate, Indonesia.
-
-### [EARTHQUAKE] M 4.9 - southeast of Easter Island
-- **Cluster ID:** `cluster_eq_3c8` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** southeast of Easter Island (southeast of Easter Island) | Geohash: `3c8dh`
-- **Coordinates:** `[-36.1957, -100.3591]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 10 km: southeast of Easter Island.
 

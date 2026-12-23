@@ -1,10 +1,174 @@
 {
   "metadata": {
-    "generated_at": "2026-12-23T03:58:17.497929+00:00",
+    "generated_at": "2026-12-23T11:09:22.350652+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "gdacs_573761835e649029",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in South Sudan",
+      "summary": "On 18/12/2026, a forest fire started in South Sudan,  until 23/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in South Sudan",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-23T11:09:21.503157+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034722",
+          "retrieved_at": "2026-12-23T11:09:21.503157+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_7347b187dcd4abfe",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Central African Republic",
+      "summary": "On 16/12/2026, a forest fire started in Central African Republic,  until 23/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Central African Republic",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-23T11:09:21.503157+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034723",
+          "retrieved_at": "2026-12-23T11:09:21.503157+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u820",
+      "cluster_id": "cluster_eq_6kr",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 99 km E of La Tirana, Chile",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 122.837 km: 99 km E of La Tirana, Chile.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 122.837,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Chile",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "99 km E of La Tirana, Chile",
+        "latitude": -20.3034,
+        "longitude": -68.7062,
+        "geohash": "6krhk"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-23T09:11:12.351000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820",
+          "retrieved_at": "2026-12-23T11:09:18.785077+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u81e",
+      "cluster_id": "cluster_eq_rgz",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.9 - south of the Fiji Islands",
+      "summary": "A magnitude 4.9 earthquake occurred at a depth of 521.751 km: south of the Fiji Islands.",
+      "metrics": {
+        "magnitude": 4.9,
+        "depth_km": 521.751,
+        "wind_speed_kmh": null,
+        "alert_score": 5.88
+      },
+      "location": {
+        "country": "south of the Fiji Islands",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "south of the Fiji Islands",
+        "latitude": -23.7772,
+        "longitude": 179.9064,
+        "geohash": "rgzbt"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-23T07:10:52.179000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
+          "retrieved_at": "2026-12-23T11:09:18.785224+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_a8102fc52915aa35",
       "cluster_id": "cluster_severe_weather_000",
@@ -43,6 +207,88 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721",
           "retrieved_at": "2026-12-23T03:58:16.729462+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u804",
+      "cluster_id": "cluster_eq_d1q",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.7 - 7 km SE of El Cacao, Panama",
+      "summary": "A magnitude 4.7 earthquake occurred at a depth of 10 km: 7 km SE of El Cacao, Panama.",
+      "metrics": {
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.64
+      },
+      "location": {
+        "country": "Panama",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "7 km SE of El Cacao, Panama",
+        "latitude": 7.406,
+        "longitude": -80.3572,
+        "geohash": "d1qf5"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-23T00:45:13.918000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804",
+          "retrieved_at": "2026-12-23T11:09:18.785268+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u7zv",
+      "cluster_id": "cluster_eq_6s0",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.7 - 62 km NW of Abra Pampa, Argentina",
+      "summary": "A magnitude 4.7 earthquake occurred at a depth of 266.679 km: 62 km NW of Abra Pampa, Argentina.",
+      "metrics": {
+        "magnitude": 4.7,
+        "depth_km": 266.679,
+        "wind_speed_kmh": null,
+        "alert_score": 5.64
+      },
+      "location": {
+        "country": "Argentina",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "62 km NW of Abra Pampa, Argentina",
+        "latitude": -22.3661,
+        "longitude": -66.1691,
+        "geohash": "6s0by"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-23T00:05:05.160000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
+          "retrieved_at": "2026-12-23T11:09:18.785309+00:00"
         }
       ]
     },
@@ -3881,252 +4127,6 @@
           "source_name": "USGS Earthquake Hazards Program",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6",
           "retrieved_at": "2026-12-20T16:30:04.880204+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u7ep",
-      "cluster_id": "cluster_eq_rr0",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.7 - 60 km E of Madang, Papua New Guinea",
-      "summary": "A magnitude 4.7 earthquake occurred at a depth of 143.923 km: 60 km E of Madang, Papua New Guinea.",
-      "metrics": {
-        "magnitude": 4.7,
-        "depth_km": 143.923,
-        "wind_speed_kmh": null,
-        "alert_score": 5.64
-      },
-      "location": {
-        "country": "Papua New Guinea",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "60 km E of Madang, Papua New Guinea",
-        "latitude": -5.2479,
-        "longitude": 146.3345,
-        "geohash": "rr041"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-20T10:40:22.785000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ep",
-          "retrieved_at": "2026-12-20T16:30:04.880388+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_4d6553096f2d9847",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in South Sudan",
-      "summary": "On 17/12/2026, a forest fire started in South Sudan,  until 20/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in South Sudan",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-20T09:49:38.005915+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034665",
-          "retrieved_at": "2026-12-20T09:49:38.005915+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u7eh",
-      "cluster_id": "cluster_eq_78h",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.7 - southern Mid-Atlantic Ridge",
-      "summary": "A magnitude 4.7 earthquake occurred at a depth of 10 km: southern Mid-Atlantic Ridge.",
-      "metrics": {
-        "magnitude": 4.7,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.64
-      },
-      "location": {
-        "country": "southern Mid-Atlantic Ridge",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "southern Mid-Atlantic Ridge",
-        "latitude": -43.9571,
-        "longitude": -16.2558,
-        "geohash": "78hmy"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-20T09:44:15.524000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7eh",
-          "retrieved_at": "2026-12-20T16:30:04.880451+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u7ea",
-      "cluster_id": "cluster_eq_g2h",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.4 - northern Mid-Atlantic Ridge",
-      "summary": "A magnitude 5.4 earthquake occurred at a depth of 10 km: northern Mid-Atlantic Ridge.",
-      "metrics": {
-        "magnitude": 5.4,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.48
-      },
-      "location": {
-        "country": "northern Mid-Atlantic Ridge",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "northern Mid-Atlantic Ridge",
-        "latitude": 45.951,
-        "longitude": -27.619,
-        "geohash": "g2hm7"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-20T08:56:45.246000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea",
-          "retrieved_at": "2026-12-20T09:49:32.028543+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u7e5",
-      "cluster_id": "cluster_eq_wb1",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.9 - 146 km WSW of Ternate, Indonesia",
-      "summary": "A magnitude 4.9 earthquake occurred at a depth of 35 km: 146 km WSW of Ternate, Indonesia.",
-      "metrics": {
-        "magnitude": 4.9,
-        "depth_km": 35.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.88
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "146 km WSW of Ternate, Indonesia",
-        "latitude": 0.5122,
-        "longitude": 126.098,
-        "geohash": "wb1dv"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-20T08:16:55.179000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
-          "retrieved_at": "2026-12-20T09:49:32.028684+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u7e2",
-      "cluster_id": "cluster_eq_3c8",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.9 - southeast of Easter Island",
-      "summary": "A magnitude 4.9 earthquake occurred at a depth of 10 km: southeast of Easter Island.",
-      "metrics": {
-        "magnitude": 4.9,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.88
-      },
-      "location": {
-        "country": "southeast of Easter Island",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "southeast of Easter Island",
-        "latitude": -36.1957,
-        "longitude": -100.3591,
-        "geohash": "3c8dh"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-20T08:01:10.839000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
-          "retrieved_at": "2026-12-20T09:49:32.028738+00:00"
         }
       ]
     }
