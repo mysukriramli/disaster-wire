@@ -1,7 +1,23 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-23T23:54:51.319783+00:00
+Generated: 2026-12-24T04:01:56.509003+00:00
 
 ## Active Incident Telemetry
+### [EARTHQUAKE] M 4.6 - 254 km SSE of Amahai, Indonesia
+- **Cluster ID:** `cluster_eq_qzh` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 254 km SSE of Amahai, Indonesia (Indonesia) | Geohash: `qzh2b`
+- **Coordinates:** `[-5.4834, 129.7653]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.6 earthquake occurred at a depth of 187.454 km: 254 km SSE of Amahai, Indonesia.
+
+### [EARTHQUAKE] M 4.5 - 9 km WNW of Ōzu, Japan
+- **Cluster ID:** `cluster_eq_wvy` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 9 km WNW of Ōzu, Japan (Japan) | Geohash: `wvyny`
+- **Coordinates:** `[33.5463, 132.461]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 48.282 km: 9 km WNW of Ōzu, Japan.
+
 ### [SEVERE_WEATHER] Green forest fire notification in Ghana
 - **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green forest fire notification in Ghana (Global) | Geohash: `00000`
@@ -785,20 +801,4 @@ Generated: 2026-12-23T23:54:51.319783+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** A magnitude 4.5 earthquake occurred at a depth of 56.682 km: 20 km SE of Ōfunato, Japan.
-
-### [EARTHQUAKE] M 5.3 - 32 km ESE of Erciş, Turkey
-- **Cluster ID:** `cluster_eq_syz` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 32 km ESE of Erciş, Turkey (Turkey) | Geohash: `syzj1`
-- **Coordinates:** `[38.866, 43.6766]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.3 earthquake occurred at a depth of 10 km: 32 km ESE of Erciş, Turkey.
-
-### [SEVERE_WEATHER] Green forest fire notification in South Sudan, Ethiopia
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in South Sudan, Ethiopia (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 18/12/2026, a forest fire started in South Sudan, Ethiopia,  until 18/12/2026.
 
