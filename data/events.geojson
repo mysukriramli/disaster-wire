@@ -3,6 +3,226 @@
   "features": [
     {
       "type": "Feature",
+      "id": "gdacs_9e83f39cd05b10d9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "event_type": "flood",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_flood_000",
+        "geohash": "00000",
+        "title": "Green flood alert in South Africa",
+        "country": "Global",
+        "magnitude": null,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-24T15:14:24.379039+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gdacs_0e297af979b3847c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "event_type": "severe_weather",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_severe_weather_000",
+        "geohash": "00000",
+        "title": "Green forest fire notification in C\u00f4te d'Ivoire",
+        "country": "Global",
+        "magnitude": null,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-24T15:14:24.379039+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8bk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.344,
+          5.6923
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_eq_wc1",
+        "geohash": "wc1b7",
+        "title": "M 5.3 - 76 km SSE of Pondaguitan, Philippines",
+        "country": "Philippines",
+        "magnitude": 5.3,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-24T14:37:12.397000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8bi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.8987,
+          -2.1893
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_eq_qpw",
+        "geohash": "qpw7d",
+        "title": "M 5.2 - 78 km WSW of Tuapejat, Indonesia",
+        "country": "Indonesia",
+        "magnitude": 5.2,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-24T14:22:39.831000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8b6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.2782,
+          -25.8638
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_eq_rgr",
+        "geohash": "rgrkz",
+        "title": "M 5.0 - south of the Fiji Islands",
+        "country": "south of the Fiji Islands",
+        "magnitude": 5.0,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-24T12:47:37.365000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8ac",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6635,
+          -10.7401
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_6q5",
+        "geohash": "6q5dg",
+        "title": "M 4.5 - 83 km ENE of Puerto Ocopa, Peru",
+        "country": "Peru",
+        "magnitude": 4.5,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-24T07:40:46.161000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8a6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.5026,
+          16.228
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_9fc",
+        "geohash": "9fcuq",
+        "title": "M 4.7 - 13 km SSW of Santiago Tepextla, Mexico",
+        "country": "Mexico",
+        "magnitude": 4.7,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-24T07:03:57.071000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u89z",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -141.7883,
+          -56.6385
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_eq_0vg",
+        "geohash": "0vgjv",
+        "title": "M 5.4 - Pacific-Antarctic Ridge",
+        "country": "Pacific-Antarctic Ridge",
+        "magnitude": 5.4,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-24T05:55:15.373000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u89s",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.7791,
+          25.0111
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_wh2",
+        "geohash": "wh2w3",
+        "title": "M 4.8 - 15 km NNE of Netrakona, Bangladesh",
+        "country": "Bangladesh",
+        "magnitude": 4.8,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-24T05:23:15.754000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u89g",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.0788,
+          34.6553
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_eq_xnh",
+        "geohash": "xnhm4",
+        "title": "M 5.1 - 88 km SE of Shinmachi, Japan",
+        "country": "Japan",
+        "magnitude": 5.1,
+        "exposed_infrastructure_count": 1,
+        "timestamp_utc": "2026-12-24T04:06:29.632000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "usgs_us7000u890",
       "geometry": {
         "type": "Point",
@@ -1979,226 +2199,6 @@
         "magnitude": null,
         "exposed_infrastructure_count": 0,
         "timestamp_utc": "2026-12-21T20:33:59.779845+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_2932b36de518e6b5",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Green forest fire notification in Central African Republic",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-21T20:33:59.779845+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_620004c034dc7ec4",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Green forest fire notification in Senegal, Gambia",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-21T20:33:59.779845+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_14f55ad6e0eea0ab",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Green forest fire notification in South Sudan",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-21T20:33:59.779845+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_e59988da639c255e",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Green forest fire notification in South Sudan",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-21T20:33:59.779845+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_83a2a461c4245c21",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Green forest fire notification in South Sudan",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-21T20:33:59.779845+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_98347e1ec43e7ff6",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Green forest fire notification in South Sudan",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-21T20:33:59.779845+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u7pn",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          141.4622,
-          29.1149
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_eq_xjh",
-        "geohash": "xjhte",
-        "title": "M 5.1 - Izu Islands, Japan region",
-        "country": "Japan region",
-        "magnitude": 5.1,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-21T18:55:31.717000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u7nf",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          112.8761,
-          -9.4352
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_qw2",
-        "geohash": "qw262",
-        "title": "M 4.6 - 136 km S of Dampit, Indonesia",
-        "country": "Indonesia",
-        "magnitude": 4.6,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-21T16:56:42.307000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u7n8",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.3729,
-          -11.1023
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_ky0",
-        "geohash": "ky02y",
-        "title": "M 4.9 - 28 km W of Liuli, Tanzania",
-        "country": "Tanzania",
-        "magnitude": 4.9,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-21T16:53:05.186000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u7lr",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          141.9074,
-          38.9596
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_xnu",
-        "geohash": "xnuvt",
-        "title": "M 4.5 - 20 km SE of \u014cfunato, Japan",
-        "country": "Japan",
-        "magnitude": 4.5,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-21T13:15:54.068000+00:00"
       }
     }
   ]
