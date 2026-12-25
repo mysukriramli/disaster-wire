@@ -1,8 +1,172 @@
 {
   "archive_date": "2026-12-25",
-  "total_incidents": 103,
-  "updated_at": "2026-12-25T11:14:09.764674+00:00",
+  "total_incidents": 107,
+  "updated_at": "2026-12-25T18:03:11.277603+00:00",
   "events": [
+    {
+      "event_id": "gdacs_d7062f6aad48e02d",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Central African Republic, South Sudan",
+      "summary": "On 21/12/2026, a forest fire started in Central African Republic, South Sudan,  until 25/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Central African Republic, South Sudan",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T18:03:10.631800+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034746",
+          "retrieved_at": "2026-12-25T18:03:10.631800+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_41e07f70e8a62386",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Central African Republic",
+      "summary": "On 19/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Central African Republic",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T18:03:10.631800+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034747",
+          "retrieved_at": "2026-12-25T18:03:10.631800+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8i2",
+      "cluster_id": "cluster_eq_9fm",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.9 - 135 km SW of Puerto Madero, Mexico",
+      "summary": "A magnitude 4.9 earthquake occurred at a depth of 10 km: 135 km SW of Puerto Madero, Mexico.",
+      "metrics": {
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.88
+      },
+      "location": {
+        "country": "Mexico",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "135 km SW of Puerto Madero, Mexico",
+        "latitude": 13.787,
+        "longitude": -93.2365,
+        "geohash": "9fmwq"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T15:18:16.354000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
+          "retrieved_at": "2026-12-25T18:03:08.627920+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8gw",
+      "cluster_id": "cluster_eq_5qh",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.0 - South Sandwich Islands region",
+      "summary": "A magnitude 5.0 earthquake occurred at a depth of 114.591 km: South Sandwich Islands region.",
+      "metrics": {
+        "magnitude": 5.0,
+        "depth_km": 114.591,
+        "wind_speed_kmh": null,
+        "alert_score": 6.0
+      },
+      "location": {
+        "country": "South Sandwich Islands region",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "South Sandwich Islands region",
+        "latitude": -56.0527,
+        "longitude": -27.7758,
+        "geohash": "5qh1p"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T11:45:56.417000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
+          "retrieved_at": "2026-12-25T18:03:08.628075+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_83db579d68d97301",
       "cluster_id": "cluster_severe_weather_000",
