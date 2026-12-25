@@ -3,6 +3,50 @@
   "features": [
     {
       "type": "Feature",
+      "id": "usgs_us7000u8ek",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5181,
+          -27.0567
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_ke4",
+        "geohash": "ke4y5",
+        "title": "M 4.8 - 17 km WSW of Orkney, South Africa",
+        "country": "South Africa",
+        "magnitude": 4.8,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-25T02:47:09.136000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8dl",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4503,
+          35.4465
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_xn7",
+        "geohash": "xn71t",
+        "title": "M 4.8 - 2 km S of Yamato, Japan",
+        "country": "Japan",
+        "magnitude": 4.8,
+        "exposed_infrastructure_count": 3,
+        "timestamp_utc": "2026-12-24T23:00:23.005000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "gdacs_fced050c656d3a18",
       "geometry": {
         "type": "Point",
@@ -2155,50 +2199,6 @@
         "magnitude": null,
         "exposed_infrastructure_count": 0,
         "timestamp_utc": "2026-12-22T04:48:31.445486+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_3af99e9ad0f0b69b",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Green forest fire notification in Brazil",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-22T04:48:31.445486+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u7u1",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -173.463,
-          -18.7536
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_2hs",
-        "geohash": "2hstk",
-        "title": "M 4.7 - 56 km ESE of Neiafu, Tonga",
-        "country": "Tonga",
-        "magnitude": 4.7,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-22T03:46:50.062000+00:00"
       }
     }
   ]

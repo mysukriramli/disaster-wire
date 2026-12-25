@@ -1,7 +1,23 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-24T20:56:38.812762+00:00
+Generated: 2026-12-25T03:49:09.898709+00:00
 
 ## Active Incident Telemetry
+### [EARTHQUAKE] M 4.8 - 17 km WSW of Orkney, South Africa
+- **Cluster ID:** `cluster_eq_ke4` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 17 km WSW of Orkney, South Africa (South Africa) | Geohash: `ke4y5`
+- **Coordinates:** `[-27.0567, 26.5181]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.8 earthquake occurred at a depth of 10 km: 17 km WSW of Orkney, South Africa.
+
+### [EARTHQUAKE] M 4.8 - 2 km S of Yamato, Japan
+- **Cluster ID:** `cluster_eq_xn7` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 2 km S of Yamato, Japan (Japan) | Geohash: `xn71t`
+- **Coordinates:** `[35.4465, 139.4503]`
+- **Exposed Infrastructure:** Port of Tokyo / Yokohama (42.0km), Tokyo Narita Cargo Gateway (91.7km), Tokyo Cloud Region (ap-northeast-1) (34.7km)
+- **Recommended Agent Actions:** audit_maritime_berth_JPTYO, check_air_cargo_delay_NRT, initiate_cloud_failover_AP-TYO, reroute_container_freight
+- **Summary:** A magnitude 4.8 earthquake occurred at a depth of 106.938 km: 2 km S of Yamato, Japan.
+
 ### [SEVERE_WEATHER] Green forest fire notification in South Sudan
 - **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green forest fire notification in South Sudan (Global) | Geohash: `00000`
@@ -785,20 +801,4 @@ Generated: 2026-12-24T20:56:38.812762+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km.
-
-### [SEVERE_WEATHER] Green forest fire notification in Brazil
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in Brazil (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 10/12/2026, a forest fire started in Brazil,  until 21/12/2026.
-
-### [EARTHQUAKE] M 4.7 - 56 km ESE of Neiafu, Tonga
-- **Cluster ID:** `cluster_eq_2hs` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 56 km ESE of Neiafu, Tonga (Tonga) | Geohash: `2hstk`
-- **Coordinates:** `[-18.7536, -173.463]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.7 earthquake occurred at a depth of 10 km: 56 km ESE of Neiafu, Tonga.
 

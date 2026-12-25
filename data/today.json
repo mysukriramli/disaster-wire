@@ -1,10 +1,117 @@
 {
   "metadata": {
-    "generated_at": "2026-12-24T20:56:38.807527+00:00",
+    "generated_at": "2026-12-25T03:49:09.893242+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "usgs_us7000u8ek",
+      "cluster_id": "cluster_eq_ke4",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.8 - 17 km WSW of Orkney, South Africa",
+      "summary": "A magnitude 4.8 earthquake occurred at a depth of 10 km: 17 km WSW of Orkney, South Africa.",
+      "metrics": {
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.76
+      },
+      "location": {
+        "country": "South Africa",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "17 km WSW of Orkney, South Africa",
+        "latitude": -27.0567,
+        "longitude": 26.5181,
+        "geohash": "ke4y5"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T02:47:09.136000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek",
+          "retrieved_at": "2026-12-25T03:49:06.396187+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8dl",
+      "cluster_id": "cluster_eq_xn7",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.8 - 2 km S of Yamato, Japan",
+      "summary": "A magnitude 4.8 earthquake occurred at a depth of 106.938 km: 2 km S of Yamato, Japan.",
+      "metrics": {
+        "magnitude": 4.8,
+        "depth_km": 106.938,
+        "wind_speed_kmh": null,
+        "alert_score": 5.76
+      },
+      "location": {
+        "country": "Japan",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "2 km S of Yamato, Japan",
+        "latitude": 35.4465,
+        "longitude": 139.4503,
+        "geohash": "xn71t"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [
+        {
+          "name": "Port of Tokyo / Yokohama",
+          "type": "port",
+          "code": "JPTYO",
+          "country": "Japan",
+          "distance_km": 42.0
+        },
+        {
+          "name": "Tokyo Narita Cargo Gateway",
+          "type": "airport",
+          "code": "NRT",
+          "country": "Japan",
+          "distance_km": 91.7
+        },
+        {
+          "name": "Tokyo Cloud Region (ap-northeast-1)",
+          "type": "datacenter",
+          "code": "AP-TYO",
+          "country": "Japan",
+          "distance_km": 34.7
+        }
+      ],
+      "recommended_agent_actions": [
+        "audit_maritime_berth_JPTYO",
+        "check_air_cargo_delay_NRT",
+        "initiate_cloud_failover_AP-TYO",
+        "reroute_container_freight"
+      ],
+      "timestamp_utc": "2026-12-24T23:00:23.005000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
+          "retrieved_at": "2026-12-25T03:49:06.396329+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_fced050c656d3a18",
       "cluster_id": "cluster_severe_weather_000",
@@ -4028,88 +4135,6 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
           "retrieved_at": "2026-12-22T04:48:31.445486+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_3af99e9ad0f0b69b",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Brazil",
-      "summary": "On 10/12/2026, a forest fire started in Brazil,  until 21/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Brazil",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-22T04:48:31.445486+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034700",
-          "retrieved_at": "2026-12-22T04:48:31.445486+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u7u1",
-      "cluster_id": "cluster_eq_2hs",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.7 - 56 km ESE of Neiafu, Tonga",
-      "summary": "A magnitude 4.7 earthquake occurred at a depth of 10 km: 56 km ESE of Neiafu, Tonga.",
-      "metrics": {
-        "magnitude": 4.7,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.64
-      },
-      "location": {
-        "country": "Tonga",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "56 km ESE of Neiafu, Tonga",
-        "latitude": -18.7536,
-        "longitude": -173.463,
-        "geohash": "2hstk"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-22T03:46:50.062000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
-          "retrieved_at": "2026-12-22T04:48:29.317133+00:00"
         }
       ]
     }
