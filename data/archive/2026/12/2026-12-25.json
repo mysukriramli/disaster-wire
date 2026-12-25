@@ -1,8 +1,213 @@
 {
   "archive_date": "2026-12-25",
-  "total_incidents": 107,
-  "updated_at": "2026-12-25T18:03:11.277603+00:00",
+  "total_incidents": 113,
+  "updated_at": "2026-12-25T23:37:36.782735+00:00",
   "events": [
+    {
+      "event_id": "gdacs_dd1139e5eb0f121d",
+      "cluster_id": "cluster_earthquake_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.",
+      "summary": "On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T23:37:36.135154+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584383",
+          "retrieved_at": "2026-12-25T23:37:36.135154+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_4ed08a9be82e2aab",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Brazil",
+      "summary": "On 23/12/2026, a forest fire started in Brazil,  until 25/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Brazil",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T23:37:36.135154+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034748",
+          "retrieved_at": "2026-12-25T23:37:36.135154+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_3c15470bd7c57102",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Central African Republic",
+      "summary": "On 22/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Central African Republic",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T23:37:36.135154+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034749",
+          "retrieved_at": "2026-12-25T23:37:36.135154+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_014eaf7cd65d3333",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Nigeria",
+      "summary": "On 16/12/2026, a forest fire started in Nigeria,  until 25/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Nigeria",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T23:37:36.135154+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034750",
+          "retrieved_at": "2026-12-25T23:37:36.135154+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8jv",
+      "cluster_id": "cluster_eq_w8j",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.5 - 199 km N of Palu, Indonesia",
+      "summary": "A magnitude 5.5 earthquake occurred at a depth of 35 km: 199 km N of Palu, Indonesia.",
+      "metrics": {
+        "magnitude": 5.5,
+        "depth_km": 35.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.6
+      },
+      "location": {
+        "country": "Indonesia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "199 km N of Palu, Indonesia",
+        "latitude": 0.8933,
+        "longitude": 119.93,
+        "geohash": "w8jm1"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T21:52:23.612000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+          "retrieved_at": "2026-12-25T23:37:34.263573+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_d7062f6aad48e02d",
       "cluster_id": "cluster_severe_weather_000",
@@ -123,6 +328,47 @@
           "source_name": "USGS Earthquake Hazards Program",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
           "retrieved_at": "2026-12-25T18:03:08.627920+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8hq",
+      "cluster_id": "cluster_eq_txh",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 74 km E of Kyzyl-Eshme, Kyrgyzstan",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 10 km: 74 km E of Kyzyl-Eshme, Kyrgyzstan.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Kyrgyzstan",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "74 km E of Kyzyl-Eshme, Kyrgyzstan",
+        "latitude": 39.5516,
+        "longitude": 73.1362,
+        "geohash": "txh10"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T14:46:42.817000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
+          "retrieved_at": "2026-12-25T23:37:34.263718+00:00"
         }
       ]
     },

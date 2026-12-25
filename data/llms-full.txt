@@ -1,7 +1,47 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-25T18:03:11.277063+00:00
+Generated: 2026-12-25T23:37:36.782341+00:00
 
 ## Active Incident Telemetry
+### [EARTHQUAKE] Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.
+- **Cluster ID:** `cluster_earthquake_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV. (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.
+
+### [SEVERE_WEATHER] Green forest fire notification in Brazil
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Brazil (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 23/12/2026, a forest fire started in Brazil,  until 25/12/2026.
+
+### [SEVERE_WEATHER] Green forest fire notification in Central African Republic
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Central African Republic (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 22/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.
+
+### [SEVERE_WEATHER] Green forest fire notification in Nigeria
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Nigeria (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 16/12/2026, a forest fire started in Nigeria,  until 25/12/2026.
+
+### [EARTHQUAKE] M 5.5 - 199 km N of Palu, Indonesia
+- **Cluster ID:** `cluster_eq_w8j` | **Severity:** `moderate` | **Phase:** `emerging`
+- **Location:** 199 km N of Palu, Indonesia (Indonesia) | Geohash: `w8jm1`
+- **Coordinates:** `[0.8933, 119.93]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 5.5 earthquake occurred at a depth of 35 km: 199 km N of Palu, Indonesia.
+
 ### [SEVERE_WEATHER] Green forest fire notification in Central African Republic, South Sudan
 - **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green forest fire notification in Central African Republic, South Sudan (Global) | Geohash: `00000`
@@ -25,6 +65,14 @@ Generated: 2026-12-25T18:03:11.277063+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** A magnitude 4.9 earthquake occurred at a depth of 10 km: 135 km SW of Puerto Madero, Mexico.
+
+### [EARTHQUAKE] M 4.5 - 74 km E of Kyzyl-Eshme, Kyrgyzstan
+- **Cluster ID:** `cluster_eq_txh` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 74 km E of Kyzyl-Eshme, Kyrgyzstan (Kyrgyzstan) | Geohash: `txh10`
+- **Coordinates:** `[39.5516, 73.1362]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 10 km: 74 km E of Kyzyl-Eshme, Kyrgyzstan.
 
 ### [EARTHQUAKE] M 5.0 - South Sandwich Islands region
 - **Cluster ID:** `cluster_eq_5qh` | **Severity:** `moderate` | **Phase:** `emerging`
@@ -753,52 +801,4 @@ Generated: 2026-12-25T18:03:11.277063+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced .
-
-### [SEVERE_WEATHER] Green forest fire notification in Central African Republic
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in Central African Republic (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 15/12/2026, a forest fire started in Central African Republic,  until 22/12/2026.
-
-### [SEVERE_WEATHER] Green forest fire notification in Côte d'Ivoire
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in Côte d'Ivoire (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 13/12/2026, a forest fire started in Côte d'Ivoire,  until 22/12/2026.
-
-### [SEVERE_WEATHER] Green forest fire notification in South Sudan, Central African Republic
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green forest fire notification in South Sudan, Central African Republic (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 12/12/2026, a forest fire started in South Sudan, Central African Republic,  until 21/12/2026.
-
-### [SEVERE_WEATHER] Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** Drought is on going in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** The  Drought notification level is Orange.
-
-### [SEVERE_WEATHER] Drought is on going in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** Drought is on going in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** The  Drought notification level is Green.
-
-### [SEVERE_WEATHER] Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam
-- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** The  Drought notification level is Orange.
 
