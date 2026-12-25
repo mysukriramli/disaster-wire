@@ -1,7 +1,31 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-25T03:49:09.898709+00:00
+Generated: 2026-12-25T11:14:09.764165+00:00
 
 ## Active Incident Telemetry
+### [SEVERE_WEATHER] Green forest fire notification in Central African Republic
+- **Cluster ID:** `cluster_severe_weather_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
+- **Location:** Green forest fire notification in Central African Republic (Global) | Geohash: `00000`
+- **Coordinates:** `[0.0, 0.0]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** On 15/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.
+
+### [EARTHQUAKE] M 5.1 - 173 km ESE of Gizo, Solomon Islands
+- **Cluster ID:** `cluster_eq_rw2` | **Severity:** `moderate` | **Phase:** `emerging`
+- **Location:** 173 km ESE of Gizo, Solomon Islands (Solomon Islands) | Geohash: `rw2ky`
+- **Coordinates:** `[-8.9773, 158.1527]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 5.1 earthquake occurred at a depth of 10 km: 173 km ESE of Gizo, Solomon Islands.
+
+### [EARTHQUAKE] M 4.5 - 93 km SSW of Atocha, Bolivia
+- **Cluster ID:** `cluster_eq_6s0` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 93 km SSW of Atocha, Bolivia (Bolivia) | Geohash: `6s0sd`
+- **Coordinates:** `[-21.6658, -66.6767]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.5 earthquake occurred at a depth of 236.364 km: 93 km SSW of Atocha, Bolivia.
+
 ### [EARTHQUAKE] M 4.8 - 17 km WSW of Orkney, South Africa
 - **Cluster ID:** `cluster_eq_ke4` | **Severity:** `minor` | **Phase:** `emerging`
 - **Location:** 17 km WSW of Orkney, South Africa (South Africa) | Geohash: `ke4y5`
@@ -777,28 +801,4 @@ Generated: 2026-12-25T03:49:09.898709+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** A magnitude 4.5 earthquake occurred at a depth of 10 km: 203 km ESE of Ust’-Kamchatsk Staryy, Russia.
-
-### [EARTHQUAKE] M 5.0 - 111 km SW of Bandar Lampung, Indonesia
-- **Cluster ID:** `cluster_eq_qqf` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 111 km SW of Bandar Lampung, Indonesia (Indonesia) | Geohash: `qqfm9`
-- **Coordinates:** `[-6.0516, 104.4741]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.0 earthquake occurred at a depth of 30.82 km: 111 km SW of Bandar Lampung, Indonesia.
-
-### [EARTHQUAKE] M 4.9 - 41 km WSW of Carahue, Chile
-- **Cluster ID:** `cluster_eq_635` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** 41 km WSW of Carahue, Chile (Chile) | Geohash: `635dw`
-- **Coordinates:** `[-38.9123, -73.5616]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 34.867 km: 41 km WSW of Carahue, Chile.
-
-### [EARTHQUAKE] Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.
-- **Cluster ID:** `cluster_earthquake_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III. (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km.
 

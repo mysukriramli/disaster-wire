@@ -1,8 +1,131 @@
 {
   "archive_date": "2026-12-25",
-  "total_incidents": 100,
-  "updated_at": "2026-12-25T03:49:09.899147+00:00",
+  "total_incidents": 103,
+  "updated_at": "2026-12-25T11:14:09.764674+00:00",
   "events": [
+    {
+      "event_id": "gdacs_83db579d68d97301",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Central African Republic",
+      "summary": "On 15/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Central African Republic",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T11:14:08.968152+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034745",
+          "retrieved_at": "2026-12-25T11:14:08.968152+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8fv",
+      "cluster_id": "cluster_eq_rw2",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.1 - 173 km ESE of Gizo, Solomon Islands",
+      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10 km: 173 km ESE of Gizo, Solomon Islands.",
+      "metrics": {
+        "magnitude": 5.1,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.119999999999999
+      },
+      "location": {
+        "country": "Solomon Islands",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "173 km ESE of Gizo, Solomon Islands",
+        "latitude": -8.9773,
+        "longitude": 158.1527,
+        "geohash": "rw2ky"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T09:16:36.739000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
+          "retrieved_at": "2026-12-25T11:14:06.225956+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8ep",
+      "cluster_id": "cluster_eq_6s0",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 93 km SSW of Atocha, Bolivia",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 236.364 km: 93 km SSW of Atocha, Bolivia.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 236.364,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Bolivia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "93 km SSW of Atocha, Bolivia",
+        "latitude": -21.6658,
+        "longitude": -66.6767,
+        "geohash": "6s0sd"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T03:29:13.181000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep",
+          "retrieved_at": "2026-12-25T11:14:06.226094+00:00"
+        }
+      ]
+    },
     {
       "event_id": "usgs_us7000u8ek",
       "cluster_id": "cluster_eq_ke4",

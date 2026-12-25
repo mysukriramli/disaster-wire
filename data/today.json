@@ -1,10 +1,133 @@
 {
   "metadata": {
-    "generated_at": "2026-12-25T03:49:09.893242+00:00",
+    "generated_at": "2026-12-25T11:14:09.758217+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "gdacs_83db579d68d97301",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Central African Republic",
+      "summary": "On 15/12/2026, a forest fire started in Central African Republic,  until 25/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Central African Republic",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T11:14:08.968152+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034745",
+          "retrieved_at": "2026-12-25T11:14:08.968152+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8fv",
+      "cluster_id": "cluster_eq_rw2",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.1 - 173 km ESE of Gizo, Solomon Islands",
+      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10 km: 173 km ESE of Gizo, Solomon Islands.",
+      "metrics": {
+        "magnitude": 5.1,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.119999999999999
+      },
+      "location": {
+        "country": "Solomon Islands",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "173 km ESE of Gizo, Solomon Islands",
+        "latitude": -8.9773,
+        "longitude": 158.1527,
+        "geohash": "rw2ky"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T09:16:36.739000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
+          "retrieved_at": "2026-12-25T11:14:06.225956+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8ep",
+      "cluster_id": "cluster_eq_6s0",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 93 km SSW of Atocha, Bolivia",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 236.364 km: 93 km SSW of Atocha, Bolivia.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 236.364,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Bolivia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "93 km SSW of Atocha, Bolivia",
+        "latitude": -21.6658,
+        "longitude": -66.6767,
+        "geohash": "6s0sd"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-25T03:29:13.181000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep",
+          "retrieved_at": "2026-12-25T11:14:06.226094+00:00"
+        }
+      ]
+    },
     {
       "event_id": "usgs_us7000u8ek",
       "cluster_id": "cluster_eq_ke4",
@@ -4012,129 +4135,6 @@
           "source_name": "USGS Earthquake Hazards Program",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj",
           "retrieved_at": "2026-12-22T15:24:44.486831+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u7v7",
-      "cluster_id": "cluster_eq_qqf",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.0 - 111 km SW of Bandar Lampung, Indonesia",
-      "summary": "A magnitude 5.0 earthquake occurred at a depth of 30.82 km: 111 km SW of Bandar Lampung, Indonesia.",
-      "metrics": {
-        "magnitude": 5.0,
-        "depth_km": 30.82,
-        "wind_speed_kmh": null,
-        "alert_score": 6.0
-      },
-      "location": {
-        "country": "Indonesia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "111 km SW of Bandar Lampung, Indonesia",
-        "latitude": -6.0516,
-        "longitude": 104.4741,
-        "geohash": "qqfm9"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-22T09:30:13.456000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7",
-          "retrieved_at": "2026-12-22T15:24:44.486929+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u7uc",
-      "cluster_id": "cluster_eq_635",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.9 - 41 km WSW of Carahue, Chile",
-      "summary": "A magnitude 4.9 earthquake occurred at a depth of 34.867 km: 41 km WSW of Carahue, Chile.",
-      "metrics": {
-        "magnitude": 4.9,
-        "depth_km": 34.867,
-        "wind_speed_kmh": null,
-        "alert_score": 5.88
-      },
-      "location": {
-        "country": "Chile",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "41 km WSW of Carahue, Chile",
-        "latitude": -38.9123,
-        "longitude": -73.5616,
-        "geohash": "635dw"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-22T05:42:50.246000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc",
-          "retrieved_at": "2026-12-22T15:24:44.486966+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_b0671e38f9a56e91",
-      "cluster_id": "cluster_earthquake_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
-      "summary": "On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-22T04:48:31.445486+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
-          "retrieved_at": "2026-12-22T04:48:31.445486+00:00"
         }
       ]
     }
