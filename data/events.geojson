@@ -3,6 +3,182 @@
   "features": [
     {
       "type": "Feature",
+      "id": "gdacs_977d2dff685784dd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "severe",
+        "cluster_id": "cluster_earthquake_000",
+        "geohash": "00000",
+        "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+        "country": "Global",
+        "magnitude": null,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-26T10:43:13.305072+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gdacs_a7ee6b900eba37d2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "event_type": "severe_weather",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_severe_weather_000",
+        "geohash": "00000",
+        "title": "Green forest fire notification in Australia",
+        "country": "Global",
+        "magnitude": null,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-26T10:43:13.305072+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gdacs_19cc9f92f5ae2296",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "event_type": "severe_weather",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_severe_weather_000",
+        "geohash": "00000",
+        "title": "Green forest fire notification in Australia",
+        "country": "Global",
+        "magnitude": null,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-26T10:43:13.305072+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gdacs_2b5ead7132b83274",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0,
+          0.0
+        ]
+      },
+      "properties": {
+        "event_type": "severe_weather",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_severe_weather_000",
+        "geohash": "00000",
+        "title": "Green forest fire notification in Australia",
+        "country": "Global",
+        "magnitude": null,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-26T10:43:13.305072+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8mq",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.6369,
+          29.0843
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "moderate",
+        "cluster_id": "cluster_eq_wm5",
+        "geohash": "wm5j7",
+        "title": "M 5.1 - 0 km WNW of Yunjin, China",
+        "country": "China",
+        "magnitude": 5.1,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-26T08:58:07.116000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8mn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4055,
+          32.9365
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_tty",
+        "geohash": "tty76",
+        "title": "M 4.6 - 49 km NNE of Chamba, India",
+        "country": "India",
+        "magnitude": 4.6,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-26T08:56:05.974000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8mi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.3125,
+          -28.5982
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_mdu",
+        "geohash": "mduv7",
+        "title": "M 4.9 - Mid-Indian Ridge",
+        "country": "Mid-Indian Ridge",
+        "magnitude": 4.9,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-26T07:41:39.381000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8ly",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          158.0181,
+          -9.2832
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_rw2",
+        "geohash": "rw275",
+        "title": "M 4.6 - 183 km SE of Gizo, Solomon Islands",
+        "country": "Solomon Islands",
+        "magnitude": 4.6,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-26T05:05:02.791000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "usgs_us7000u8l1",
       "geometry": {
         "type": "Point",
@@ -2023,182 +2199,6 @@
         "magnitude": null,
         "exposed_infrastructure_count": 0,
         "timestamp_utc": "2026-12-22T21:09:56.056462+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_10ee4e4852b385e5",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Green forest fire notification in Ethiopia, South Sudan",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-22T21:09:56.056462+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_80467248f70bd076",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "severe_weather",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_severe_weather_000",
-        "geohash": "00000",
-        "title": "Green forest fire notification in Central African Republic",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-22T21:09:56.056462+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u7y7",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -172.1082,
-          -17.2391
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_eq_2hv",
-        "geohash": "2hvtg",
-        "title": "M 5.2 - 229 km SE of Hihifo, Tonga",
-        "country": "Tonga",
-        "magnitude": 5.2,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-22T20:21:08.767000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u7y1",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -78.6952,
-          3.902
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_d28",
-        "geohash": "d28n1",
-        "title": "M 4.7 - 152 km WSW of Santa Genoveva de Docord\u00f3, Colombia",
-        "country": "Colombia",
-        "magnitude": 4.7,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-22T19:55:01.062000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u7xj",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -17.7905,
-          64.6137
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_eq_ge7",
-        "geohash": "ge7re",
-        "title": "M 5.4 - 120 km S of Akureyri, Iceland",
-        "country": "Iceland",
-        "magnitude": 5.4,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-22T17:43:31.332000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u7x8",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          67.6018,
-          -1.3491
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_mxb",
-        "geohash": "mxb06",
-        "title": "M 4.6 - Carlsberg Ridge",
-        "country": "Carlsberg Ridge",
-        "magnitude": 4.6,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-22T16:37:59.594000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u7x6",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.8537,
-          37.0406
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_eyt",
-        "geohash": "eyt68",
-        "title": "M 4.8 - 2 km WNW of Agr\u00f3n, Spain",
-        "country": "Spain",
-        "magnitude": 4.8,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-22T16:32:35.699000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "gdacs_b2fc9ed2230d2257",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0,
-          0.0
-        ]
-      },
-      "properties": {
-        "event_type": "cyclone",
-        "severity_level": "catastrophic",
-        "cluster_id": "cluster_cyclone_000",
-        "geohash": "00000",
-        "title": "Green notification for tropical cyclone EIGHT-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
-        "country": "Global",
-        "magnitude": null,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-22T15:24:47.085860+00:00"
       }
     }
   ]
