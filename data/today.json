@@ -1,10 +1,51 @@
 {
   "metadata": {
-    "generated_at": "2026-12-25T23:37:36.777389+00:00",
+    "generated_at": "2026-12-26T03:46:36.772927+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "usgs_us7000u8l1",
+      "cluster_id": "cluster_eq_wvt",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 23 km SE of Kushima, Japan",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 48.744 km: 23 km SE of Kushima, Japan.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 48.744,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Japan",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "23 km SE of Kushima, Japan",
+        "latitude": 31.3369,
+        "longitude": 131.4107,
+        "geohash": "wvt6q"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-26T01:53:56.838000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
+          "retrieved_at": "2026-12-26T03:46:33.871460+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_dd1139e5eb0f121d",
       "cluster_id": "cluster_earthquake_000",
@@ -4093,47 +4134,6 @@
         {
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
-          "retrieved_at": "2026-12-22T15:24:47.085860+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_399cfc35127badc6",
-      "cluster_id": "cluster_flood_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "flood",
-      "severity_level": "moderate",
-      "title": "Green flood alert in Democratic Republic of Congo",
-      "summary": "On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced .",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green flood alert in Democratic Republic of Congo",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-22T15:24:47.085860+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
           "retrieved_at": "2026-12-22T15:24:47.085860+00:00"
         }
       ]

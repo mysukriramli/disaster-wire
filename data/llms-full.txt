@@ -1,7 +1,15 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-25T23:37:36.782341+00:00
+Generated: 2026-12-26T03:46:36.778477+00:00
 
 ## Active Incident Telemetry
+### [EARTHQUAKE] M 4.6 - 23 km SE of Kushima, Japan
+- **Cluster ID:** `cluster_eq_wvt` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 23 km SE of Kushima, Japan (Japan) | Geohash: `wvt6q`
+- **Coordinates:** `[31.3369, 131.4107]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.6 earthquake occurred at a depth of 48.744 km: 23 km SE of Kushima, Japan.
+
 ### [EARTHQUAKE] Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.
 - **Cluster ID:** `cluster_earthquake_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV. (Global) | Geohash: `00000`
@@ -793,12 +801,4 @@ Generated: 2026-12-25T23:37:36.782341+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** From 22/12/2026 to 22/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) EIGHT-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).
-
-### [FLOOD] Green flood alert in Democratic Republic of Congo
-- **Cluster ID:** `cluster_flood_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
-- **Location:** Green flood alert in Democratic Republic of Congo (Global) | Geohash: `00000`
-- **Coordinates:** `[0.0, 0.0]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced .
 
