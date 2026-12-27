@@ -1,8 +1,213 @@
 {
   "archive_date": "2026-12-27",
-  "total_incidents": 100,
-  "updated_at": "2026-12-27T03:21:02.751570+00:00",
+  "total_incidents": 107,
+  "updated_at": "2026-12-27T10:49:09.313821+00:00",
   "events": [
+    {
+      "event_id": "gdacs_3b558591e1a5e01b",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Nigeria",
+      "summary": "On 16/12/2026, a forest fire started in Nigeria,  until 27/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Nigeria",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-27T10:49:08.428584+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034761",
+          "retrieved_at": "2026-12-27T10:49:08.428584+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8sg",
+      "cluster_id": "cluster_eq_5mk",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.0 - South Sandwich Islands region",
+      "summary": "A magnitude 5.0 earthquake occurred at a depth of 149.949 km: South Sandwich Islands region.",
+      "metrics": {
+        "magnitude": 5.0,
+        "depth_km": 149.949,
+        "wind_speed_kmh": null,
+        "alert_score": 6.0
+      },
+      "location": {
+        "country": "South Sandwich Islands region",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "South Sandwich Islands region",
+        "latitude": -60.0381,
+        "longitude": -27.9694,
+        "geohash": "5mk47"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-27T08:41:30.972000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sg",
+          "retrieved_at": "2026-12-27T10:49:06.027226+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8ry",
+      "cluster_id": "cluster_eq_qyu",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 235 km WSW of Tual, Indonesia",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 118.62 km: 235 km WSW of Tual, Indonesia.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 118.62,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Indonesia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "235 km WSW of Tual, Indonesia",
+        "latitude": -6.1334,
+        "longitude": 130.6849,
+        "geohash": "qyuvj"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-27T04:49:56.998000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ry",
+          "retrieved_at": "2026-12-27T10:49:06.027370+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8rs",
+      "cluster_id": "cluster_eq_qz6",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.4 - 124 km WNW of Ambon, Indonesia",
+      "summary": "A magnitude 5.4 earthquake occurred at a depth of 10 km: 124 km WNW of Ambon, Indonesia.",
+      "metrics": {
+        "magnitude": 5.4,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.48
+      },
+      "location": {
+        "country": "Indonesia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "124 km WNW of Ambon, Indonesia",
+        "latitude": -3.1129,
+        "longitude": 127.2231,
+        "geohash": "qz6qr"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-27T04:03:08.377000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs",
+          "retrieved_at": "2026-12-27T10:49:06.027430+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8rj",
+      "cluster_id": "cluster_eq_6kw",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.7 - 30 km SE of Cami\u00f1a, Chile",
+      "summary": "A magnitude 4.7 earthquake occurred at a depth of 112.964 km: 30 km SE of Cami\u00f1a, Chile.",
+      "metrics": {
+        "magnitude": 4.7,
+        "depth_km": 112.964,
+        "wind_speed_kmh": null,
+        "alert_score": 5.64
+      },
+      "location": {
+        "country": "Chile",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "30 km SE of Cami\u00f1a, Chile",
+        "latitude": -19.471,
+        "longitude": -69.1896,
+        "geohash": "6kwc1"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-27T03:28:22.772000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj",
+          "retrieved_at": "2026-12-27T10:49:06.027483+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_68b5722703b9fc62",
       "cluster_id": "cluster_severe_weather_000",
@@ -82,6 +287,47 @@
           "source_name": "USGS Earthquake Hazards Program",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
           "retrieved_at": "2026-12-27T03:21:00.329075+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8r8",
+      "cluster_id": "cluster_eq_qyd",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 147 km NNE of Lospalos, Timor Leste",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 10 km: 147 km NNE of Lospalos, Timor Leste.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Timor Leste",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "147 km NNE of Lospalos, Timor Leste",
+        "latitude": -7.3514,
+        "longitude": 127.6472,
+        "geohash": "qydy0"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-27T01:59:25.597000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8r8",
+          "retrieved_at": "2026-12-27T10:49:06.027539+00:00"
         }
       ]
     },
@@ -328,6 +574,47 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034745",
           "retrieved_at": "2026-12-26T23:13:20.399447+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8qf",
+      "cluster_id": "cluster_eq_z25",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 250 km E of Kuril\u2019sk, Russia",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 10 km: 250 km E of Kuril\u2019sk, Russia.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Russia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "250 km E of Kuril\u2019sk, Russia",
+        "latitude": 45.1512,
+        "longitude": 151.0622,
+        "geohash": "z252v"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-26T22:31:30.477000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qf",
+          "retrieved_at": "2026-12-27T10:49:06.027585+00:00"
         }
       ]
     },
