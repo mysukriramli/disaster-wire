@@ -1,10 +1,92 @@
 {
   "metadata": {
-    "generated_at": "2026-12-27T23:22:56.867628+00:00",
+    "generated_at": "2026-12-28T03:51:29.794674+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "usgs_us7000u8y8",
+      "cluster_id": "cluster_eq_6m7",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 24 km WSW of Apongo, Peru",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 84.579 km: 24 km WSW of Apongo, Peru.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 84.579,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Peru",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "24 km WSW of Apongo, Peru",
+        "latitude": -14.0998,
+        "longitude": -74.1448,
+        "geohash": "6m7rb"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T02:10:39.402000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8",
+          "retrieved_at": "2026-12-28T03:51:18.504088+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8y2",
+      "cluster_id": "cluster_eq_mx0",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - Chagos Archipelago region",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 10 km: Chagos Archipelago region.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Chagos Archipelago region",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Chagos Archipelago region",
+        "latitude": -5.3502,
+        "longitude": 68.7262,
+        "geohash": "mx0ce"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T01:37:14.901000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y2",
+          "retrieved_at": "2026-12-28T03:51:18.504199+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_9c109211b5116ad9",
       "cluster_id": "cluster_earthquake_000",
@@ -125,6 +207,47 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034767",
           "retrieved_at": "2026-12-27T23:22:55.991963+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8ww",
+      "cluster_id": "cluster_eq_sw6",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.9 - 31 km WNW of Fry, Greece",
+      "summary": "A magnitude 4.9 earthquake occurred at a depth of 10 km: 31 km WNW of Fry, Greece.",
+      "metrics": {
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.88
+      },
+      "location": {
+        "country": "Greece",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "31 km WNW of Fry, Greece",
+        "latitude": 35.527,
+        "longitude": 26.6068,
+        "geohash": "sw6fj"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-27T22:30:36.739000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ww",
+          "retrieved_at": "2026-12-28T03:51:18.504235+00:00"
         }
       ]
     },
@@ -4012,129 +4135,6 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034732",
           "retrieved_at": "2026-12-23T23:54:50.524304+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u87h",
-      "cluster_id": "cluster_eq_rtq",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.0 - 27 km NNW of Port-Olry, Vanuatu",
-      "summary": "A magnitude 5.0 earthquake occurred at a depth of 86.662 km: 27 km NNW of Port-Olry, Vanuatu.",
-      "metrics": {
-        "magnitude": 5.0,
-        "depth_km": 86.662,
-        "wind_speed_kmh": null,
-        "alert_score": 6.0
-      },
-      "location": {
-        "country": "Vanuatu",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "27 km NNW of Port-Olry, Vanuatu",
-        "latitude": -14.8093,
-        "longitude": 166.9776,
-        "geohash": "rtqez"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-23T22:20:51.743000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h",
-          "retrieved_at": "2026-12-23T23:54:47.605429+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u87a",
-      "cluster_id": "cluster_eq_249",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.8 - Kermadec Islands, New Zealand",
-      "summary": "A magnitude 4.8 earthquake occurred at a depth of 10 km: Kermadec Islands, New Zealand.",
-      "metrics": {
-        "magnitude": 4.8,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.76
-      },
-      "location": {
-        "country": "New Zealand",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Kermadec Islands, New Zealand",
-        "latitude": -30.1158,
-        "longitude": -178.4153,
-        "geohash": "249hs"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-23T21:58:43.595000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a",
-          "retrieved_at": "2026-12-23T23:54:47.605577+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u85u",
-      "cluster_id": "cluster_eq_rrh",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.1 - 124 km S of Kokopo, Papua New Guinea",
-      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10 km: 124 km S of Kokopo, Papua New Guinea.",
-      "metrics": {
-        "magnitude": 5.1,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.119999999999999
-      },
-      "location": {
-        "country": "Papua New Guinea",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "124 km S of Kokopo, Papua New Guinea",
-        "latitude": -5.4651,
-        "longitude": 152.2608,
-        "geohash": "rrh2b"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-23T20:12:15.246000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u",
-          "retrieved_at": "2026-12-23T23:54:47.605613+00:00"
         }
       ]
     }

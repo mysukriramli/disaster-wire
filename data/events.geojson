@@ -3,6 +3,50 @@
   "features": [
     {
       "type": "Feature",
+      "id": "usgs_us7000u8y8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1448,
+          -14.0998
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_6m7",
+        "geohash": "6m7rb",
+        "title": "M 4.6 - 24 km WSW of Apongo, Peru",
+        "country": "Peru",
+        "magnitude": 4.6,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-28T02:10:39.402000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8y2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.7262,
+          -5.3502
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_mx0",
+        "geohash": "mx0ce",
+        "title": "M 4.6 - Chagos Archipelago region",
+        "country": "Chagos Archipelago region",
+        "magnitude": 4.6,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-28T01:37:14.901000+00:00"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "gdacs_9c109211b5116ad9",
       "geometry": {
         "type": "Point",
@@ -65,6 +109,28 @@
         "magnitude": null,
         "exposed_infrastructure_count": 0,
         "timestamp_utc": "2026-12-27T23:22:55.991963+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs_us7000u8ww",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6068,
+          35.527
+        ]
+      },
+      "properties": {
+        "event_type": "earthquake",
+        "severity_level": "minor",
+        "cluster_id": "cluster_eq_sw6",
+        "geohash": "sw6fj",
+        "title": "M 4.9 - 31 km WNW of Fry, Greece",
+        "country": "Greece",
+        "magnitude": 4.9,
+        "exposed_infrastructure_count": 0,
+        "timestamp_utc": "2026-12-27T22:30:36.739000+00:00"
       }
     },
     {
@@ -2133,72 +2199,6 @@
         "magnitude": null,
         "exposed_infrastructure_count": 0,
         "timestamp_utc": "2026-12-23T23:54:50.524304+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u87h",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          166.9776,
-          -14.8093
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_eq_rtq",
-        "geohash": "rtqez",
-        "title": "M 5.0 - 27 km NNW of Port-Olry, Vanuatu",
-        "country": "Vanuatu",
-        "magnitude": 5.0,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-23T22:20:51.743000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u87a",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -178.4153,
-          -30.1158
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "minor",
-        "cluster_id": "cluster_eq_249",
-        "geohash": "249hs",
-        "title": "M 4.8 - Kermadec Islands, New Zealand",
-        "country": "New Zealand",
-        "magnitude": 4.8,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-23T21:58:43.595000+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "usgs_us7000u85u",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          152.2608,
-          -5.4651
-        ]
-      },
-      "properties": {
-        "event_type": "earthquake",
-        "severity_level": "moderate",
-        "cluster_id": "cluster_eq_rrh",
-        "geohash": "rrh2b",
-        "title": "M 5.1 - 124 km S of Kokopo, Papua New Guinea",
-        "country": "Papua New Guinea",
-        "magnitude": 5.1,
-        "exposed_infrastructure_count": 0,
-        "timestamp_utc": "2026-12-23T20:12:15.246000+00:00"
       }
     }
   ]

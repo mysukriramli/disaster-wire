@@ -1,7 +1,23 @@
 # Disaster Intelligence Wire - Operational Context Briefing
-Generated: 2026-12-27T23:22:56.873865+00:00
+Generated: 2026-12-28T03:51:29.799602+00:00
 
 ## Active Incident Telemetry
+### [EARTHQUAKE] M 4.6 - 24 km WSW of Apongo, Peru
+- **Cluster ID:** `cluster_eq_6m7` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 24 km WSW of Apongo, Peru (Peru) | Geohash: `6m7rb`
+- **Coordinates:** `[-14.0998, -74.1448]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.6 earthquake occurred at a depth of 84.579 km: 24 km WSW of Apongo, Peru.
+
+### [EARTHQUAKE] M 4.6 - Chagos Archipelago region
+- **Cluster ID:** `cluster_eq_mx0` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** Chagos Archipelago region (Chagos Archipelago region) | Geohash: `mx0ce`
+- **Coordinates:** `[-5.3502, 68.7262]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.6 earthquake occurred at a depth of 10 km: Chagos Archipelago region.
+
 ### [EARTHQUAKE] Green earthquake (Magnitude 5.8M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI>=III.
 - **Cluster ID:** `cluster_earthquake_000` | **Severity:** `moderate` | **Phase:** `stabilizing`
 - **Location:** Green earthquake (Magnitude 5.8M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI>=III. (Global) | Geohash: `00000`
@@ -25,6 +41,14 @@ Generated: 2026-12-27T23:22:56.873865+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** On 22/12/2026, a forest fire started in Côte d'Ivoire, Burkina Faso,  until 27/12/2026.
+
+### [EARTHQUAKE] M 4.9 - 31 km WNW of Fry, Greece
+- **Cluster ID:** `cluster_eq_sw6` | **Severity:** `minor` | **Phase:** `emerging`
+- **Location:** 31 km WNW of Fry, Greece (Greece) | Geohash: `sw6fj`
+- **Coordinates:** `[35.527, 26.6068]`
+- **Exposed Infrastructure:** No critical hubs within 150km
+- **Recommended Agent Actions:** monitor_telemetry
+- **Summary:** A magnitude 4.9 earthquake occurred at a depth of 10 km: 31 km WNW of Fry, Greece.
 
 ### [EARTHQUAKE] M 5.0 - 30 km SW of Ashkāsham, Afghanistan
 - **Cluster ID:** `cluster_eq_tw6` | **Severity:** `moderate` | **Phase:** `emerging`
@@ -777,28 +801,4 @@ Generated: 2026-12-27T23:22:56.873865+00:00
 - **Exposed Infrastructure:** No critical hubs within 150km
 - **Recommended Agent Actions:** monitor_telemetry
 - **Summary:** On 14/12/2026, a forest fire started in Nigeria,  until 23/12/2026.
-
-### [EARTHQUAKE] M 5.0 - 27 km NNW of Port-Olry, Vanuatu
-- **Cluster ID:** `cluster_eq_rtq` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 27 km NNW of Port-Olry, Vanuatu (Vanuatu) | Geohash: `rtqez`
-- **Coordinates:** `[-14.8093, 166.9776]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.0 earthquake occurred at a depth of 86.662 km: 27 km NNW of Port-Olry, Vanuatu.
-
-### [EARTHQUAKE] M 4.8 - Kermadec Islands, New Zealand
-- **Cluster ID:** `cluster_eq_249` | **Severity:** `minor` | **Phase:** `emerging`
-- **Location:** Kermadec Islands, New Zealand (New Zealand) | Geohash: `249hs`
-- **Coordinates:** `[-30.1158, -178.4153]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 4.8 earthquake occurred at a depth of 10 km: Kermadec Islands, New Zealand.
-
-### [EARTHQUAKE] M 5.1 - 124 km S of Kokopo, Papua New Guinea
-- **Cluster ID:** `cluster_eq_rrh` | **Severity:** `moderate` | **Phase:** `emerging`
-- **Location:** 124 km S of Kokopo, Papua New Guinea (Papua New Guinea) | Geohash: `rrh2b`
-- **Coordinates:** `[-5.4651, 152.2608]`
-- **Exposed Infrastructure:** No critical hubs within 150km
-- **Recommended Agent Actions:** monitor_telemetry
-- **Summary:** A magnitude 5.1 earthquake occurred at a depth of 10 km: 124 km S of Kokopo, Papua New Guinea.
 
