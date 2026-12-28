@@ -1,8 +1,418 @@
 {
   "archive_date": "2026-12-28",
-  "total_incidents": 100,
-  "updated_at": "2026-12-28T03:51:29.800028+00:00",
+  "total_incidents": 110,
+  "updated_at": "2026-12-28T12:39:23.969562+00:00",
   "events": [
+    {
+      "event_id": "gdacs_545d3efb12d8bfb3",
+      "cluster_id": "cluster_earthquake_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
+      "summary": "On 12/28/2026 7:08:44 AM, an earthquake occurred in Fiji potentially affecting 2 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:618.708km.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T12:39:23.015138+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752",
+          "retrieved_at": "2026-12-28T12:39:23.015138+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_a8f34e3524e07d3b",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 26/12/2026, a forest fire started in Australia,  until 28/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T12:39:23.015138+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770",
+          "retrieved_at": "2026-12-28T12:39:23.015138+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_bcc0d2c5713a8f0d",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in South Sudan",
+      "summary": "On 25/12/2026, a forest fire started in South Sudan,  until 28/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in South Sudan",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T12:39:23.015138+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034768",
+          "retrieved_at": "2026-12-28T12:39:23.015138+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_d1b6ba715e22d58e",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Central African Republic",
+      "summary": "On 24/12/2026, a forest fire started in Central African Republic,  until 28/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Central African Republic",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T12:39:23.015138+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034769",
+          "retrieved_at": "2026-12-28T12:39:23.015138+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_ba4ab433a1d3b8db",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 22/12/2026, a forest fire started in Australia,  until 28/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T12:39:23.015138+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034771",
+          "retrieved_at": "2026-12-28T12:39:23.015138+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8zz",
+      "cluster_id": "cluster_eq_sw6",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.0 - 29 km W of Fry, Greece",
+      "summary": "A magnitude 5.0 earthquake occurred at a depth of 10 km: 29 km W of Fry, Greece.",
+      "metrics": {
+        "magnitude": 5.0,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.0
+      },
+      "location": {
+        "country": "Greece",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "29 km W of Fry, Greece",
+        "latitude": 35.4687,
+        "longitude": 26.6019,
+        "geohash": "sw6cv"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T11:26:32.865000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz",
+          "retrieved_at": "2026-12-28T12:39:21.491135+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8zy",
+      "cluster_id": "cluster_eq_zcj",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 289 km ESE of Attu Station, Alaska",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 10 km: 289 km ESE of Attu Station, Alaska.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Alaska",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "289 km ESE of Attu Station, Alaska",
+        "latitude": 51.5955,
+        "longitude": 176.8934,
+        "geohash": "zcjv9"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T11:03:54.130000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zy",
+          "retrieved_at": "2026-12-28T12:39:21.491253+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8zv",
+      "cluster_id": "cluster_eq_sw6",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.0 - 37 km WNW of Fry, Greece",
+      "summary": "A magnitude 5.0 earthquake occurred at a depth of 10 km: 37 km WNW of Fry, Greece.",
+      "metrics": {
+        "magnitude": 5.0,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.0
+      },
+      "location": {
+        "country": "Greece",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "37 km WNW of Fry, Greece",
+        "latitude": 35.572,
+        "longitude": 26.5551,
+        "geohash": "sw6fk"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T10:27:14.919000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zv",
+          "retrieved_at": "2026-12-28T12:39:21.491305+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8z2",
+      "cluster_id": "cluster_eq_66t",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 27 km NNW of Coquimbo, Chile",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 50.372 km: 27 km NNW of Coquimbo, Chile.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 50.372,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Chile",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "27 km NNW of Coquimbo, Chile",
+        "latitude": -29.7404,
+        "longitude": -71.4942,
+        "geohash": "66tnv"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T07:21:05.135000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2",
+          "retrieved_at": "2026-12-28T12:39:21.491332+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u8z1",
+      "cluster_id": "cluster_eq_2hc",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.6 - 295 km E of Levuka, Fiji",
+      "summary": "A magnitude 5.6 earthquake occurred at a depth of 618.708 km: 295 km E of Levuka, Fiji.",
+      "metrics": {
+        "magnitude": 5.6,
+        "depth_km": 618.708,
+        "wind_speed_kmh": null,
+        "alert_score": 6.72
+      },
+      "location": {
+        "country": "Fiji",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "295 km E of Levuka, Fiji",
+        "latitude": -17.9939,
+        "longitude": -177.8961,
+        "geohash": "2hc3x"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-28T07:08:44.591000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1",
+          "retrieved_at": "2026-12-28T12:39:21.491357+00:00"
+        }
+      ]
+    },
     {
       "event_id": "usgs_us7000u8y8",
       "cluster_id": "cluster_eq_6m7",
