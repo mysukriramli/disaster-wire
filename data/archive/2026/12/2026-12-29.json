@@ -1,8 +1,213 @@
 {
   "archive_date": "2026-12-29",
-  "total_incidents": 100,
-  "updated_at": "2026-12-29T00:20:51.245892+00:00",
+  "total_incidents": 105,
+  "updated_at": "2026-12-29T11:49:56.967749+00:00",
   "events": [
+    {
+      "event_id": "gdacs_8119814050b861c3",
+      "cluster_id": "cluster_flood_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "flood",
+      "severity_level": "moderate",
+      "title": "Green flood alert in T\u00fcrkiye",
+      "summary": "On 27/12/2026, a flood started in T\u00fcrkiye, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green flood alert in T\u00fcrkiye",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-29T11:49:56.143329+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340",
+          "retrieved_at": "2026-12-29T11:49:56.143329+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u96k",
+      "cluster_id": "cluster_eq_z2w",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 167 km SSW of Severo-Kuril\u2019sk, Russia",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 35 km: 167 km SSW of Severo-Kuril\u2019sk, Russia.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 35.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Russia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "167 km SSW of Severo-Kuril\u2019sk, Russia",
+        "latitude": 49.2113,
+        "longitude": 155.5883,
+        "geohash": "z2wxu"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-29T08:59:11.106000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96k",
+          "retrieved_at": "2026-12-29T11:49:53.671823+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u96g",
+      "cluster_id": "cluster_eq_d3h",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 6 km NNW of Cepit\u00e1, Colombia",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 142.952 km: 6 km NNW of Cepit\u00e1, Colombia.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 142.952,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Colombia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "6 km NNW of Cepit\u00e1, Colombia",
+        "latitude": 6.8046,
+        "longitude": -72.9947,
+        "geohash": "d3hnd"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-29T08:50:21.234000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96g",
+          "retrieved_at": "2026-12-29T11:49:53.671966+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u94w",
+      "cluster_id": "cluster_eq_7tq",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.0 - southern Mid-Atlantic Ridge",
+      "summary": "A magnitude 5.0 earthquake occurred at a depth of 10 km: southern Mid-Atlantic Ridge.",
+      "metrics": {
+        "magnitude": 5.0,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.0
+      },
+      "location": {
+        "country": "southern Mid-Atlantic Ridge",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "southern Mid-Atlantic Ridge",
+        "latitude": -14.2084,
+        "longitude": -13.7961,
+        "geohash": "7tqpn"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-29T04:46:17.367000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w",
+          "retrieved_at": "2026-12-29T11:49:53.672019+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u93a",
+      "cluster_id": "cluster_eq_m63",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.7 - Southwest Indian Ridge",
+      "summary": "A magnitude 4.7 earthquake occurred at a depth of 10 km: Southwest Indian Ridge.",
+      "metrics": {
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.64
+      },
+      "location": {
+        "country": "Southwest Indian Ridge",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Southwest Indian Ridge",
+        "latitude": -31.2929,
+        "longitude": 58.3322,
+        "geohash": "m63mz"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-29T01:08:14.392000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u93a",
+          "retrieved_at": "2026-12-29T11:49:53.672065+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_46bd2ab76e9cc152",
       "cluster_id": "cluster_earthquake_000",
