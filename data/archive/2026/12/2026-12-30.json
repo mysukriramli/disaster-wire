@@ -1,8 +1,213 @@
 {
   "archive_date": "2026-12-30",
-  "total_incidents": 100,
-  "updated_at": "2026-12-30T00:59:42.591073+00:00",
+  "total_incidents": 105,
+  "updated_at": "2026-12-30T11:25:57.130077+00:00",
   "events": [
+    {
+      "event_id": "gdacs_0d36399f444dc435",
+      "cluster_id": "cluster_flood_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "flood",
+      "severity_level": "moderate",
+      "title": "Green flood alert in Seychelles",
+      "summary": "On 28/12/2026, a flood started in Seychelles, lasting until 30/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green flood alert in Seychelles",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-30T11:25:56.454589+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104341",
+          "retrieved_at": "2026-12-30T11:25:56.454589+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_a6b9a26918905881",
+      "cluster_id": "cluster_flood_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "flood",
+      "severity_level": "moderate",
+      "title": "Green flood alert in Australia",
+      "summary": "On 25/12/2026, a flood started in Australia, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green flood alert in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-30T11:25:56.454589+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104343",
+          "retrieved_at": "2026-12-30T11:25:56.454589+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9ay",
+      "cluster_id": "cluster_eq_rtv",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.1 - 88 km S of Lata, Solomon Islands",
+      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10 km: 88 km S of Lata, Solomon Islands.",
+      "metrics": {
+        "magnitude": 5.1,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.119999999999999
+      },
+      "location": {
+        "country": "Solomon Islands",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "88 km S of Lata, Solomon Islands",
+        "latitude": -11.523,
+        "longitude": 165.6935,
+        "geohash": "rtvy6"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-30T04:22:47.732000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay",
+          "retrieved_at": "2026-12-30T11:25:55.148554+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9an",
+      "cluster_id": "cluster_eq_60d",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.0 - West Chile Rise",
+      "summary": "A magnitude 5.0 earthquake occurred at a depth of 10 km: West Chile Rise.",
+      "metrics": {
+        "magnitude": 5.0,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.0
+      },
+      "location": {
+        "country": "West Chile Rise",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "West Chile Rise",
+        "latitude": -40.9735,
+        "longitude": -86.1878,
+        "geohash": "60dwy"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-30T03:48:10.847000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an",
+          "retrieved_at": "2026-12-30T11:25:55.148686+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9ah",
+      "cluster_id": "cluster_eq_xph",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.1 - 13 km SSE of Aomori, Japan",
+      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10.321 km: 13 km SSE of Aomori, Japan.",
+      "metrics": {
+        "magnitude": 5.1,
+        "depth_km": 10.321,
+        "wind_speed_kmh": null,
+        "alert_score": 6.119999999999999
+      },
+      "location": {
+        "country": "Japan",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "13 km SSE of Aomori, Japan",
+        "latitude": 40.7188,
+        "longitude": 140.8193,
+        "geohash": "xphps"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-30T02:14:09.215000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
+          "retrieved_at": "2026-12-30T11:25:55.148726+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_658cf7fd67db84ee",
       "cluster_id": "cluster_severe_weather_000",
