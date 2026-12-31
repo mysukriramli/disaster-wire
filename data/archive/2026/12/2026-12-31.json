@@ -1,8 +1,377 @@
 {
   "archive_date": "2026-12-31",
-  "total_incidents": 100,
-  "updated_at": "2026-12-31T00:43:57.608588+00:00",
+  "total_incidents": 110,
+  "updated_at": "2026-12-31T11:44:22.720176+00:00",
   "events": [
+    {
+      "event_id": "gdacs_2d37cb547a9fe889",
+      "cluster_id": "cluster_earthquake_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "Green earthquake (Magnitude 6M, Depth:67km) in South Of Java, Indonesia 31/12/2026 02:17 UTC, [unknown].",
+      "summary": "On 12/31/2026 2:17:00 AM, an earthquake occurred in South Of Java, Indonesia potentially affecting [unknown]. The earthquake had Magnitude 6M, Depth:67km.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green earthquake (Magnitude 6M, Depth:67km) in South Of Java, Indonesia 31/12/2026 02:17 UTC, [unknown].",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-31T11:44:21.860733+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585305",
+          "retrieved_at": "2026-12-31T11:44:21.860733+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_f3d7311c828eb06c",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Nigeria",
+      "summary": "On 30/12/2026, a forest fire started in Nigeria,  until 31/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Nigeria",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-31T11:44:21.860733+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812",
+          "retrieved_at": "2026-12-31T11:44:21.860733+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_f639b319e2f61fef",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 29/12/2026, a forest fire started in Australia,  until 31/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-31T11:44:21.860733+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034813",
+          "retrieved_at": "2026-12-31T11:44:21.860733+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_4dd78b39f4ce0b47",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in South Sudan",
+      "summary": "On 28/12/2026, a forest fire started in South Sudan,  until 31/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in South Sudan",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-31T11:44:21.860733+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034811",
+          "retrieved_at": "2026-12-31T11:44:21.860733+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_e71c74c78a4393b8",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 27/12/2026, a forest fire started in Australia,  until 31/12/2026.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-31T11:44:21.860733+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034814",
+          "retrieved_at": "2026-12-31T11:44:21.860733+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9k0",
+      "cluster_id": "cluster_eq_9fz",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.7 - 23 km ESE of Flor de Cacao, Mexico",
+      "summary": "A magnitude 4.7 earthquake occurred at a depth of 10 km: 23 km ESE of Flor de Cacao, Mexico.",
+      "metrics": {
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.64
+      },
+      "location": {
+        "country": "Mexico",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "23 km ESE of Flor de Cacao, Mexico",
+        "latitude": 16.0463,
+        "longitude": -90.2528,
+        "geohash": "9fzg6"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-31T06:44:19.787000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
+          "retrieved_at": "2026-12-31T11:44:19.969441+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9jb",
+      "cluster_id": "cluster_eq_sqx",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 15 km SSW of Meth\u00f3ni, Greece",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 10 km: 15 km SSW of Meth\u00f3ni, Greece.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Greece",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "15 km SSW of Meth\u00f3ni, Greece",
+        "latitude": 36.693,
+        "longitude": 21.6329,
+        "geohash": "sqx2s"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-31T04:49:38.826000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb",
+          "retrieved_at": "2026-12-31T11:44:19.969590+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9hv",
+      "cluster_id": "cluster_eq_qqr",
+      "lifecycle_phase": "escalating",
+      "event_type": "earthquake",
+      "severity_level": "severe",
+      "title": "M 6.0 - 144 km S of Boyolangu, Indonesia",
+      "summary": "A magnitude 6.0 earthquake occurred at a depth of 67 km: 144 km S of Boyolangu, Indonesia.",
+      "metrics": {
+        "magnitude": 6.0,
+        "depth_km": 67.0,
+        "wind_speed_kmh": null,
+        "alert_score": 7.199999999999999
+      },
+      "location": {
+        "country": "Indonesia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "144 km S of Boyolangu, Indonesia",
+        "latitude": -9.4194,
+        "longitude": 111.8264,
+        "geohash": "qqrd2"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-31T02:17:00.127000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
+          "retrieved_at": "2026-12-31T11:44:19.969638+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9hu",
+      "cluster_id": "cluster_eq_m63",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - Southwest Indian Ridge",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 10 km: Southwest Indian Ridge.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Southwest Indian Ridge",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Southwest Indian Ridge",
+        "latitude": -31.2906,
+        "longitude": 58.3831,
+        "geohash": "m63tb"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-31T02:06:04.773000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hu",
+          "retrieved_at": "2026-12-31T11:44:19.969682+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_0f31648dac4c6721",
       "cluster_id": "cluster_severe_weather_000",
@@ -328,6 +697,47 @@
           "source_name": "GDACS",
           "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034809",
           "retrieved_at": "2026-12-31T00:43:56.790958+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9hn",
+      "cluster_id": "cluster_eq_2hc",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 273 km E of Levuka, Fiji",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 626.047 km: 273 km E of Levuka, Fiji.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 626.047,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Fiji",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "273 km E of Levuka, Fiji",
+        "latitude": -17.9585,
+        "longitude": -178.1052,
+        "geohash": "2hc3g"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2026-12-31T00:36:12.002000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hn",
+          "retrieved_at": "2026-12-31T11:44:19.969720+00:00"
         }
       ]
     },
