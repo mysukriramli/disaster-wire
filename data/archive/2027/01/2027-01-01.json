@@ -1,8 +1,213 @@
 {
   "archive_date": "2027-01-01",
-  "total_incidents": 100,
-  "updated_at": "2027-01-01T01:00:35.920423+00:00",
+  "total_incidents": 105,
+  "updated_at": "2027-01-01T11:58:07.600190+00:00",
   "events": [
+    {
+      "event_id": "gdacs_b9b2863b94df7548",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 29/12/2026, a forest fire started in Australia,  until 01/01/2027.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T11:58:06.864553+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034827",
+          "retrieved_at": "2027-01-01T11:58:06.864553+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9qy",
+      "cluster_id": "cluster_eq_2h3",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 257 km WNW of Houma, Tonga",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 483.218 km: 257 km WNW of Houma, Tonga.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 483.218,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Tonga",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "257 km WNW of Houma, Tonga",
+        "latitude": -20.3165,
+        "longitude": -177.6007,
+        "geohash": "2h3sq"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T08:21:52.777000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
+          "retrieved_at": "2027-01-01T11:58:05.190525+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9qv",
+      "cluster_id": "cluster_eq_qz1",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 297 km ESE of Katobu, Indonesia",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 9.654 km: 297 km ESE of Katobu, Indonesia.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 9.654,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Indonesia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "297 km ESE of Katobu, Indonesia",
+        "latitude": -5.5896,
+        "longitude": 125.3039,
+        "geohash": "qz105"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T07:57:01.222000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
+          "retrieved_at": "2027-01-01T11:58:05.190650+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9qi",
+      "cluster_id": "cluster_eq_rgf",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.0 - southeast of the Loyalty Islands",
+      "summary": "A magnitude 5.0 earthquake occurred at a depth of 10 km: southeast of the Loyalty Islands.",
+      "metrics": {
+        "magnitude": 5.0,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.0
+      },
+      "location": {
+        "country": "southeast of the Loyalty Islands",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "southeast of the Loyalty Islands",
+        "latitude": -22.9587,
+        "longitude": 172.7618,
+        "geohash": "rgfv7"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T06:54:15.215000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
+          "retrieved_at": "2027-01-01T11:58:05.190685+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9qg",
+      "cluster_id": "cluster_eq_pmz",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.1 - Macquarie Island region",
+      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10 km: Macquarie Island region.",
+      "metrics": {
+        "magnitude": 5.1,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.119999999999999
+      },
+      "location": {
+        "country": "Macquarie Island region",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Macquarie Island region",
+        "latitude": -57.3748,
+        "longitude": 157.412,
+        "geohash": "pmzct"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T06:44:49.406000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
+          "retrieved_at": "2027-01-01T11:58:05.190715+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_204022cf9f47087a",
       "cluster_id": "cluster_severe_weather_000",
