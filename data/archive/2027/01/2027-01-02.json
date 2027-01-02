@@ -1,8 +1,254 @@
 {
   "archive_date": "2027-01-02",
-  "total_incidents": 100,
-  "updated_at": "2027-01-02T00:59:06.734090+00:00",
+  "total_incidents": 106,
+  "updated_at": "2027-01-02T10:57:58.238141+00:00",
   "events": [
+    {
+      "event_id": "gdacs_8cb3cb8881be841f",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Ghana",
+      "summary": "On 24/12/2026, a forest fire started in Ghana,  until 02/01/2027.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Ghana",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T10:57:57.437314+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034842",
+          "retrieved_at": "2027-01-02T10:57:57.437314+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9v6",
+      "cluster_id": "cluster_eq_6mk",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.9 - 13 km W of Pataypampa, Peru",
+      "summary": "A magnitude 4.9 earthquake occurred at a depth of 94.134 km: 13 km W of Pataypampa, Peru.",
+      "metrics": {
+        "magnitude": 4.9,
+        "depth_km": 94.134,
+        "wind_speed_kmh": null,
+        "alert_score": 5.88
+      },
+      "location": {
+        "country": "Peru",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "13 km W of Pataypampa, Peru",
+        "latitude": -14.1954,
+        "longitude": -72.7933,
+        "geohash": "6mkpp"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T08:59:41.927000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v6",
+          "retrieved_at": "2027-01-02T10:57:55.716940+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9v9",
+      "cluster_id": "cluster_eq_m63",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - Southwest Indian Ridge",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 10 km: Southwest Indian Ridge.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Southwest Indian Ridge",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Southwest Indian Ridge",
+        "latitude": -31.1721,
+        "longitude": 58.4873,
+        "geohash": "m63wd"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T08:50:52.222000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v9",
+          "retrieved_at": "2027-01-02T10:57:55.717072+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9v2",
+      "cluster_id": "cluster_eq_m63",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - Southwest Indian Ridge",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 10 km: Southwest Indian Ridge.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Southwest Indian Ridge",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Southwest Indian Ridge",
+        "latitude": -31.1345,
+        "longitude": 58.4647,
+        "geohash": "m63wf"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T08:48:07.479000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v2",
+          "retrieved_at": "2027-01-02T10:57:55.717118+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9ue",
+      "cluster_id": "cluster_eq_d1j",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.6 - 203 km S of Burica, Panama",
+      "summary": "A magnitude 4.6 earthquake occurred at a depth of 10 km: 203 km S of Burica, Panama.",
+      "metrics": {
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.52
+      },
+      "location": {
+        "country": "Panama",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "203 km S of Burica, Panama",
+        "latitude": 6.1973,
+        "longitude": -82.7056,
+        "geohash": "d1j5m"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T05:03:53.849000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ue",
+          "retrieved_at": "2027-01-02T10:57:55.717153+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9uc",
+      "cluster_id": "cluster_eq_m63",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.1 - Southwest Indian Ridge",
+      "summary": "A magnitude 5.1 earthquake occurred at a depth of 10 km: Southwest Indian Ridge.",
+      "metrics": {
+        "magnitude": 5.1,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.119999999999999
+      },
+      "location": {
+        "country": "Southwest Indian Ridge",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Southwest Indian Ridge",
+        "latitude": -31.2736,
+        "longitude": 58.4697,
+        "geohash": "m63w4"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T04:35:58.015000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9uc",
+          "retrieved_at": "2027-01-02T10:57:55.717191+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_2a7f390e3527f479",
       "cluster_id": "cluster_severe_weather_000",
