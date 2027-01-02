@@ -1,10 +1,584 @@
 {
   "metadata": {
-    "generated_at": "2027-01-01T19:26:09.093117+00:00",
+    "generated_at": "2027-01-02T00:59:06.729233+00:00",
     "total_active_events": 100,
     "schema_version": "2.1.0"
   },
   "events": [
+    {
+      "event_id": "gdacs_2a7f390e3527f479",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 31/12/2026, a forest fire started in Australia,  until 01/01/2027.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T00:59:05.845890+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034835",
+          "retrieved_at": "2027-01-02T00:59:05.845890+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_d259d53b9e18c477",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Central African Republic, Sudan",
+      "summary": "On 30/12/2026, a forest fire started in Central African Republic, Sudan,  until 01/01/2027.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Central African Republic, Sudan",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T00:59:05.845890+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034836",
+          "retrieved_at": "2027-01-02T00:59:05.845890+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_b22fb9802080004a",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in South Sudan, Central African Republic",
+      "summary": "On 29/12/2026, a forest fire started in South Sudan, Central African Republic,  until 01/01/2027.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in South Sudan, Central African Republic",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T00:59:05.845890+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034837",
+          "retrieved_at": "2027-01-02T00:59:05.845890+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_91834cf5cf57eafe",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Australia",
+      "summary": "On 29/12/2026, a forest fire started in Australia,  until 01/01/2027.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Australia",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T00:59:05.845890+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034838",
+          "retrieved_at": "2027-01-02T00:59:05.845890+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_b404c14c0b074430",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Central African Republic",
+      "summary": "On 29/12/2026, a forest fire started in Central African Republic,  until 01/01/2027.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Central African Republic",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T00:59:05.845890+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034839",
+          "retrieved_at": "2027-01-02T00:59:05.845890+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_64de91939cebc7b0",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Burkina Faso, C\u00f4te d'Ivoire",
+      "summary": "On 28/12/2026, a forest fire started in Burkina Faso, C\u00f4te d'Ivoire,  until 01/01/2027.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Burkina Faso, C\u00f4te d'Ivoire",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T00:59:05.845890+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034840",
+          "retrieved_at": "2027-01-02T00:59:05.845890+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "gdacs_0de15b887ba2794e",
+      "cluster_id": "cluster_severe_weather_000",
+      "lifecycle_phase": "stabilizing",
+      "event_type": "severe_weather",
+      "severity_level": "moderate",
+      "title": "Green forest fire notification in Nigeria",
+      "summary": "On 21/12/2026, a forest fire started in Nigeria,  until 01/01/2027.",
+      "metrics": {
+        "magnitude": null,
+        "depth_km": null,
+        "wind_speed_kmh": null,
+        "alert_score": null
+      },
+      "location": {
+        "country": "Global",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "Green forest fire notification in Nigeria",
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "geohash": "00000"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-02T00:59:05.845890+00:00",
+      "sources": [
+        {
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034841",
+          "retrieved_at": "2027-01-02T00:59:05.845890+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9tz",
+      "cluster_id": "cluster_eq_wm4",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.9 - 19 km NNE of Nanxi, China",
+      "summary": "A magnitude 4.9 earthquake occurred at a depth of 10 km: 19 km NNE of Nanxi, China.",
+      "metrics": {
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.88
+      },
+      "location": {
+        "country": "China",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "19 km NNE of Nanxi, China",
+        "latitude": 28.9925,
+        "longitude": 105.0858,
+        "geohash": "wm4sz"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T23:45:11.201000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz",
+          "retrieved_at": "2027-01-02T00:59:03.906336+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9tn",
+      "cluster_id": "cluster_eq_rw4",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.4 - 80 km WNW of Kirakira, Solomon Islands",
+      "summary": "A magnitude 5.4 earthquake occurred at a depth of 48.88 km: 80 km WNW of Kirakira, Solomon Islands.",
+      "metrics": {
+        "magnitude": 5.4,
+        "depth_km": 48.88,
+        "wind_speed_kmh": null,
+        "alert_score": 6.48
+      },
+      "location": {
+        "country": "Solomon Islands",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "80 km WNW of Kirakira, Solomon Islands",
+        "latitude": -10.2383,
+        "longitude": 161.2215,
+        "geohash": "rw4tu"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T22:43:33.385000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn",
+          "retrieved_at": "2027-01-02T00:59:03.906443+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9td",
+      "cluster_id": "cluster_eq_wnq",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.9 - 202 km NW of Oula Xiuma, China",
+      "summary": "A magnitude 4.9 earthquake occurred at a depth of 10 km: 202 km NW of Oula Xiuma, China.",
+      "metrics": {
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 5.88
+      },
+      "location": {
+        "country": "China",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "202 km NW of Oula Xiuma, China",
+        "latitude": 35.4575,
+        "longitude": 99.4624,
+        "geohash": "wnq9x"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T21:47:52.440000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td",
+          "retrieved_at": "2027-01-02T00:59:03.906478+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9t8",
+      "cluster_id": "cluster_eq_d3h",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 8 km SSE of Piedecuesta, Colombia",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 142.272 km: 8 km SSE of Piedecuesta, Colombia.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 142.272,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Colombia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "8 km SSE of Piedecuesta, Colombia",
+        "latitude": 6.9137,
+        "longitude": -73.0178,
+        "geohash": "d3hp6"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T21:16:51.422000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8",
+          "retrieved_at": "2027-01-02T00:59:03.906507+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9t0",
+      "cluster_id": "cluster_eq_2hk",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "moderate",
+      "title": "M 5.2 - 117 km SSE of Pangai, Tonga",
+      "summary": "A magnitude 5.2 earthquake occurred at a depth of 10 km: 117 km SSE of Pangai, Tonga.",
+      "metrics": {
+        "magnitude": 5.2,
+        "depth_km": 10.0,
+        "wind_speed_kmh": null,
+        "alert_score": 6.24
+      },
+      "location": {
+        "country": "Tonga",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "117 km SSE of Pangai, Tonga",
+        "latitude": -20.7776,
+        "longitude": -173.8909,
+        "geohash": "2hk3g"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T20:35:32.406000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0",
+          "retrieved_at": "2027-01-02T00:59:03.906536+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9sy",
+      "cluster_id": "cluster_eq_63s",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 9 km N of Coihueco, Chile",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 82.156 km: 9 km N of Coihueco, Chile.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 82.156,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Chile",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "9 km N of Coihueco, Chile",
+        "latitude": -36.5458,
+        "longitude": -71.8433,
+        "geohash": "63sbj"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T19:55:14.614000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy",
+          "retrieved_at": "2027-01-02T00:59:03.906562+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "usgs_us7000u9sx",
+      "cluster_id": "cluster_eq_z93",
+      "lifecycle_phase": "emerging",
+      "event_type": "earthquake",
+      "severity_level": "minor",
+      "title": "M 4.5 - 92 km SE of Vilyuchinsk, Russia",
+      "summary": "A magnitude 4.5 earthquake occurred at a depth of 74.549 km: 92 km SE of Vilyuchinsk, Russia.",
+      "metrics": {
+        "magnitude": 4.5,
+        "depth_km": 74.549,
+        "wind_speed_kmh": null,
+        "alert_score": 5.3999999999999995
+      },
+      "location": {
+        "country": "Russia",
+        "iso_country_code": "GLB",
+        "region_admin1": null,
+        "place_name": "92 km SE of Vilyuchinsk, Russia",
+        "latitude": 52.2598,
+        "longitude": 159.2178,
+        "geohash": "z931r"
+      },
+      "impact": {
+        "reported_fatalities": null,
+        "reported_displaced": null,
+        "infrastructure_damage": null
+      },
+      "exposed_infrastructure": [],
+      "recommended_agent_actions": [
+        "monitor_telemetry"
+      ],
+      "timestamp_utc": "2027-01-01T19:43:41.417000+00:00",
+      "sources": [
+        {
+          "source_name": "USGS Earthquake Hazards Program",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx",
+          "retrieved_at": "2027-01-02T00:59:03.906585+00:00"
+        }
+      ]
+    },
     {
       "event_id": "gdacs_42174644b9c68204",
       "cluster_id": "cluster_severe_weather_000",
@@ -3528,580 +4102,6 @@
           "source_name": "USGS Earthquake Hazards Program",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96k",
           "retrieved_at": "2026-12-29T11:49:53.671823+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u96g",
-      "cluster_id": "cluster_eq_d3h",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.6 - 6 km NNW of Cepit\u00e1, Colombia",
-      "summary": "A magnitude 4.6 earthquake occurred at a depth of 142.952 km: 6 km NNW of Cepit\u00e1, Colombia.",
-      "metrics": {
-        "magnitude": 4.6,
-        "depth_km": 142.952,
-        "wind_speed_kmh": null,
-        "alert_score": 5.52
-      },
-      "location": {
-        "country": "Colombia",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "6 km NNW of Cepit\u00e1, Colombia",
-        "latitude": 6.8046,
-        "longitude": -72.9947,
-        "geohash": "d3hnd"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T08:50:21.234000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96g",
-          "retrieved_at": "2026-12-29T11:49:53.671966+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u94w",
-      "cluster_id": "cluster_eq_7tq",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "M 5.0 - southern Mid-Atlantic Ridge",
-      "summary": "A magnitude 5.0 earthquake occurred at a depth of 10 km: southern Mid-Atlantic Ridge.",
-      "metrics": {
-        "magnitude": 5.0,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 6.0
-      },
-      "location": {
-        "country": "southern Mid-Atlantic Ridge",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "southern Mid-Atlantic Ridge",
-        "latitude": -14.2084,
-        "longitude": -13.7961,
-        "geohash": "7tqpn"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T04:46:17.367000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w",
-          "retrieved_at": "2026-12-29T11:49:53.672019+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "usgs_us7000u93a",
-      "cluster_id": "cluster_eq_m63",
-      "lifecycle_phase": "emerging",
-      "event_type": "earthquake",
-      "severity_level": "minor",
-      "title": "M 4.7 - Southwest Indian Ridge",
-      "summary": "A magnitude 4.7 earthquake occurred at a depth of 10 km: Southwest Indian Ridge.",
-      "metrics": {
-        "magnitude": 4.7,
-        "depth_km": 10.0,
-        "wind_speed_kmh": null,
-        "alert_score": 5.64
-      },
-      "location": {
-        "country": "Southwest Indian Ridge",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Southwest Indian Ridge",
-        "latitude": -31.2929,
-        "longitude": 58.3322,
-        "geohash": "m63mz"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T01:08:14.392000+00:00",
-      "sources": [
-        {
-          "source_name": "USGS Earthquake Hazards Program",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u93a",
-          "retrieved_at": "2026-12-29T11:49:53.672065+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_46bd2ab76e9cc152",
-      "cluster_id": "cluster_earthquake_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "earthquake",
-      "severity_level": "moderate",
-      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI III.",
-      "summary": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.7M, Depth:10km.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI III.",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T00:20:50.534473+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679",
-          "retrieved_at": "2026-12-29T00:20:50.534473+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_6f4aa36557b53092",
-      "cluster_id": "cluster_flood_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "flood",
-      "severity_level": "moderate",
-      "title": "Green flood alert in Brazil",
-      "summary": "On 27/12/2026, a flood started in Brazil, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green flood alert in Brazil",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T00:20:50.534473+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104332",
-          "retrieved_at": "2026-12-29T00:20:50.534473+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_83e7a51de8427e2a",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Central African Republic",
-      "summary": "On 26/12/2026, a forest fire started in Central African Republic,  until 28/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Central African Republic",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T00:20:50.534473+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034772",
-          "retrieved_at": "2026-12-29T00:20:50.534473+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_63d71f4c07f054e6",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Central African Republic",
-      "summary": "On 26/12/2026, a forest fire started in Central African Republic,  until 28/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Central African Republic",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T00:20:50.534473+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034776",
-          "retrieved_at": "2026-12-29T00:20:50.534473+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_d6956b2b90862cda",
-      "cluster_id": "cluster_flood_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "flood",
-      "severity_level": "moderate",
-      "title": "Green flood alert in Chile",
-      "summary": "On 25/12/2026, a flood started in Chile, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 750 displaced .",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green flood alert in Chile",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T00:20:50.534473+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104333",
-          "retrieved_at": "2026-12-29T00:20:50.534473+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_a380a3dfe0ee5f32",
-      "cluster_id": "cluster_flood_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "flood",
-      "severity_level": "moderate",
-      "title": "Green flood alert in Uruguay",
-      "summary": "On 25/12/2026, a flood started in Uruguay, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 276 displaced .",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green flood alert in Uruguay",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T00:20:50.534473+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104334",
-          "retrieved_at": "2026-12-29T00:20:50.534473+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_fa22df9e148eff5c",
-      "cluster_id": "cluster_flood_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "flood",
-      "severity_level": "moderate",
-      "title": "Green flood alert in Honduras",
-      "summary": "On 25/12/2026, a flood started in Honduras, lasting until 27/12/2026 (last update). The flood caused 0 deaths and 6 displaced .",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green flood alert in Honduras",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T00:20:50.534473+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104336",
-          "retrieved_at": "2026-12-29T00:20:50.534473+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_ec588c70780cc11d",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in C\u00f4te d'Ivoire",
-      "summary": "On 25/12/2026, a forest fire started in C\u00f4te d'Ivoire,  until 28/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in C\u00f4te d'Ivoire",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T00:20:50.534473+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034777",
-          "retrieved_at": "2026-12-29T00:20:50.534473+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_eac8488d0d4f1ec1",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Ethiopia, South Sudan",
-      "summary": "On 25/12/2026, a forest fire started in Ethiopia, South Sudan,  until 28/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Ethiopia, South Sudan",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T00:20:50.534473+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034773",
-          "retrieved_at": "2026-12-29T00:20:50.534473+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_1d8e38c5619e300b",
-      "cluster_id": "cluster_severe_weather_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "severe_weather",
-      "severity_level": "moderate",
-      "title": "Green forest fire notification in Australia",
-      "summary": "On 25/12/2026, a forest fire started in Australia,  until 28/12/2026.",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green forest fire notification in Australia",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T00:20:50.534473+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034782",
-          "retrieved_at": "2026-12-29T00:20:50.534473+00:00"
-        }
-      ]
-    },
-    {
-      "event_id": "gdacs_f8b5a2d688123c3a",
-      "cluster_id": "cluster_flood_000",
-      "lifecycle_phase": "stabilizing",
-      "event_type": "flood",
-      "severity_level": "moderate",
-      "title": "Green flood alert in Canada",
-      "summary": "On 24/12/2026, a flood started in Canada, lasting until 26/12/2026 (last update). The flood caused 0 deaths and 91 displaced .",
-      "metrics": {
-        "magnitude": null,
-        "depth_km": null,
-        "wind_speed_kmh": null,
-        "alert_score": null
-      },
-      "location": {
-        "country": "Global",
-        "iso_country_code": "GLB",
-        "region_admin1": null,
-        "place_name": "Green flood alert in Canada",
-        "latitude": 0.0,
-        "longitude": 0.0,
-        "geohash": "00000"
-      },
-      "impact": {
-        "reported_fatalities": null,
-        "reported_displaced": null,
-        "infrastructure_damage": null
-      },
-      "exposed_infrastructure": [],
-      "recommended_agent_actions": [
-        "monitor_telemetry"
-      ],
-      "timestamp_utc": "2026-12-29T00:20:50.534473+00:00",
-      "sources": [
-        {
-          "source_name": "GDACS",
-          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104335",
-          "retrieved_at": "2026-12-29T00:20:50.534473+00:00"
         }
       ]
     }
